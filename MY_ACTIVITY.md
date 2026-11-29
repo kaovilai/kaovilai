@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-08-31 — 2026-11-29
-> **Generated:** 2026-11-29 00:35:24 UTC
+> **Generated:** 2026-11-29 06:20:02 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -39,6 +39,7 @@
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
 **Other** (83)
+- [#2441 Search Homebrew's rustup keg bin folders too](https://github.com/storytold/craft-anything/pull/2441) — storytold/craft-anything
 - [#668 Generate fleet launchers immediately in scripted shells (zsh -ic)](https://github.com/kaovilai/dotfiles/pull/668) — kaovilai/dotfiles
 - [#667 claude-<fleet-name> launchers for Claude Code on fleet peers](https://github.com/kaovilai/dotfiles/pull/667) — kaovilai/dotfiles
 - [#18 [auto-sync] Merge upstream/dev (176 commits, v2.9.22) into dev](https://github.com/kaovilai/copilot-api/pull/18) — kaovilai/copilot-api
@@ -121,7 +122,6 @@
 - [#1 Frozen-image viewport fold with one-shot eye calibration](https://github.com/kaovilai/Macbook_Duo_Effect/pull/1) — kaovilai/Macbook_Duo_Effect
 - [#82 Ignore assets/profile in Imgbot](https://github.com/kaovilai/kaovilai/pull/82) — kaovilai/kaovilai
 - [#646 docs: hosted-only reviewer note post-merge touch-ups](https://github.com/kaovilai/dotfiles/pull/646) — kaovilai/dotfiles
-- [#30 feat: libpod sizes + system df, xattr-aware docker diff, logs since/until](https://github.com/kaovilai/podm/pull/30) — kaovilai/podm
 ## PRs Opened (100)
 
 **velero-io** (7)
