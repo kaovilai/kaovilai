@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:08:46Z",
+  "updatedAt": "2026-11-30T20:10:39Z",
   "prs": [
     {
       "number": 5,
@@ -8686,17 +8686,9 @@
         "lifecycle/stale",
         "approved"
       ],
-      "updatedAt": "2026-11-25T01:33:12Z",
+      "updatedAt": "2026-11-30T19:49:34Z",
       "workstream": "OADP",
       "ciChecks": [
-        {
-          "name": "ci/prow/5.2-ci-index",
-          "conclusion": "FAILURE"
-        },
-        {
-          "name": "ci/prow/5.2-images",
-          "conclusion": "FAILURE"
-        },
         {
           "name": "CodeRabbit",
           "conclusion": "SKIPPED"
@@ -8707,6 +8699,14 @@
         },
         {
           "name": "ci/prow/5.1-images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-images",
           "conclusion": "SUCCESS"
         },
         {
@@ -9929,7 +9929,7 @@
       ],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-11-30T16:43:10Z",
+      "updatedAt": "2026-11-30T19:35:43Z",
       "workstream": "Velero",
       "ciChecks": [
         {
@@ -9946,7 +9946,7 @@
         },
         {
           "name": "ci/prow/images",
-          "conclusion": "PENDING"
+          "conclusion": "FAILURE"
         },
         {
           "name": "CodeRabbit",
@@ -16046,7 +16046,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-11-30T19:08:46Z",
+    "updatedAt": "2026-11-30T20:10:39Z",
     "needsReview": [
       {
         "number": 68,
@@ -16489,7 +16489,7 @@
           "approved",
           "rehearsals-ack"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16684,7 +16684,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 80,
+        "waitingDays": 81,
         "updatedAt": "2026-09-10T20:07:54Z"
       },
       {
@@ -17034,7 +17034,7 @@
           "size/XL",
           "area/tide"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17916,7 +17916,7 @@
         "labels": [
           "lifecycle/rotten"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18135,35 +18135,6 @@
         "reason": "awaitingReview",
         "waitingDays": 5,
         "updatedAt": "2026-11-25T01:39:31Z"
-      },
-      {
-        "number": 2371,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "docs: AllNamespaces install mode design proposal",
-        "url": "https://github.com/openshift/oadp-operator/pull/2371",
-        "targetBranch": "oadp-dev",
-        "author": "Joeavaikath",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "lifecycle/stale",
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "shubham-pampattiwar"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 5,
-        "updatedAt": "2026-11-25T01:33:12Z"
       },
       {
         "number": 2473,
@@ -18403,7 +18374,7 @@
           "lifecycle/rotten",
           "dco-signoff: yes"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18481,6 +18452,35 @@
         "updatedAt": "2026-11-27T07:52:08Z"
       },
       {
+        "number": 2371,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "docs: AllNamespaces install mode design proposal",
+        "url": "https://github.com/openshift/oadp-operator/pull/2371",
+        "targetBranch": "oadp-dev",
+        "author": "Joeavaikath",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "lifecycle/stale",
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "shubham-pampattiwar"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-11-30T19:49:34Z"
+      },
+      {
         "number": 193,
         "repo": "openshift/velero-plugin-for-aws",
         "org": "openshift",
@@ -18507,7 +18507,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-11-30T16:43:10Z"
+        "updatedAt": "2026-11-30T19:35:43Z"
       },
       {
         "number": 96,
@@ -19200,7 +19200,7 @@
           "needs-approver-review",
           "approved-vep"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -19350,7 +19350,7 @@
           "approved",
           "jira/valid-reference"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
