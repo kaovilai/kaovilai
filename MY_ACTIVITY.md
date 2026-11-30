@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-01 — 2026-11-30
-> **Generated:** 2026-11-30 22:10:34 UTC
+> **Generated:** 2026-11-30 23:10:21 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,11 +234,11 @@
 ## PRs Reviewed (62)
 
 **velero-io** (42)
-- [#10844 Design: volume backup content exclusions](https://github.com/velero-io/velero/pull/10844) — velero-io/velero
+- [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
 - [#10911 docs: fix two section links in the restore reference](https://github.com/velero-io/velero/pull/10911) — velero-io/velero
+- [#10844 Design: volume backup content exclusions](https://github.com/velero-io/velero/pull/10844) — velero-io/velero
 - [#10899 [Backport release-1.18] Fix VGS backup failure when backup name exceeds 63 characters](https://github.com/velero-io/velero/pull/10899) — velero-io/velero
 - [#10629 Fix ReadyToStart backup recovery after restart](https://github.com/velero-io/velero/pull/10629) — velero-io/velero
-- [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
 - [#10907 build(deps): bump the github-actions group across 1 directory with 4 updates](https://github.com/velero-io/velero/pull/10907) — velero-io/velero
 - [#10924 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.160 to 0.0.163](https://github.com/velero-io/velero/pull/10924) — velero-io/velero
 - [#10906 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.160 to 0.0.162](https://github.com/velero-io/velero/pull/10906) — velero-io/velero
