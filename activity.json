@@ -3,11 +3,11 @@
     "start": "2026-09-02",
     "end": "2026-12-01"
   },
-  "generatedAt": "2026-12-01T00:42:09Z",
+  "generatedAt": "2026-12-01T06:26:47Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 62,
+    "prsReviewed": 63,
     "issuesCommented": 100,
     "issuesClosed": 90
   },
@@ -1817,6 +1817,24 @@
   ],
   "prsReviewed": [
     {
+      "number": 10923,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Add OpenContainer source label to Dockerfiles",
+      "url": "https://github.com/velero-io/velero/pull/10923",
+      "date": "2026-12-01T05:32:49Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 175,
+      "repo": "openshift/velero-plugin-for-microsoft-azure",
+      "org": "openshift",
+      "title": "Remove obsolete bz-on-pr-merge workflow",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175",
+      "date": "2026-12-01T01:31:36Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10654,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -1904,15 +1922,6 @@
       "title": "[release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.160 to 0.0.162",
       "url": "https://github.com/velero-io/velero/pull/10906",
       "date": "2026-11-28T19:13:09Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10923,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Add OpenContainer source label to Dockerfiles",
-      "url": "https://github.com/velero-io/velero/pull/10923",
-      "date": "2026-11-27T12:13:03Z",
       "workstream": "Velero"
     },
     {
@@ -2376,6 +2385,15 @@
     }
   ],
   "issuesCommented": [
+    {
+      "number": 2413,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "Poll: how to fix e2e-test-kubevirt-aws hitting the 2h Prow step timeout",
+      "url": "https://github.com/openshift/oadp-operator/issues/2413",
+      "date": "2026-12-01T01:01:45Z",
+      "workstream": "OADP"
+    },
     {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
@@ -3266,15 +3284,6 @@
       "url": "https://github.com/velero-io/velero/issues/9714",
       "date": "2026-10-27T15:03:31Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 6679,
-      "repo": "ceph/ceph-csi",
-      "org": "ceph",
-      "title": "rbd: Filesystem volume mounted without SELinux `context=` although CSIDriver sets `seLinuxMount: true`; non-root pods get EACCES (`unlabeled_t`)",
-      "url": "https://github.com/ceph/ceph-csi/issues/6679",
-      "date": "2026-10-27T06:12:31Z",
-      "workstream": "Uncategorized"
     }
   ],
   "issuesClosed": [
