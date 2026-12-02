@@ -1,13 +1,13 @@
 {
   "period": {
-    "start": "2026-09-02",
-    "end": "2026-12-01"
+    "start": "2026-09-03",
+    "end": "2026-12-02"
   },
-  "generatedAt": "2026-12-01T12:18:41Z",
+  "generatedAt": "2026-12-02T11:38:14Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 63,
+    "prsReviewed": 64,
     "issuesCommented": 100,
     "issuesClosed": 90
   },
@@ -1817,6 +1817,51 @@
   ],
   "prsReviewed": [
     {
+      "number": 10780,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "site: add a blog post on the CSI snapshot tests on kind",
+      "url": "https://github.com/velero-io/velero/pull/10780",
+      "date": "2026-12-02T10:06:54Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10870,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
+      "url": "https://github.com/velero-io/velero/pull/10870",
+      "date": "2026-12-02T10:06:52Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10936,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[1.19] Bump up CSI snapshot metadata",
+      "url": "https://github.com/velero-io/velero/pull/10936",
+      "date": "2026-12-02T06:58:28Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10899,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[Backport release-1.18] Fix VGS backup failure when backup name exceeds 63 characters",
+      "url": "https://github.com/velero-io/velero/pull/10899",
+      "date": "2026-12-01T16:05:50Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10901,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[Backport release-1.18] Fix ReadyToStart backup recovery after restart",
+      "url": "https://github.com/velero-io/velero/pull/10901",
+      "date": "2026-12-01T16:05:09Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10677,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -1835,30 +1880,12 @@
       "workstream": "Velero"
     },
     {
-      "number": 10901,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[Backport release-1.18] Fix ReadyToStart backup recovery after restart",
-      "url": "https://github.com/velero-io/velero/pull/10901",
-      "date": "2026-12-01T07:46:56Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 10900,
       "repo": "velero-io/velero",
       "org": "velero-io",
       "title": "[Backport release-1.19] Fix VGS backup failure when backup name exceeds 63 characters",
       "url": "https://github.com/velero-io/velero/pull/10900",
       "date": "2026-12-01T07:46:38Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10899,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[Backport release-1.18] Fix VGS backup failure when backup name exceeds 63 characters",
-      "url": "https://github.com/velero-io/velero/pull/10899",
-      "date": "2026-12-01T07:45:56Z",
       "workstream": "Velero"
     },
     {
@@ -2123,15 +2150,6 @@
       "workstream": "Velero"
     },
     {
-      "number": 10870,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
-      "url": "https://github.com/velero-io/velero/pull/10870",
-      "date": "2026-11-25T08:10:22Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 10848,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -2357,15 +2375,6 @@
       "workstream": "Velero"
     },
     {
-      "number": 10780,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "site: add a blog post on the CSI snapshot tests on kind",
-      "url": "https://github.com/velero-io/velero/pull/10780",
-      "date": "2026-11-20T17:20:04Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 10827,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -2386,13 +2395,22 @@
   ],
   "issuesCommented": [
     {
-      "number": 2413,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "Poll: how to fix e2e-test-kubevirt-aws hitting the 2h Prow step timeout",
-      "url": "https://github.com/openshift/oadp-operator/issues/2413",
-      "date": "2026-12-01T01:01:45Z",
-      "workstream": "OADP"
+      "number": 10726,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Repo maintenance reruns every 5 minutes after failures and runs against an Unavailable BSL",
+      "url": "https://github.com/velero-io/velero/issues/10726",
+      "date": "2026-12-02T09:35:54Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 9260,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Add CRD version compatibility validation during server startup",
+      "url": "https://github.com/velero-io/velero/issues/9260",
+      "date": "2026-12-02T01:45:31Z",
+      "workstream": "Velero"
     },
     {
       "number": 39,
@@ -2400,8 +2418,26 @@
       "org": "redhat-best-practices-for-k8s",
       "title": "Tracking Out of Date Golang Versions",
       "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
-      "date": "2026-11-30T18:32:20Z",
+      "date": "2026-12-02T01:21:18Z",
       "workstream": "Uncategorized"
+    },
+    {
+      "number": 8434,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Backups stuck Deleting because of \"filename too long\"",
+      "url": "https://github.com/velero-io/velero/issues/8434",
+      "date": "2026-12-01T15:45:38Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 2413,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "Poll: how to fix e2e-test-kubevirt-aws hitting the 2h Prow step timeout",
+      "url": "https://github.com/openshift/oadp-operator/issues/2413",
+      "date": "2026-12-01T01:01:45Z",
+      "workstream": "OADP"
     },
     {
       "number": 444,
@@ -3256,33 +3292,6 @@
       "title": "velero Restic restore aws efs Error",
       "url": "https://github.com/velero-io/velero/issues/4169",
       "date": "2026-10-27T17:02:55Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 5232,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "AWS EBS restore should use the KMS key specified in the storage class",
-      "url": "https://github.com/velero-io/velero/issues/5232",
-      "date": "2026-10-27T17:02:48Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 9396,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Velero cannot detect CSI driver ebs.csi.eks.amazonaws.com on EKS Auto Mode",
-      "url": "https://github.com/velero-io/velero/issues/9396",
-      "date": "2026-10-27T17:02:38Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 9714,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Verify ChangeId retrieve for Ceph",
-      "url": "https://github.com/velero-io/velero/issues/9714",
-      "date": "2026-10-27T15:03:31Z",
       "workstream": "Velero"
     }
   ],
