@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-03 — 2026-12-02
-> **Generated:** 2026-12-02 11:38:14 UTC
+> **Generated:** 2026-12-02 18:08:41 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,7 @@
 - [#51 fix(containers): recover from wedged Apple container runtime jobs instead of hanging](https://github.com/kaovilai/podm/pull/51) — kaovilai/podm
 ## PRs Reviewed (64)
 
-**velero-io** (43)
+**velero-io** (42)
 - [#10780 site: add a blog post on the CSI snapshot tests on kind](https://github.com/velero-io/velero/pull/10780) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10936 [1.19] Bump up CSI snapshot metadata](https://github.com/velero-io/velero/pull/10936) — velero-io/velero
@@ -276,7 +276,6 @@
 - [#10821 e2e: verify the restore in the VolumeGroupSnapshot case](https://github.com/velero-io/velero/pull/10821) — velero-io/velero
 - [#10861 Revert "e2e: verify the restore in the VolumeGroupSnapshot case"](https://github.com/velero-io/velero/pull/10861) — velero-io/velero
 - [#10827 print load affinity value not address](https://github.com/velero-io/velero/pull/10827) — velero-io/velero
-- [#338 [release-1.14] Make the S3 uploader inherit the client's RequestChecksumCalculation (cherry-pick #335)](https://github.com/velero-io/velero-plugin-for-aws/pull/338) — velero-io/velero-plugin-for-aws
 
 **openshift** (13)
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175) — openshift/velero-plugin-for-microsoft-azure
@@ -302,9 +301,12 @@
 - [#112 Merge https://github.com/kubevirt/kubevirt-velero-plugin:release-v0.8 (6cf0dc9) into oadp-1.5](https://github.com/migtools/kubevirt-velero-plugin/pull/112) — migtools/kubevirt-velero-plugin
 - [#385 RFE-9751: Add non-admin backup schedules](https://github.com/migtools/oadp-non-admin/pull/385) — migtools/oadp-non-admin
 - [#65 Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/65) — migtools/kopia
+
+**Other** (1)
+- [#228 chai-trigger: exponential backoff on rate-limited API calls](https://github.com/oadp-rebasebot/oadp-rebase/pull/228) — oadp-rebasebot/oadp-rebase
 ## Issues/PRs Commented On (100)
 
-**velero-io** (54)
+**velero-io** (53)
 - [#10726 Repo maintenance reruns every 5 minutes after failures and runs against an Unavailable BSL](https://github.com/velero-io/velero/issues/10726) — velero-io/velero
 - [#9260 Add CRD version compatibility validation during server startup](https://github.com/velero-io/velero/issues/9260) — velero-io/velero
 - [#8434 Backups stuck Deleting because of "filename too long"](https://github.com/velero-io/velero/issues/8434) — velero-io/velero
@@ -358,7 +360,6 @@
 - [#7760 Metrics for backup repository maintenance job](https://github.com/velero-io/velero/issues/7760) — velero-io/velero
 - [#8535 Repo maintenance - don't run backup/restore if repo maintenance fails in a row](https://github.com/velero-io/velero/issues/8535) — velero-io/velero
 - [#7858 Backup en AWS Outposts ](https://github.com/velero-io/velero/issues/7858) — velero-io/velero
-- [#4169 velero Restic restore aws efs Error](https://github.com/velero-io/velero/issues/4169) — velero-io/velero
 
 **openshift** (4)
 - [#2413 Poll: how to fix e2e-test-kubevirt-aws hitting the 2h Prow step timeout](https://github.com/openshift/oadp-operator/issues/2413) — openshift/oadp-operator
@@ -369,7 +370,8 @@
 **migtools** (1)
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
-**Other** (41)
+**Other** (42)
+- [#17014 [Bug]: After re-pairing, an environment's other routes keep the expired login, and removing a route deletes the new one](https://github.com/pingdotgg/t3code/issues/17014) — pingdotgg/t3code
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#444 Link community projects based on Sill in README.md](https://github.com/Saffsanity/sill/issues/444) — Saffsanity/sill
 - [#18959 VEP #25: CBT: completed VirtualMachineBackup can be overwritten with SourceLost due to a stale reconcile race](https://github.com/kubevirt/kubevirt/issues/18959) — kubevirt/kubevirt
