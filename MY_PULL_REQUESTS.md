@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-01 12:20:40 UTC
+> Last updated: 2026-12-02 11:38:59 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -88,6 +88,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #606](https://img.shields.io/badge/PR%20%23606-ready-green)](https://github.com/openshift/velero/pull/606) **openshift/velero** → `oadp-1.6` - Implement namespace selection by label in resource policy
 - [![PR #80](https://img.shields.io/badge/PR%20%2380-ready-green)](https://github.com/openshift/restic/pull/80) **openshift/restic** → `oadp-dev` - oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)
 - [![PR #82734](https://img.shields.io/badge/PR%20%2382734-ready-green)](https://github.com/openshift/release/pull/82734) **openshift/release** → `main` - ci-operator/config: switch OADP build_root from image_stream_tag to project_image
+- [![PR #89700](https://img.shields.io/badge/PR%20%2389700-ready-green)](https://github.com/openshift/release/pull/89700) **openshift/release** → `main` - velero-plugin-for-aws oadp-dev: bump image build memory limit to 6Gi
 - [![PR #89](https://img.shields.io/badge/PR%20%2389-ready-green)](https://github.com/openshift/oadp-must-gather/pull/89) **openshift/oadp-must-gather** → `oadp-dev` - update the golang version
 - [![PR #163](https://img.shields.io/badge/PR%20%23163-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-gcp/pull/163) **openshift/velero-plugin-for-gcp** → `oadp-dev` - Merge https://github.com/velero-io/velero-plugin-for-gcp:main (1e7b956) into oadp-dev
 - [![PR #174](https://img.shields.io/badge/PR%20%23174-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/174) **openshift/velero-plugin-for-microsoft-azure** → `oadp-dev` - Remove bz-pr-action GitHub Actions workflow

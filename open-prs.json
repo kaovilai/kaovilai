@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:20:40Z",
+  "updatedAt": "2026-12-02T11:38:59Z",
   "prs": [
     {
       "number": 5,
@@ -2235,7 +2235,7 @@
         "Area/Design",
         "has-changelog"
       ],
-      "updatedAt": "2026-11-27T09:07:35Z",
+      "updatedAt": "2026-12-02T06:34:25Z",
       "workstream": "Velero",
       "ciChecks": [
         {
@@ -2427,21 +2427,9 @@
         "Documentation",
         "has-changelog"
       ],
-      "updatedAt": "2026-12-01T07:19:32Z",
+      "updatedAt": "2026-12-01T13:12:27Z",
       "workstream": "Velero",
       "ciChecks": [
-        {
-          "name": "add-reviews",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "add-reviews",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "add-reviews",
-          "conclusion": "SKIPPED"
-        },
         {
           "name": "auto-approve",
           "conclusion": "SKIPPED"
@@ -2477,18 +2465,6 @@
         {
           "name": "get-go-version / extract",
           "conclusion": "SUCCESS"
-        },
-        {
-          "name": "re-request-review",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "re-request-review",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "re-request-review",
-          "conclusion": "SKIPPED"
         },
         {
           "name": "Run CI",
@@ -2807,15 +2783,15 @@
           "conclusion": "NEUTRAL"
         },
         {
-          "name": "Redirect rules - velero",
-          "conclusion": "NEUTRAL"
-        },
-        {
           "name": "CodeQL",
           "conclusion": "SUCCESS"
         },
         {
           "name": "DCO",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "Redirect rules - velero",
           "conclusion": "SUCCESS"
         },
         {
@@ -8600,10 +8576,6 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "ci/prow/5.0-e2e-test-kubevirt-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
           "name": "ci/prow/5.0-images",
           "conclusion": "SUCCESS"
         },
@@ -9635,6 +9607,81 @@
         },
         {
           "name": "ci/prow/prow-config-semantics",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/release-controller-config",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/yamllint",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 89700,
+      "repo": "openshift/release",
+      "org": "openshift",
+      "title": "velero-plugin-for-aws oadp-dev: bump image build memory limit to 6Gi",
+      "url": "https://github.com/openshift/release/pull/89700",
+      "targetBranch": "main",
+      "status": "ready",
+      "milestone": null,
+      "author": "redhat-chai-bot",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [],
+      "updatedAt": "2026-12-01T13:18:07Z",
+      "workstream": "Uncategorized",
+      "ciChecks": [
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/check-gh-automation",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/ci-operator-config",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/ci-operator-config-metadata",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/ci-operator-registry",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/commits-signed",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/core-valid",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/generated-config",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/openshift-image-mirror-mappings",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/ordered-prow-config",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/owners",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/prow-config-filenames",
           "conclusion": "SUCCESS"
         },
         {
@@ -12590,11 +12637,11 @@
       "isDraft": true,
       "labels": [
         "do-not-merge/work-in-progress",
-        "lifecycle/stale",
         "approved",
-        "needs-rebase"
+        "needs-rebase",
+        "lifecycle/rotten"
       ],
-      "updatedAt": "2026-10-26T09:31:04Z",
+      "updatedAt": "2026-12-02T00:54:43Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -12676,10 +12723,6 @@
         },
         {
           "name": "ci/prow/5.0-e2e-test-cli-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/5.0-e2e-test-kubevirt-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -16032,7 +16075,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-01T12:20:40Z",
+    "updatedAt": "2026-12-02T11:38:59Z",
     "needsReview": [
       {
         "number": 68,
@@ -16055,7 +16098,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 747,
+        "waitingDays": 748,
         "updatedAt": "2024-11-14T00:22:29Z"
       },
       {
@@ -16079,7 +16122,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 596,
+        "waitingDays": 597,
         "updatedAt": "2025-04-14T05:34:25Z"
       },
       {
@@ -16103,7 +16146,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 585,
+        "waitingDays": 586,
         "updatedAt": "2025-04-25T01:27:53Z"
       },
       {
@@ -16127,7 +16170,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 578,
+        "waitingDays": 579,
         "updatedAt": "2025-05-02T03:17:47Z"
       },
       {
@@ -16151,7 +16194,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 544,
+        "waitingDays": 545,
         "updatedAt": "2025-06-05T09:59:18Z"
       },
       {
@@ -16178,7 +16221,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 263,
+        "waitingDays": 264,
         "updatedAt": "2026-03-12T15:09:43Z"
       },
       {
@@ -16207,7 +16250,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 236,
+        "waitingDays": 237,
         "updatedAt": "2026-04-08T15:23:08Z"
       },
       {
@@ -16237,7 +16280,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 174,
+        "waitingDays": 175,
         "updatedAt": "2026-06-09T20:45:40Z"
       },
       {
@@ -16269,7 +16312,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 152,
+        "waitingDays": 153,
         "updatedAt": "2026-07-01T15:33:31Z"
       },
       {
@@ -16293,7 +16336,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 144,
+        "waitingDays": 145,
         "updatedAt": "2026-07-09T18:02:34Z"
       },
       {
@@ -16322,7 +16365,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 139,
+        "waitingDays": 140,
         "updatedAt": "2026-07-15T09:18:53Z"
       },
       {
@@ -16336,7 +16379,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16346,7 +16389,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 139,
+        "waitingDays": 140,
         "updatedAt": "2026-07-15T00:42:51Z"
       },
       {
@@ -16374,7 +16417,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 138,
+        "waitingDays": 139,
         "updatedAt": "2026-07-15T20:53:27Z"
       },
       {
@@ -16400,7 +16443,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 137,
+        "waitingDays": 138,
         "updatedAt": "2026-07-16T16:58:37Z"
       },
       {
@@ -16433,7 +16476,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 119,
+        "waitingDays": 120,
         "updatedAt": "2026-08-03T14:39:22Z"
       },
       {
@@ -16457,7 +16500,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 111,
+        "waitingDays": 112,
         "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
@@ -16475,7 +16518,7 @@
           "approved",
           "rehearsals-ack"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16488,7 +16531,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 111,
+        "waitingDays": 112,
         "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
@@ -16517,7 +16560,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 95,
+        "waitingDays": 96,
         "updatedAt": "2026-08-27T17:00:09Z"
       },
       {
@@ -16548,7 +16591,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 95,
+        "waitingDays": 96,
         "updatedAt": "2026-08-27T17:10:31Z"
       },
       {
@@ -16579,7 +16622,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 95,
+        "waitingDays": 96,
         "updatedAt": "2026-08-27T17:10:02Z"
       },
       {
@@ -16611,7 +16654,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 95,
+        "waitingDays": 96,
         "updatedAt": "2026-08-27T18:24:55Z"
       },
       {
@@ -16641,7 +16684,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 95,
+        "waitingDays": 96,
         "updatedAt": "2026-08-27T18:24:07Z"
       },
       {
@@ -16670,7 +16713,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 91,
+        "waitingDays": 92,
         "updatedAt": "2026-08-31T20:24:39Z"
       },
       {
@@ -16699,7 +16742,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 81,
+        "waitingDays": 82,
         "updatedAt": "2026-09-10T20:07:54Z"
       },
       {
@@ -16733,7 +16776,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 73,
+        "waitingDays": 74,
         "updatedAt": "2026-09-19T02:25:17Z"
       },
       {
@@ -16764,7 +16807,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 69,
+        "waitingDays": 70,
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
@@ -16797,41 +16840,8 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 62,
+        "waitingDays": 63,
         "updatedAt": "2026-09-29T18:16:07Z"
-      },
-      {
-        "number": 9910,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "feat: add CRD schema validation during server startup",
-        "url": "https://github.com/velero-io/velero/pull/9910",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "has-unit-tests",
-          "has-changelog",
-          "has-e2e-2tests",
-          "target/1.19.1"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "shubham-pampattiwar"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 62,
-        "updatedAt": "2026-09-29T21:00:44Z"
       },
       {
         "number": 123138,
@@ -16861,7 +16871,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 61,
+        "waitingDays": 62,
         "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
@@ -16889,7 +16899,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 54,
+        "waitingDays": 55,
         "updatedAt": "2026-10-07T18:19:44Z"
       },
       {
@@ -16918,7 +16928,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 54,
+        "waitingDays": 55,
         "updatedAt": "2026-10-07T18:19:36Z"
       },
       {
@@ -16947,7 +16957,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 48,
+        "waitingDays": 49,
         "updatedAt": "2026-10-14T03:13:06Z"
       },
       {
@@ -16976,7 +16986,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 41,
+        "waitingDays": 42,
         "updatedAt": "2026-10-20T23:42:58Z"
       },
       {
@@ -17004,7 +17014,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 35,
+        "waitingDays": 36,
         "updatedAt": "2026-10-26T16:36:39Z"
       },
       {
@@ -17024,7 +17034,7 @@
           "has-changelog",
           "Needs triage"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17034,7 +17044,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 35,
+        "waitingDays": 36,
         "updatedAt": "2026-10-27T07:49:22Z"
       },
       {
@@ -17067,7 +17077,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 34,
+        "waitingDays": 35,
         "updatedAt": "2026-10-28T00:56:31Z"
       },
       {
@@ -17100,7 +17110,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 33,
+        "waitingDays": 34,
         "updatedAt": "2026-10-29T00:08:40Z"
       },
       {
@@ -17129,7 +17139,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 33,
+        "waitingDays": 34,
         "updatedAt": "2026-10-28T20:14:37Z"
       },
       {
@@ -17159,7 +17169,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 30,
+        "waitingDays": 31,
         "updatedAt": "2026-11-01T09:31:39Z"
       },
       {
@@ -17192,7 +17202,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 29,
+        "waitingDays": 30,
         "updatedAt": "2026-11-02T07:27:53Z"
       },
       {
@@ -17212,7 +17222,7 @@
           "has-changelog",
           "target/1.19.1"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -17225,7 +17235,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 28,
+        "waitingDays": 29,
         "updatedAt": "2026-11-03T06:07:33Z"
       },
       {
@@ -17255,7 +17265,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 26,
+        "waitingDays": 27,
         "updatedAt": "2026-11-05T01:31:19Z"
       },
       {
@@ -17286,7 +17296,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 25,
+        "waitingDays": 26,
         "updatedAt": "2026-11-05T21:23:09Z"
       },
       {
@@ -17316,7 +17326,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 25,
+        "waitingDays": 26,
         "updatedAt": "2026-11-05T21:23:40Z"
       },
       {
@@ -17335,7 +17345,7 @@
           "kind/changelog-not-required",
           "E2E Tests"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -17345,7 +17355,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 23,
+        "waitingDays": 24,
         "updatedAt": "2026-11-08T05:26:06Z"
       },
       {
@@ -17375,7 +17385,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-11-08T23:22:37Z"
       },
       {
@@ -17404,7 +17414,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-11-08T12:45:01Z"
       },
       {
@@ -17433,7 +17443,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 21,
+        "waitingDays": 22,
         "updatedAt": "2026-11-09T13:57:21Z"
       },
       {
@@ -17452,7 +17462,7 @@
           "kind/changelog-not-required",
           "has-unit-tests"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17464,7 +17474,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 21,
+        "waitingDays": 22,
         "updatedAt": "2026-11-10T06:29:35Z"
       },
       {
@@ -17488,7 +17498,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 20,
+        "waitingDays": 21,
         "updatedAt": "2026-11-10T21:34:50Z"
       },
       {
@@ -17506,7 +17516,7 @@
         "labels": [
           "kind/changelog-not-required"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17516,7 +17526,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 20,
+        "waitingDays": 21,
         "updatedAt": "2026-11-11T03:36:17Z"
       },
       {
@@ -17544,7 +17554,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 20,
+        "waitingDays": 21,
         "updatedAt": "2026-11-11T03:26:04Z"
       },
       {
@@ -17570,7 +17580,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 20,
+        "waitingDays": 21,
         "updatedAt": "2026-11-11T03:26:22Z"
       },
       {
@@ -17596,7 +17606,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 20,
+        "waitingDays": 21,
         "updatedAt": "2026-11-11T08:07:08Z"
       },
       {
@@ -17634,7 +17644,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 19,
+        "waitingDays": 20,
         "updatedAt": "2026-11-11T12:34:50Z"
       },
       {
@@ -17648,7 +17658,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17661,7 +17671,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 19,
+        "waitingDays": 20,
         "updatedAt": "2026-11-12T10:29:14Z"
       },
       {
@@ -17692,7 +17702,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 18,
+        "waitingDays": 19,
         "updatedAt": "2026-11-13T02:45:32Z"
       },
       {
@@ -17723,7 +17733,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 17,
+        "waitingDays": 18,
         "updatedAt": "2026-11-14T09:31:51Z"
       },
       {
@@ -17754,7 +17764,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 17,
+        "waitingDays": 18,
         "updatedAt": "2026-11-14T05:42:26Z"
       },
       {
@@ -17783,7 +17793,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-11-16T06:58:11Z"
       },
       {
@@ -17807,7 +17817,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-11-16T09:33:27Z"
       },
       {
@@ -17840,32 +17850,8 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 14,
+        "waitingDays": 15,
         "updatedAt": "2026-11-17T01:31:33Z"
-      },
-      {
-        "number": 1187,
-        "repo": "n8n-io/nod",
-        "org": "n8n-io",
-        "title": "feat: run the local setup with Podman instead of Docker",
-        "url": "https://github.com/n8n-io/nod/pull/1187",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 12,
-        "updatedAt": "2026-11-19T11:43:38Z"
       },
       {
         "number": 2555,
@@ -17895,7 +17881,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 12,
+        "waitingDays": 13,
         "updatedAt": "2026-11-18T16:57:33Z"
       },
       {
@@ -17922,7 +17908,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 12,
+        "waitingDays": 13,
         "updatedAt": "2026-11-19T02:10:07Z"
       },
       {
@@ -17952,8 +17938,32 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 11,
+        "waitingDays": 12,
         "updatedAt": "2026-11-19T13:53:12Z"
+      },
+      {
+        "number": 1187,
+        "repo": "n8n-io/nod",
+        "org": "n8n-io",
+        "title": "feat: run the local setup with Podman instead of Docker",
+        "url": "https://github.com/n8n-io/nod/pull/1187",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 12,
+        "updatedAt": "2026-11-19T11:43:38Z"
       },
       {
         "number": 10032,
@@ -17981,7 +17991,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 10,
+        "waitingDays": 11,
         "updatedAt": "2026-11-21T08:30:44Z"
       },
       {
@@ -17998,7 +18008,7 @@
           "size/S",
           "lifecycle/stale"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18008,7 +18018,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 10,
+        "waitingDays": 11,
         "updatedAt": "2026-11-21T01:32:41Z"
       },
       {
@@ -18026,7 +18036,7 @@
         "labels": [
           "kind/changelog-not-required"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -18038,7 +18048,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 8,
+        "waitingDays": 9,
         "updatedAt": "2026-11-23T03:39:51Z"
       },
       {
@@ -18067,7 +18077,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-11-25T01:39:31Z"
       },
       {
@@ -18096,7 +18106,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-11-25T01:30:21Z"
       },
       {
@@ -18123,7 +18133,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-11-25T01:30:11Z"
       },
       {
@@ -18150,7 +18160,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-11-25T01:29:43Z"
       },
       {
@@ -18177,7 +18187,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-11-25T01:29:20Z"
       },
       {
@@ -18205,7 +18215,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-11-25T01:28:19Z"
       },
       {
@@ -18233,7 +18243,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-11-25T07:17:33Z"
       },
       {
@@ -18254,7 +18264,7 @@
           "lifecycle/rotten",
           "dco-signoff: yes"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18269,7 +18279,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-26T10:46:21Z"
       },
       {
@@ -18298,7 +18308,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T14:39:42Z"
       },
       {
@@ -18327,7 +18337,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T14:39:40Z"
       },
       {
@@ -18356,7 +18366,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T14:37:29Z"
       },
       {
@@ -18387,7 +18397,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T14:39:42Z"
       },
       {
@@ -18417,7 +18427,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T15:59:51Z"
       },
       {
@@ -18441,37 +18451,8 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T14:39:45Z"
-      },
-      {
-        "number": 10850,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Design: incremental block backups on storage that requires the base snapshot for delta",
-        "url": "https://github.com/velero-io/velero/pull/10850",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "Area/Design",
-          "has-changelog"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 4,
-        "updatedAt": "2026-11-27T09:07:35Z"
       },
       {
         "number": 2371,
@@ -18499,7 +18480,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-11-30T21:40:22Z"
       },
       {
@@ -18529,7 +18510,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-12-01T01:31:51Z"
       },
       {
@@ -18558,7 +18539,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-11-30T20:16:25Z"
       },
       {
@@ -18584,7 +18565,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-11-30T16:52:29Z"
       },
       {
@@ -18608,8 +18589,64 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-11-30T16:01:42Z"
+      },
+      {
+        "number": 89700,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "velero-plugin-for-aws oadp-dev: bump image build memory limit to 6Gi",
+        "url": "https://github.com/openshift/release/pull/89700",
+        "targetBranch": "main",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "Joeavaikath",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-01T13:18:07Z"
+      },
+      {
+        "number": 10850,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Design: incremental block backups on storage that requires the base snapshot for delta",
+        "url": "https://github.com/velero-io/velero/pull/10850",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "Area/Design",
+          "has-changelog"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-02T06:34:25Z"
       },
       {
         "number": 10918,
@@ -18639,7 +18676,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-01T07:19:32Z"
+        "updatedAt": "2026-12-01T13:12:27Z"
       }
     ],
     "approvedWaitingToLand": [
@@ -18668,7 +18705,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 236,
+        "waitingDays": 237,
         "updatedAt": "2026-04-08T15:22:30Z"
       },
       {
@@ -18696,7 +18733,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 137,
+        "waitingDays": 138,
         "updatedAt": "2026-07-16T17:00:18Z"
       },
       {
@@ -18726,7 +18763,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 130,
+        "waitingDays": 131,
         "updatedAt": "2026-07-23T20:59:18Z"
       },
       {
@@ -18757,7 +18794,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 117,
+        "waitingDays": 118,
         "updatedAt": "2026-08-05T14:29:52Z"
       },
       {
@@ -18789,7 +18826,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 101,
+        "waitingDays": 102,
         "updatedAt": "2026-08-21T13:48:45Z"
       },
       {
@@ -18817,7 +18854,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 98,
+        "waitingDays": 99,
         "updatedAt": "2026-08-24T20:54:41Z"
       },
       {
@@ -18843,7 +18880,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 98,
+        "waitingDays": 99,
         "updatedAt": "2026-08-24T20:54:27Z"
       },
       {
@@ -18869,7 +18906,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 98,
+        "waitingDays": 99,
         "updatedAt": "2026-08-24T20:54:48Z"
       },
       {
@@ -18895,7 +18932,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 98,
+        "waitingDays": 99,
         "updatedAt": "2026-08-24T20:55:14Z"
       },
       {
@@ -18923,7 +18960,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 71,
+        "waitingDays": 72,
         "updatedAt": "2026-09-21T09:31:14Z"
       },
       {
@@ -18949,7 +18986,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 71,
+        "waitingDays": 72,
         "updatedAt": "2026-09-21T09:30:33Z"
       },
       {
@@ -18977,7 +19014,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 71,
+        "waitingDays": 72,
         "updatedAt": "2026-09-21T09:30:53Z"
       },
       {
@@ -19005,7 +19042,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 71,
+        "waitingDays": 72,
         "updatedAt": "2026-09-21T08:00:35Z"
       },
       {
@@ -19034,7 +19071,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 62,
+        "waitingDays": 63,
         "updatedAt": "2026-09-29T14:23:27Z"
       },
       {
@@ -19066,7 +19103,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 54,
+        "waitingDays": 55,
         "updatedAt": "2026-10-07T18:19:21Z"
       },
       {
@@ -19097,7 +19134,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 54,
+        "waitingDays": 55,
         "updatedAt": "2026-10-08T08:32:21Z"
       },
       {
@@ -19129,7 +19166,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 48,
+        "waitingDays": 49,
         "updatedAt": "2026-10-14T00:43:53Z"
       },
       {
@@ -19159,7 +19196,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 46,
+        "waitingDays": 47,
         "updatedAt": "2026-10-16T07:49:57Z"
       },
       {
@@ -19192,7 +19229,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 42,
+        "waitingDays": 43,
         "updatedAt": "2026-10-19T21:25:48Z"
       },
       {
@@ -19224,7 +19261,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 38,
+        "waitingDays": 39,
         "updatedAt": "2026-10-23T22:16:54Z"
       },
       {
@@ -19254,7 +19291,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 38,
+        "waitingDays": 39,
         "updatedAt": "2026-10-23T22:09:08Z"
       },
       {
@@ -19280,7 +19317,7 @@
           "needs-approver-review",
           "approved-vep"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -19292,7 +19329,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 35,
+        "waitingDays": 36,
         "updatedAt": "2026-10-26T16:02:32Z"
       },
       {
@@ -19321,7 +19358,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 33,
+        "waitingDays": 34,
         "updatedAt": "2026-10-28T22:22:39Z"
       },
       {
@@ -19351,7 +19388,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 33,
+        "waitingDays": 34,
         "updatedAt": "2026-10-28T20:19:05Z"
       },
       {
@@ -19382,7 +19419,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 29,
+        "waitingDays": 30,
         "updatedAt": "2026-11-02T07:42:24Z"
       },
       {
@@ -19413,7 +19450,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 28,
+        "waitingDays": 29,
         "updatedAt": "2026-11-02T14:06:28Z"
       },
       {
@@ -19430,7 +19467,7 @@
           "approved",
           "jira/valid-reference"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -19442,7 +19479,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 26,
+        "waitingDays": 27,
         "updatedAt": "2026-11-04T17:27:37Z"
       },
       {
@@ -19509,7 +19546,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-11-16T01:32:03Z"
       },
       {
@@ -19542,7 +19579,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 13,
+        "waitingDays": 14,
         "updatedAt": "2026-11-18T02:52:59Z"
       },
       {
@@ -19573,7 +19610,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 11,
+        "waitingDays": 12,
         "updatedAt": "2026-11-19T13:52:00Z"
       },
       {
@@ -19601,7 +19638,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-11-25T01:28:47Z"
       },
       {
@@ -19632,7 +19669,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T17:13:36Z"
       },
       {
@@ -19663,7 +19700,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T17:21:07Z"
       },
       {
@@ -19694,7 +19731,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T17:18:18Z"
       },
       {
@@ -19725,7 +19762,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-11-25T17:15:13Z"
       },
       {
@@ -19753,8 +19790,73 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 4,
+        "waitingDays": 5,
         "updatedAt": "2026-11-26T17:03:22Z"
+      },
+      {
+        "number": 175,
+        "repo": "openshift/velero-plugin-for-gcp",
+        "org": "openshift",
+        "title": "Remove obsolete bz-on-pr-merge workflow",
+        "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/175",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "redhat-chai-bot"
+        ],
+        "labels": [
+          "approved",
+          "lifecycle/stale"
+        ],
+        "mergeStateStatus": "UNSTABLE",
+        "isApproved": true,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "APPROVED",
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "Joeavaikath",
+          "shubham-pampattiwar"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 2,
+        "updatedAt": "2026-11-30T09:32:12Z"
+      },
+      {
+        "number": 174,
+        "repo": "openshift/velero-plugin-for-microsoft-azure",
+        "org": "openshift",
+        "title": "Remove bz-pr-action GitHub Actions workflow",
+        "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/174",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "shubham-pampattiwar",
+          "redhat-chai-bot"
+        ],
+        "labels": [
+          "lifecycle/stale",
+          "approved",
+          "lgtm"
+        ],
+        "mergeStateStatus": "UNSTABLE",
+        "isApproved": true,
+        "hasProwApproval": true,
+        "hasGithubApproval": true,
+        "reviewDecision": "APPROVED",
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 2,
+        "updatedAt": "2026-11-30T09:31:22Z"
       },
       {
         "number": 69,
@@ -19788,71 +19890,6 @@
       },
       {
         "number": 175,
-        "repo": "openshift/velero-plugin-for-gcp",
-        "org": "openshift",
-        "title": "Remove obsolete bz-on-pr-merge workflow",
-        "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/175",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "redhat-chai-bot"
-        ],
-        "labels": [
-          "approved",
-          "lifecycle/stale"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": true,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "APPROVED",
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "Joeavaikath",
-          "shubham-pampattiwar"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 1,
-        "updatedAt": "2026-11-30T09:32:12Z"
-      },
-      {
-        "number": 174,
-        "repo": "openshift/velero-plugin-for-microsoft-azure",
-        "org": "openshift",
-        "title": "Remove bz-pr-action GitHub Actions workflow",
-        "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/174",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "shubham-pampattiwar",
-          "redhat-chai-bot"
-        ],
-        "labels": [
-          "lifecycle/stale",
-          "approved",
-          "lgtm"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": true,
-        "reviewDecision": "APPROVED",
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 1,
-        "updatedAt": "2026-11-30T09:31:22Z"
-      },
-      {
-        "number": 175,
         "repo": "openshift/velero-plugin-for-microsoft-azure",
         "org": "openshift",
         "title": "Remove obsolete bz-on-pr-merge workflow",
@@ -19881,7 +19918,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-12-01T01:31:36Z"
       }
     ]
