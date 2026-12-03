@@ -1,17 +1,26 @@
 {
   "period": {
-    "start": "2026-09-03",
-    "end": "2026-12-02"
+    "start": "2026-09-04",
+    "end": "2026-12-03"
   },
-  "generatedAt": "2026-12-02T18:08:41Z",
+  "generatedAt": "2026-12-03T14:42:47Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 64,
+    "prsReviewed": 63,
     "issuesCommented": 100,
-    "issuesClosed": 90
+    "issuesClosed": 92
   },
   "prsMerged": [
+    {
+      "number": 229,
+      "repo": "oadp-rebasebot/oadp-rebase",
+      "org": "oadp-rebasebot",
+      "title": "chai-trigger: poll runs on the app installation token",
+      "url": "https://github.com/oadp-rebasebot/oadp-rebase/pull/229",
+      "date": "2026-12-02T19:03:58Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 2441,
       "repo": "storytold/craft-anything",
@@ -902,18 +911,18 @@
       "url": "https://github.com/kaovilai/kaovilai/pull/82",
       "date": "2026-11-11T16:35:26Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 646,
-      "repo": "kaovilai/dotfiles",
-      "org": "kaovilai",
-      "title": "docs: hosted-only reviewer note post-merge touch-ups",
-      "url": "https://github.com/kaovilai/dotfiles/pull/646",
-      "date": "2026-11-11T16:31:21Z",
-      "workstream": "Uncategorized"
     }
   ],
   "prsOpened": [
+    {
+      "number": 229,
+      "repo": "oadp-rebasebot/oadp-rebase",
+      "org": "oadp-rebasebot",
+      "title": "chai-trigger: poll runs on the app installation token",
+      "url": "https://github.com/oadp-rebasebot/oadp-rebase/pull/229",
+      "date": "2026-12-02T18:04:45Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 668,
       "repo": "kaovilai/dotfiles",
@@ -1804,18 +1813,27 @@
       "url": "https://github.com/kaovilai/podm/pull/51",
       "date": "2026-11-11T19:02:07Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 2551,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "e2e: VMB backup-type parity with oadp-dev + legacy status.type fallback for 4.22",
-      "url": "https://github.com/openshift/oadp-operator/pull/2551",
-      "date": "2026-11-11T19:00:28Z",
-      "workstream": "OADP"
     }
   ],
   "prsReviewed": [
+    {
+      "number": 2488,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "Enable AllNamespaces install mode with multi-tenant DPA support",
+      "url": "https://github.com/openshift/oadp-operator/pull/2488",
+      "date": "2026-12-02T20:49:36Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 96,
+      "repo": "openshift/velero-plugin-for-csi",
+      "org": "openshift",
+      "title": "Skip Auto Request Review on openshift fork",
+      "url": "https://github.com/openshift/velero-plugin-for-csi/pull/96",
+      "date": "2026-12-02T18:12:03Z",
+      "workstream": "Velero"
+    },
     {
       "number": 228,
       "repo": "oadp-rebasebot/oadp-rebase",
@@ -1824,6 +1842,15 @@
       "url": "https://github.com/oadp-rebasebot/oadp-rebase/pull/228",
       "date": "2026-12-02T18:07:33Z",
       "workstream": "Uncategorized"
+    },
+    {
+      "number": 10870,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
+      "url": "https://github.com/velero-io/velero/pull/10870",
+      "date": "2026-12-02T18:05:29Z",
+      "workstream": "Velero"
     },
     {
       "number": 10780,
@@ -1835,12 +1862,12 @@
       "workstream": "Velero"
     },
     {
-      "number": 10870,
-      "repo": "velero-io/velero",
+      "number": 349,
+      "repo": "velero-io/velero-plugin-for-aws",
       "org": "velero-io",
-      "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
-      "url": "https://github.com/velero-io/velero/pull/10870",
-      "date": "2026-12-02T18:05:29Z",
+      "title": "Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager",
+      "url": "https://github.com/velero-io/velero-plugin-for-aws/pull/349",
+      "date": "2026-12-02T17:39:50Z",
       "workstream": "Velero"
     },
     {
@@ -1997,21 +2024,12 @@
       "workstream": "Velero"
     },
     {
-      "number": 349,
-      "repo": "velero-io/velero-plugin-for-aws",
-      "org": "velero-io",
-      "title": "Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager",
-      "url": "https://github.com/velero-io/velero-plugin-for-aws/pull/349",
-      "date": "2026-11-27T07:43:48Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 200,
       "repo": "migtools/udistribution",
       "org": "migtools",
       "title": "Bump the go-security group across 1 directory with 2 updates",
       "url": "https://github.com/migtools/udistribution/pull/200",
-      "date": "2026-11-27T01:33:08Z",
+      "date": "2026-12-03T01:28:32Z",
       "workstream": "Uncategorized"
     },
     {
@@ -2168,15 +2186,6 @@
       "workstream": "Velero"
     },
     {
-      "number": 2488,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "Enable AllNamespaces install mode with multi-tenant DPA support",
-      "url": "https://github.com/openshift/oadp-operator/pull/2488",
-      "date": "2026-11-25T01:32:26Z",
-      "workstream": "OADP"
-    },
-    {
       "number": 2521,
       "repo": "openshift/oadp-operator",
       "org": "openshift",
@@ -2321,15 +2330,6 @@
       "workstream": "Velero"
     },
     {
-      "number": 166,
-      "repo": "openshift/velero-plugin-for-microsoft-azure",
-      "org": "openshift",
-      "title": "Add PrasadJoshi12 as approver and reviewer",
-      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/166",
-      "date": "2026-11-23T06:11:42Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 10867,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -2382,26 +2382,71 @@
       "url": "https://github.com/velero-io/velero/pull/10861",
       "date": "2026-11-21T12:40:45Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 10827,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "print load affinity value not address",
-      "url": "https://github.com/velero-io/velero/pull/10827",
-      "date": "2026-11-18T19:28:45Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
+    {
+      "number": 18959,
+      "repo": "kubevirt/kubevirt",
+      "org": "kubevirt",
+      "title": "VEP #25: CBT: completed VirtualMachineBackup can be overwritten with SourceLost due to a stale reconcile race",
+      "url": "https://github.com/kubevirt/kubevirt/issues/18959",
+      "date": "2026-12-03T11:24:29Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
+      "number": 39,
+      "repo": "redhat-best-practices-for-k8s/telco-bot",
+      "org": "redhat-best-practices-for-k8s",
+      "title": "Tracking Out of Date Golang Versions",
+      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
+      "date": "2026-12-03T06:22:00Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 17014,
       "repo": "pingdotgg/t3code",
       "org": "pingdotgg",
       "title": "[Bug]: After re-pairing, an environment's other routes keep the expired login, and removing a route deletes the new one",
       "url": "https://github.com/pingdotgg/t3code/issues/17014",
-      "date": "2026-12-02T16:23:19Z",
+      "date": "2026-12-03T04:34:08Z",
       "workstream": "Uncategorized"
+    },
+    {
+      "number": 481,
+      "repo": "actions/setup-go",
+      "org": "actions",
+      "title": "Support using a later patch release than what's in go.mod",
+      "url": "https://github.com/actions/setup-go/issues/481",
+      "date": "2026-12-03T03:04:58Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 1032,
+      "repo": "duplicati/duplicati",
+      "org": "duplicati",
+      "title": "If system disk is SSD and backups are large, Duplicati's default options will cause write-wear",
+      "url": "https://github.com/duplicati/duplicati/issues/1032",
+      "date": "2026-12-03T01:54:19Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 8654,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Velero backups failing due to blob missing from the repository",
+      "url": "https://github.com/velero-io/velero/issues/8654",
+      "date": "2026-12-03T01:48:10Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10544,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "CRD schema check: self-resolution for `strict` mode failures (`/readyz` instead of crash-loop)",
+      "url": "https://github.com/velero-io/velero/issues/10544",
+      "date": "2026-12-03T01:48:02Z",
+      "workstream": "Velero"
     },
     {
       "number": 10726,
@@ -2420,15 +2465,6 @@
       "url": "https://github.com/velero-io/velero/issues/9260",
       "date": "2026-12-02T01:45:31Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 39,
-      "repo": "redhat-best-practices-for-k8s/telco-bot",
-      "org": "redhat-best-practices-for-k8s",
-      "title": "Tracking Out of Date Golang Versions",
-      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
-      "date": "2026-12-02T01:21:18Z",
-      "workstream": "Uncategorized"
     },
     {
       "number": 8434,
@@ -2483,15 +2519,6 @@
       "url": "https://github.com/velero-io/velero/issues/9963",
       "date": "2026-11-27T01:36:36Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 18959,
-      "repo": "kubevirt/kubevirt",
-      "org": "kubevirt",
-      "title": "VEP #25: CBT: completed VirtualMachineBackup can be overwritten with SourceLost due to a stale reconcile race",
-      "url": "https://github.com/kubevirt/kubevirt/issues/18959",
-      "date": "2026-11-26T10:46:21Z",
-      "workstream": "KubeVirt Data Mover"
     },
     {
       "number": 18950,
@@ -2656,15 +2683,6 @@
       "workstream": "Uncategorized"
     },
     {
-      "number": 10544,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "CRD schema check: self-resolution for `strict` mode failures (`/readyz` instead of crash-loop)",
-      "url": "https://github.com/velero-io/velero/issues/10544",
-      "date": "2026-11-19T01:36:21Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 8668,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -2825,15 +2843,6 @@
       "url": "https://github.com/kubevirt/kubevirt/issues/17875",
       "date": "2026-11-16T08:48:22Z",
       "workstream": "KubeVirt Data Mover"
-    },
-    {
-      "number": 8654,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Velero backups failing due to blob missing from the repository",
-      "url": "https://github.com/velero-io/velero/issues/8654",
-      "date": "2026-11-16T01:38:52Z",
-      "workstream": "Velero"
     },
     {
       "number": 5342,
@@ -3275,27 +3284,27 @@
       "url": "https://github.com/velero-io/velero/issues/7760",
       "date": "2026-10-27T17:03:16Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 8535,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Repo maintenance - don't run backup/restore if repo maintenance fails in a row",
-      "url": "https://github.com/velero-io/velero/issues/8535",
-      "date": "2026-10-27T17:03:08Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 7858,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Backup en AWS Outposts ",
-      "url": "https://github.com/velero-io/velero/issues/7858",
-      "date": "2026-10-27T17:03:01Z",
-      "workstream": "Velero"
     }
   ],
   "issuesClosed": [
+    {
+      "number": 10544,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "CRD schema check: self-resolution for `strict` mode failures (`/readyz` instead of crash-loop)",
+      "url": "https://github.com/velero-io/velero/issues/10544",
+      "date": "2026-12-03T01:48:02Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10546,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Design follow-up: detect/handle CRD-ahead-of-server (extra field) compatibility case",
+      "url": "https://github.com/velero-io/velero/issues/10546",
+      "date": "2026-12-03T01:47:58Z",
+      "workstream": "Velero"
+    },
     {
       "number": 132770,
       "repo": "NousResearch/hermes-agent",
