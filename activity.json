@@ -3,11 +3,11 @@
     "start": "2026-09-04",
     "end": "2026-12-03"
   },
-  "generatedAt": "2026-12-03T14:42:47Z",
+  "generatedAt": "2026-12-03T22:01:49Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 63,
+    "prsReviewed": 65,
     "issuesCommented": 100,
     "issuesClosed": 92
   },
@@ -1817,6 +1817,24 @@
   ],
   "prsReviewed": [
     {
+      "number": 10935,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "docs: fix AWS backup locations in the migration guide",
+      "url": "https://github.com/velero-io/velero/pull/10935",
+      "date": "2026-12-03T19:20:42Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10940,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[Backport release-1.19] fix(kopia): fix block restore write loop slice bounds",
+      "url": "https://github.com/velero-io/velero/pull/10940",
+      "date": "2026-12-03T17:58:53Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 2488,
       "repo": "openshift/oadp-operator",
       "org": "openshift",
@@ -2385,6 +2403,24 @@
     }
   ],
   "issuesCommented": [
+    {
+      "number": 1997,
+      "repo": "cncf/mentoring",
+      "org": "cncf",
+      "title": "[CNCF LFX Proposal] Velero CSI E2E Testing",
+      "url": "https://github.com/cncf/mentoring/issues/1997",
+      "date": "2026-12-03T17:23:00Z",
+      "workstream": "CNCF Landscape"
+    },
+    {
+      "number": 190,
+      "repo": "EmixamPP/linux-enable-ir-emitter",
+      "org": "EmixamPP",
+      "title": "Web Camera is broken",
+      "url": "https://github.com/EmixamPP/linux-enable-ir-emitter/issues/190",
+      "date": "2026-12-03T16:29:14Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 18959,
       "repo": "kubevirt/kubevirt",
@@ -3265,24 +3301,6 @@
       "title": "Issue with Velero Restore : Azure disk PV Created with Old SKU Despite Updated Storage Class",
       "url": "https://github.com/velero-io/velero/issues/8401",
       "date": "2026-10-27T17:03:29Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 9866,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Kopia Repository Folder Not Cleaned Up from MinIO After Backup Deletion and Full Maintenance",
-      "url": "https://github.com/velero-io/velero/issues/9866",
-      "date": "2026-10-27T17:03:23Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 7760,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Metrics for backup repository maintenance job",
-      "url": "https://github.com/velero-io/velero/issues/7760",
-      "date": "2026-10-27T17:03:16Z",
       "workstream": "Velero"
     }
   ],
