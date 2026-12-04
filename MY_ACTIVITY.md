@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-05 — 2026-12-04
-> **Generated:** 2026-12-04 11:28:42 UTC
+> **Generated:** 2026-12-04 20:38:38 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 66 |
+| PRs Reviewed | 67 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 92 |
 
@@ -124,7 +124,9 @@
 - [#82 Ignore assets/profile in Imgbot](https://github.com/kaovilai/kaovilai/pull/82) — kaovilai/kaovilai
 ## PRs Opened (100)
 
-**velero-io** (7)
+**velero-io** (9)
+- [#10956 fix(test): update GetCACertFromBSL call to new BSL-object signature](https://github.com/velero-io/velero/pull/10956) — velero-io/velero
+- [#10955 backport: reapply source PR's release-scoped labels on backport PRs](https://github.com/velero-io/velero/pull/10955) — velero-io/velero
 - [#10918 Show data mover activities in backup and restore describe](https://github.com/velero-io/velero/pull/10918) — velero-io/velero
 - [#10908 Fix namespace deletion race in CSI E2E tests](https://github.com/velero-io/velero/pull/10908) — velero-io/velero
 - [#10904 backport: hint Copilot conflict resolution on conflicted backport PRs](https://github.com/velero-io/velero/pull/10904) — velero-io/velero
@@ -147,7 +149,7 @@
 - [#67 oadp-bot: auto-approve rebasebot-app PRs (oadp-1.5)](https://github.com/migtools/kopia/pull/67) — migtools/kopia
 - [#66 oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)](https://github.com/migtools/kopia/pull/66) — migtools/kopia
 
-**Other** (83)
+**Other** (81)
 - [#229 chai-trigger: poll runs on the app installation token](https://github.com/oadp-rebasebot/oadp-rebase/pull/229) — oadp-rebasebot/oadp-rebase
 - [#668 Generate fleet launchers immediately in scripted shells (zsh -ic)](https://github.com/kaovilai/dotfiles/pull/668) — kaovilai/dotfiles
 - [#446 iOS: Add an address to a saved Mac without pairing again](https://github.com/Saffsanity/sill/pull/446) — Saffsanity/sill
@@ -229,13 +231,12 @@
 - [#211 fix(checks): prevent duplicate Test/Override buttons from overlapping injects](https://github.com/kaovilai/github-bot-command-palette/pull/211) — kaovilai/github-bot-command-palette
 - [#58 ci(wire-contract): record real podman + docker CLI requests against a mock socket — upstream drift detection](https://github.com/kaovilai/podm/pull/58) — kaovilai/podm
 - [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
-- [#56 fix(build): tag every requested image, emit aux, honor quiet](https://github.com/kaovilai/podm/pull/56) — kaovilai/podm
-- [#51 fix(containers): recover from wedged Apple container runtime jobs instead of hanging](https://github.com/kaovilai/podm/pull/51) — kaovilai/podm
-## PRs Reviewed (66)
+## PRs Reviewed (67)
 
-**velero-io** (44)
-- [#10944 docs: add Oreon IT to ADOPTERS.md](https://github.com/velero-io/velero/pull/10944) — velero-io/velero
+**velero-io** (45)
+- [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
 - [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
+- [#10944 docs: add Oreon IT to ADOPTERS.md](https://github.com/velero-io/velero/pull/10944) — velero-io/velero
 - [#10935 docs: fix AWS backup locations in the migration guide](https://github.com/velero-io/velero/pull/10935) — velero-io/velero
 - [#10940 [Backport release-1.19] fix(kopia): fix block restore write loop slice bounds](https://github.com/velero-io/velero/pull/10940) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
@@ -309,6 +310,7 @@
 ## Issues/PRs Commented On (100)
 
 **velero-io** (48)
+- [#8668 Download Links for S3 Bucket content are broken when using SSE-C encryption](https://github.com/velero-io/velero/issues/8668) — velero-io/velero
 - [#8654 Velero backups failing due to blob missing from the repository](https://github.com/velero-io/velero/issues/8654) — velero-io/velero
 - [#10544 CRD schema check: self-resolution for `strict` mode failures (`/readyz` instead of crash-loop)](https://github.com/velero-io/velero/issues/10544) — velero-io/velero
 - [#10726 Repo maintenance reruns every 5 minutes after failures and runs against an Unavailable BSL](https://github.com/velero-io/velero/issues/10726) — velero-io/velero
@@ -327,7 +329,6 @@
 - [#10875 Shared warm repository cache volume per BackupRepository, refreshed by maintenance jobs](https://github.com/velero-io/velero/issues/10875) — velero-io/velero
 - [#7728 Enable TLS for MinIO in nightly E2E test](https://github.com/velero-io/velero/issues/7728) — velero-io/velero
 - [#10265 Technical Debt: Remove `context.TODO()` in `pkg/util/kube and pkg/util/podvolume`](https://github.com/velero-io/velero/issues/10265) — velero-io/velero
-- [#8668 Download Links for S3 Bucket content are broken when using SSE-C encryption](https://github.com/velero-io/velero/issues/8668) — velero-io/velero
 - [#10437 `velero server`'s shutdown grace period is hardcoded to 30s, ignoring `terminationGracePeriodSeconds`](https://github.com/velero-io/velero/issues/10437) — velero-io/velero
 - [#4707 restore with object metadata.ownerreference and metadata.finalizer](https://github.com/velero-io/velero/issues/4707) — velero-io/velero
 - [#10693 Block data mover: backup deletion does not delete retained volume snapshots (design Volume Snapshot Retention L370-371, L474 not implemented)](https://github.com/velero-io/velero/issues/10693) — velero-io/velero
@@ -368,14 +369,14 @@
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
 **Other** (47)
+- [#1032 If system disk is SSD and backups are large, Duplicati's default options will cause write-wear](https://github.com/duplicati/duplicati/issues/1032) — duplicati/duplicati
+- [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#760 command lookup from `.zsh_sessions` do not correctly get selected.](https://github.com/marlonrichert/zsh-autocomplete/issues/760) — marlonrichert/zsh-autocomplete
 - [#1997 [CNCF LFX Proposal] Velero CSI E2E Testing](https://github.com/cncf/mentoring/issues/1997) — cncf/mentoring
 - [#190 Web Camera is broken](https://github.com/EmixamPP/linux-enable-ir-emitter/issues/190) — EmixamPP/linux-enable-ir-emitter
 - [#18959 VEP #25: CBT: completed VirtualMachineBackup can be overwritten with SourceLost due to a stale reconcile race](https://github.com/kubevirt/kubevirt/issues/18959) — kubevirt/kubevirt
-- [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#17014 [Bug]: After re-pairing, an environment's other routes keep the expired login, and removing a route deletes the new one](https://github.com/pingdotgg/t3code/issues/17014) — pingdotgg/t3code
 - [#481 Support using a later patch release than what's in go.mod](https://github.com/actions/setup-go/issues/481) — actions/setup-go
-- [#1032 If system disk is SSD and backups are large, Duplicati's default options will cause write-wear](https://github.com/duplicati/duplicati/issues/1032) — duplicati/duplicati
 - [#444 Link community projects based on Sill in README.md](https://github.com/Saffsanity/sill/issues/444) — Saffsanity/sill
 - [#18950 VEP #25: CBT: VirtualMachineBackup status freezes indefinitely while target PVC attach is pending](https://github.com/kubevirt/kubevirt/issues/18950) — kubevirt/kubevirt
 - [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi

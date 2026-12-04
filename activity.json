@@ -3,11 +3,11 @@
     "start": "2026-09-05",
     "end": "2026-12-04"
   },
-  "generatedAt": "2026-12-04T11:28:42Z",
+  "generatedAt": "2026-12-04T20:38:38Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 66,
+    "prsReviewed": 67,
     "issuesCommented": 100,
     "issuesClosed": 92
   },
@@ -915,6 +915,24 @@
   ],
   "prsOpened": [
     {
+      "number": 10956,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "fix(test): update GetCACertFromBSL call to new BSL-object signature",
+      "url": "https://github.com/velero-io/velero/pull/10956",
+      "date": "2026-12-04T20:21:23Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10955,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "backport: reapply source PR's release-scoped labels on backport PRs",
+      "url": "https://github.com/velero-io/velero/pull/10955",
+      "date": "2026-12-04T20:11:00Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 229,
       "repo": "oadp-rebasebot/oadp-rebase",
       "org": "oadp-rebasebot",
@@ -1795,27 +1813,27 @@
       "url": "https://github.com/kaovilai/podm/pull/57",
       "date": "2026-11-11T23:57:29Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 56,
-      "repo": "kaovilai/podm",
-      "org": "kaovilai",
-      "title": "fix(build): tag every requested image, emit aux, honor quiet",
-      "url": "https://github.com/kaovilai/podm/pull/56",
-      "date": "2026-11-11T19:44:42Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 51,
-      "repo": "kaovilai/podm",
-      "org": "kaovilai",
-      "title": "fix(containers): recover from wedged Apple container runtime jobs instead of hanging",
-      "url": "https://github.com/kaovilai/podm/pull/51",
-      "date": "2026-11-11T19:02:07Z",
-      "workstream": "Uncategorized"
     }
   ],
   "prsReviewed": [
+    {
+      "number": 10954,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[Backport release-1.19] Add S3 SSE-C headers to download requests",
+      "url": "https://github.com/velero-io/velero/pull/10954",
+      "date": "2026-12-04T20:05:51Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10654,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Add S3 SSE-C headers to download requests",
+      "url": "https://github.com/velero-io/velero/pull/10654",
+      "date": "2026-12-04T20:02:22Z",
+      "workstream": "Velero"
+    },
     {
       "number": 10944,
       "repo": "velero-io/velero",
@@ -1833,15 +1851,6 @@
       "url": "https://github.com/migtools/udistribution/pull/200",
       "date": "2026-12-04T01:49:28Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10654,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Add S3 SSE-C headers to download requests",
-      "url": "https://github.com/velero-io/velero/pull/10654",
-      "date": "2026-12-04T01:14:56Z",
-      "workstream": "Velero"
     },
     {
       "number": 10935,
@@ -2413,6 +2422,33 @@
   ],
   "issuesCommented": [
     {
+      "number": 8668,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Download Links for S3 Bucket content are broken when using SSE-C encryption",
+      "url": "https://github.com/velero-io/velero/issues/8668",
+      "date": "2026-12-04T20:01:33Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 1032,
+      "repo": "duplicati/duplicati",
+      "org": "duplicati",
+      "title": "If system disk is SSD and backups are large, Duplicati's default options will cause write-wear",
+      "url": "https://github.com/duplicati/duplicati/issues/1032",
+      "date": "2026-12-04T16:14:59Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 39,
+      "repo": "redhat-best-practices-for-k8s/telco-bot",
+      "org": "redhat-best-practices-for-k8s",
+      "title": "Tracking Out of Date Golang Versions",
+      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
+      "date": "2026-12-04T14:29:13Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 760,
       "repo": "marlonrichert/zsh-autocomplete",
       "org": "marlonrichert",
@@ -2449,15 +2485,6 @@
       "workstream": "KubeVirt Data Mover"
     },
     {
-      "number": 39,
-      "repo": "redhat-best-practices-for-k8s/telco-bot",
-      "org": "redhat-best-practices-for-k8s",
-      "title": "Tracking Out of Date Golang Versions",
-      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
-      "date": "2026-12-03T06:22:00Z",
-      "workstream": "Uncategorized"
-    },
-    {
       "number": 17014,
       "repo": "pingdotgg/t3code",
       "org": "pingdotgg",
@@ -2473,15 +2500,6 @@
       "title": "Support using a later patch release than what's in go.mod",
       "url": "https://github.com/actions/setup-go/issues/481",
       "date": "2026-12-03T03:04:58Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 1032,
-      "repo": "duplicati/duplicati",
-      "org": "duplicati",
-      "title": "If system disk is SSD and backups are large, Duplicati's default options will cause write-wear",
-      "url": "https://github.com/duplicati/duplicati/issues/1032",
-      "date": "2026-12-03T01:54:19Z",
       "workstream": "Uncategorized"
     },
     {
@@ -2735,15 +2753,6 @@
       "url": "https://github.com/n8n-io/n8n/issues/36873",
       "date": "2026-11-19T04:18:05Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 8668,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Download Links for S3 Bucket content are broken when using SSE-C encryption",
-      "url": "https://github.com/velero-io/velero/issues/8668",
-      "date": "2026-11-18T10:56:06Z",
-      "workstream": "Velero"
     },
     {
       "number": 10437,
