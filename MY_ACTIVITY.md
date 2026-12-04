@@ -1,13 +1,13 @@
 # Activity Log
 
-> **Period:** 2026-09-04 — 2026-12-03
-> **Generated:** 2026-12-03 22:01:49 UTC
+> **Period:** 2026-09-05 — 2026-12-04
+> **Generated:** 2026-12-04 08:42:59 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 65 |
+| PRs Reviewed | 66 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 92 |
 
@@ -231,9 +231,11 @@
 - [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
 - [#56 fix(build): tag every requested image, emit aux, honor quiet](https://github.com/kaovilai/podm/pull/56) — kaovilai/podm
 - [#51 fix(containers): recover from wedged Apple container runtime jobs instead of hanging](https://github.com/kaovilai/podm/pull/51) — kaovilai/podm
-## PRs Reviewed (65)
+## PRs Reviewed (66)
 
-**velero-io** (43)
+**velero-io** (44)
+- [#10944 docs: add Oreon IT to ADOPTERS.md](https://github.com/velero-io/velero/pull/10944) — velero-io/velero
+- [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
 - [#10935 docs: fix AWS backup locations in the migration guide](https://github.com/velero-io/velero/pull/10935) — velero-io/velero
 - [#10940 [Backport release-1.19] fix(kopia): fix block restore write loop slice bounds](https://github.com/velero-io/velero/pull/10940) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
@@ -246,7 +248,6 @@
 - [#10923 Add OpenContainer source label to Dockerfiles](https://github.com/velero-io/velero/pull/10923) — velero-io/velero
 - [#10900 [Backport release-1.19] Fix VGS backup failure when backup name exceeds 63 characters](https://github.com/velero-io/velero/pull/10900) — velero-io/velero
 - [#10898 Fix schedule overlap checks for queued backups](https://github.com/velero-io/velero/pull/10898) — velero-io/velero
-- [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
 - [#10911 docs: fix two section links in the restore reference](https://github.com/velero-io/velero/pull/10911) — velero-io/velero
 - [#10844 Design: volume backup content exclusions](https://github.com/velero-io/velero/pull/10844) — velero-io/velero
 - [#10629 Fix ReadyToStart backup recovery after restart](https://github.com/velero-io/velero/pull/10629) — velero-io/velero
