@@ -1,13 +1,13 @@
 # Activity Log
 
-> **Period:** 2026-09-05 — 2026-12-04
-> **Generated:** 2026-12-04 20:38:38 UTC
+> **Period:** 2026-09-06 — 2026-12-05
+> **Generated:** 2026-12-05 00:31:21 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 67 |
+| PRs Reviewed | 69 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 92 |
 
@@ -231,9 +231,11 @@
 - [#211 fix(checks): prevent duplicate Test/Override buttons from overlapping injects](https://github.com/kaovilai/github-bot-command-palette/pull/211) — kaovilai/github-bot-command-palette
 - [#58 ci(wire-contract): record real podman + docker CLI requests against a mock socket — upstream drift detection](https://github.com/kaovilai/podm/pull/58) — kaovilai/podm
 - [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
-## PRs Reviewed (67)
+## PRs Reviewed (69)
 
-**velero-io** (45)
+**velero-io** (47)
+- [#10957 [Backport release-1.19] Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10957) — velero-io/velero
+- [#10942 Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10942) — velero-io/velero
 - [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
 - [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
 - [#10944 docs: add Oreon IT to ADOPTERS.md](https://github.com/velero-io/velero/pull/10944) — velero-io/velero
