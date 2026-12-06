@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-07 — 2026-12-06
-> **Generated:** 2026-12-06 06:19:11 UTC
+> **Generated:** 2026-12-06 12:15:28 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,6 +234,8 @@
 ## PRs Reviewed (72)
 
 **velero-io** (48)
+- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
+- [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10960 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208](https://github.com/velero-io/velero/pull/10960) — velero-io/velero
 - [#10961 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167](https://github.com/velero-io/velero/pull/10961) — velero-io/velero
 - [#10957 [Backport release-1.19] Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10957) — velero-io/velero
@@ -243,7 +245,6 @@
 - [#10944 docs: add Oreon IT to ADOPTERS.md](https://github.com/velero-io/velero/pull/10944) — velero-io/velero
 - [#10935 docs: fix AWS backup locations in the migration guide](https://github.com/velero-io/velero/pull/10935) — velero-io/velero
 - [#10940 [Backport release-1.19] fix(kopia): fix block restore write loop slice bounds](https://github.com/velero-io/velero/pull/10940) — velero-io/velero
-- [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10780 site: add a blog post on the CSI snapshot tests on kind](https://github.com/velero-io/velero/pull/10780) — velero-io/velero
 - [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
 - [#10936 [1.19] Bump up CSI snapshot metadata](https://github.com/velero-io/velero/pull/10936) — velero-io/velero
@@ -281,7 +282,6 @@
 - [#10853 Remove the useless cases for retained PV](https://github.com/velero-io/velero/pull/10853) — velero-io/velero
 - [#10869 build(deps): bump actions/setup-go from 7.0.0 to 7.1.0 in the github-actions group](https://github.com/velero-io/velero/pull/10869) — velero-io/velero
 - [#10868 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.198 to 0.2.202](https://github.com/velero-io/velero/pull/10868) — velero-io/velero
-- [#10821 e2e: verify the restore in the VolumeGroupSnapshot case](https://github.com/velero-io/velero/pull/10821) — velero-io/velero
 
 **openshift** (13)
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
