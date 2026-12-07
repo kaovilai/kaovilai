@@ -3,13 +3,13 @@
     "start": "2026-09-08",
     "end": "2026-12-07"
   },
-  "generatedAt": "2026-12-07T07:25:02Z",
+  "generatedAt": "2026-12-07T23:09:54Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 72,
+    "prsReviewed": 74,
     "issuesCommented": 100,
-    "issuesClosed": 93
+    "issuesClosed": 94
   },
   "prsMerged": [
     {
@@ -1817,6 +1817,51 @@
   ],
   "prsReviewed": [
     {
+      "number": 2535,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0",
+      "url": "https://github.com/openshift/oadp-operator/pull/2535",
+      "date": "2026-12-07T20:54:08Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 49,
+      "repo": "migtools/oadp-vmdp",
+      "org": "migtools",
+      "title": "Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6",
+      "url": "https://github.com/migtools/oadp-vmdp/pull/49",
+      "date": "2026-12-07T19:26:59Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 69,
+      "repo": "migtools/kopia",
+      "org": "migtools",
+      "title": "Merge https://github.com/project-velero/kopia:v0.22.3-velero-patch (d946b1e) into oadp-1.6",
+      "url": "https://github.com/migtools/kopia/pull/69",
+      "date": "2026-12-07T18:07:34Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 57,
+      "repo": "migtools/filebrowser",
+      "org": "migtools",
+      "title": "Merge https://github.com/filebrowser/filebrowser:v2.63.23 (e8a388f) into oadp-1.6",
+      "url": "https://github.com/migtools/filebrowser/pull/57",
+      "date": "2026-12-07T18:07:34Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 603,
+      "repo": "openshift/velero",
+      "org": "openshift",
+      "title": "Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder",
+      "url": "https://github.com/openshift/velero/pull/603",
+      "date": "2026-12-07T12:23:57Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 10960,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -2231,15 +2276,6 @@
       "workstream": "OADP"
     },
     {
-      "number": 2535,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0",
-      "url": "https://github.com/openshift/oadp-operator/pull/2535",
-      "date": "2026-11-25T16:47:34Z",
-      "workstream": "OADP"
-    },
-    {
       "number": 112,
       "repo": "migtools/kubevirt-velero-plugin",
       "org": "migtools",
@@ -2445,27 +2481,18 @@
       "url": "https://github.com/velero-io/velero/pull/10867",
       "date": "2026-11-23T03:40:30Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 10853,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Remove the useless cases for retained PV",
-      "url": "https://github.com/velero-io/velero/pull/10853",
-      "date": "2026-11-23T02:52:19Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10869,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "build(deps): bump actions/setup-go from 7.0.0 to 7.1.0 in the github-actions group",
-      "url": "https://github.com/velero-io/velero/pull/10869",
-      "date": "2026-11-22T18:09:55Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
+    {
+      "number": 39,
+      "repo": "redhat-best-practices-for-k8s/telco-bot",
+      "org": "redhat-best-practices-for-k8s",
+      "title": "Tracking Out of Date Golang Versions",
+      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
+      "date": "2026-12-07T18:37:30Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 481,
       "repo": "actions/setup-go",
@@ -2473,15 +2500,6 @@
       "title": "Support using a later patch release than what's in go.mod",
       "url": "https://github.com/actions/setup-go/issues/481",
       "date": "2026-12-07T05:47:37Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 39,
-      "repo": "redhat-best-practices-for-k8s/telco-bot",
-      "org": "redhat-best-practices-for-k8s",
-      "title": "Tracking Out of Date Golang Versions",
-      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
-      "date": "2026-12-06T15:20:55Z",
       "workstream": "Uncategorized"
     },
     {
@@ -3368,6 +3386,15 @@
     }
   ],
   "issuesClosed": [
+    {
+      "number": 6763,
+      "repo": "ceph/ceph-csi",
+      "org": "ceph",
+      "title": "rbd: GetMetadataAllocated/GetMetadataDelta fail for VolumeGroupSnapshot member snapshots (SetSnapByID on the clone image instead of the source image)",
+      "url": "https://github.com/ceph/ceph-csi/issues/6763",
+      "date": "2026-12-07T15:39:37Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 691,
       "repo": "ceph/ceph-csi-operator",
