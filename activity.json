@@ -1,15 +1,15 @@
 {
   "period": {
-    "start": "2026-09-07",
-    "end": "2026-12-06"
+    "start": "2026-09-08",
+    "end": "2026-12-07"
   },
-  "generatedAt": "2026-12-06T18:12:56Z",
+  "generatedAt": "2026-12-07T07:25:02Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 72,
     "issuesCommented": 100,
-    "issuesClosed": 92
+    "issuesClosed": 93
   },
   "prsMerged": [
     {
@@ -1817,6 +1817,33 @@
   ],
   "prsReviewed": [
     {
+      "number": 10960,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208",
+      "url": "https://github.com/velero-io/velero/pull/10960",
+      "date": "2026-12-07T03:24:31Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10961,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167",
+      "url": "https://github.com/velero-io/velero/pull/10961",
+      "date": "2026-12-07T03:20:13Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 56,
+      "repo": "migtools/filebrowser",
+      "org": "migtools",
+      "title": "chore(deps): bump vue-i18n from 11.4.14 to 11.4.22 in /frontend",
+      "url": "https://github.com/migtools/filebrowser/pull/56",
+      "date": "2026-12-06T23:07:30Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 10796,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -1853,24 +1880,6 @@
       "workstream": "Uncategorized"
     },
     {
-      "number": 10960,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208",
-      "url": "https://github.com/velero-io/velero/pull/10960",
-      "date": "2026-12-05T19:23:45Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10961,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167",
-      "url": "https://github.com/velero-io/velero/pull/10961",
-      "date": "2026-12-05T19:25:12Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 10957,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -1894,7 +1903,7 @@
       "org": "velero-io",
       "title": "[Backport release-1.19] Add S3 SSE-C headers to download requests",
       "url": "https://github.com/velero-io/velero/pull/10954",
-      "date": "2026-12-04T20:05:51Z",
+      "date": "2026-12-07T03:39:38Z",
       "workstream": "Velero"
     },
     {
@@ -2454,18 +2463,18 @@
       "url": "https://github.com/velero-io/velero/pull/10869",
       "date": "2026-11-22T18:09:55Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 10868,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.198 to 0.2.202",
-      "url": "https://github.com/velero-io/velero/pull/10868",
-      "date": "2026-11-22T17:50:46Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
+    {
+      "number": 481,
+      "repo": "actions/setup-go",
+      "org": "actions",
+      "title": "Support using a later patch release than what's in go.mod",
+      "url": "https://github.com/actions/setup-go/issues/481",
+      "date": "2026-12-07T05:47:37Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
@@ -2537,15 +2546,6 @@
       "url": "https://github.com/kubevirt/kubevirt/issues/18959",
       "date": "2026-12-03T11:24:29Z",
       "workstream": "KubeVirt Data Mover"
-    },
-    {
-      "number": 481,
-      "repo": "actions/setup-go",
-      "org": "actions",
-      "title": "Support using a later patch release than what's in go.mod",
-      "url": "https://github.com/actions/setup-go/issues/481",
-      "date": "2026-12-03T03:04:58Z",
-      "workstream": "Uncategorized"
     },
     {
       "number": 8654,
@@ -3368,6 +3368,15 @@
     }
   ],
   "issuesClosed": [
+    {
+      "number": 691,
+      "repo": "ceph/ceph-csi-operator",
+      "org": "ceph",
+      "title": "snapshot-metadata sidecar v1.2.0 enforces --audience: SnapshotMetadataService audience must match the Driver CR name",
+      "url": "https://github.com/ceph/ceph-csi-operator/issues/691",
+      "date": "2026-12-07T06:09:24Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 10544,
       "repo": "velero-io/velero",

@@ -1,7 +1,7 @@
 # Activity Log
 
-> **Period:** 2026-09-07 — 2026-12-06
-> **Generated:** 2026-12-06 18:12:56 UTC
+> **Period:** 2026-09-08 — 2026-12-07
+> **Generated:** 2026-12-07 07:25:02 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 72 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 92 |
+| Issues Closed | 93 |
 
 ---
 
@@ -233,11 +233,11 @@
 - [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
 ## PRs Reviewed (72)
 
-**velero-io** (48)
-- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
-- [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
+**velero-io** (47)
 - [#10960 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208](https://github.com/velero-io/velero/pull/10960) — velero-io/velero
 - [#10961 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167](https://github.com/velero-io/velero/pull/10961) — velero-io/velero
+- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
+- [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10957 [Backport release-1.19] Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10957) — velero-io/velero
 - [#10942 Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10942) — velero-io/velero
 - [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
@@ -281,7 +281,6 @@
 - [#10867 [release-1.17]: bump paketobuildpacks/run-jammy-tiny from 0.2.198 to 0.2.202](https://github.com/velero-io/velero/pull/10867) — velero-io/velero
 - [#10853 Remove the useless cases for retained PV](https://github.com/velero-io/velero/pull/10853) — velero-io/velero
 - [#10869 build(deps): bump actions/setup-go from 7.0.0 to 7.1.0 in the github-actions group](https://github.com/velero-io/velero/pull/10869) — velero-io/velero
-- [#10868 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.198 to 0.2.202](https://github.com/velero-io/velero/pull/10868) — velero-io/velero
 
 **openshift** (13)
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
@@ -298,7 +297,8 @@
 - [#607 Merge https://github.com/velero-io/velero:v1.16.2 (a608082) into oadp-1.5](https://github.com/openshift/velero/pull/607) — openshift/velero
 - [#608 Bump Go 1.25 → 1.26 and golangci-lint v2.5.0 → v2.15.0](https://github.com/openshift/velero/pull/608) — openshift/velero
 
-**migtools** (10)
+**migtools** (11)
+- [#56 chore(deps): bump vue-i18n from 11.4.14 to 11.4.22 in /frontend](https://github.com/migtools/filebrowser/pull/56) — migtools/filebrowser
 - [#55 chore(deps): bump dompurify from 3.4.12 to 3.5.0 in /frontend](https://github.com/migtools/filebrowser/pull/55) — migtools/filebrowser
 - [#51 chore(deps): bump dompurify from 3.4.12 to 3.4.17 in /frontend](https://github.com/migtools/filebrowser/pull/51) — migtools/filebrowser
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
@@ -374,6 +374,7 @@
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
 **Other** (47)
+- [#481 Support using a later patch release than what's in go.mod](https://github.com/actions/setup-go/issues/481) — actions/setup-go
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#17014 [Bug]: After re-pairing, an environment's other routes keep the expired login, and removing a route deletes the new one](https://github.com/pingdotgg/t3code/issues/17014) — pingdotgg/t3code
 - [#1032 If system disk is SSD and backups are large, Duplicati's default options will cause write-wear](https://github.com/duplicati/duplicati/issues/1032) — duplicati/duplicati
@@ -381,7 +382,6 @@
 - [#1997 [CNCF LFX Proposal] Velero CSI E2E Testing](https://github.com/cncf/mentoring/issues/1997) — cncf/mentoring
 - [#190 Web Camera is broken](https://github.com/EmixamPP/linux-enable-ir-emitter/issues/190) — EmixamPP/linux-enable-ir-emitter
 - [#18959 VEP #25: CBT: completed VirtualMachineBackup can be overwritten with SourceLost due to a stale reconcile race](https://github.com/kubevirt/kubevirt/issues/18959) — kubevirt/kubevirt
-- [#481 Support using a later patch release than what's in go.mod](https://github.com/actions/setup-go/issues/481) — actions/setup-go
 - [#444 Link community projects based on Sill in README.md](https://github.com/Saffsanity/sill/issues/444) — Saffsanity/sill
 - [#18950 VEP #25: CBT: VirtualMachineBackup status freezes indefinitely while target PVC attach is pending](https://github.com/kubevirt/kubevirt/issues/18950) — kubevirt/kubevirt
 - [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
@@ -421,7 +421,7 @@
 - [#2524 Clarify that pull_request_review_write create without event creates a pending review](https://github.com/github/github-mcp-server/issues/2524) — github/github-mcp-server
 - [#2525 `pull_request_review_write` combines create/submit/delete into one tool, making fine-grained permissions by method impossible](https://github.com/github/github-mcp-server/issues/2525) — github/github-mcp-server
 - [#17655 [Bug]: Composer: can't insert a second slash-command skill on the same line (needs Shift+Return)](https://github.com/pingdotgg/t3code/issues/17655) — pingdotgg/t3code
-## Issues Closed (92)
+## Issues Closed (93)
 
 **velero-io** (25)
 - [#10544 CRD schema check: self-resolution for `strict` mode failures (`/readyz` instead of crash-loop)](https://github.com/velero-io/velero/issues/10544) — velero-io/velero
@@ -462,7 +462,8 @@
 - [#448 Feature request: detect/reconcile SCC UID/GID-range mismatch on Namespace restore](https://github.com/openshift/openshift-velero-plugin/issues/448) — openshift/openshift-velero-plugin
 - [#2386 Expose kubevirt-datamover-controller --max-concurrent-data-movers via DPA CRD](https://github.com/openshift/oadp-operator/issues/2386) — openshift/oadp-operator
 
-**Other** (57)
+**Other** (58)
+- [#691 snapshot-metadata sidecar v1.2.0 enforces --audience: SnapshotMetadataService audience must match the Driver CR name](https://github.com/ceph/ceph-csi-operator/issues/691) — ceph/ceph-csi-operator
 - [#132770 fix(mcp): live enabled check right before OAuth browser-open; reconcile chore can silently skip a disabled server on multiplexed profiles](https://github.com/NousResearch/hermes-agent/issues/132770) — NousResearch/hermes-agent
 - [#203 <pass-name>: failed to generate OTP code.](https://github.com/pass-extension/pass-otp/issues/203) — pass-extension/pass-otp
 - [#32256 [Bug]: macOS Option+←/→ is rewritten to ESC b/f even in full-screen apps (vim, TUIs)](https://github.com/pingdotgg/t3code/issues/32256) — pingdotgg/t3code
