@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-08 01:38:49 UTC
+> Last updated: 2026-12-08 06:09:59 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -13,7 +13,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #10699](https://img.shields.io/badge/PR%20%2310699-ready-green)](https://github.com/velero-io/velero/pull/10699) **velero-io/velero** → `main` - Delete the in-place restore baseline snapshot under a Retain class
 - [![PR #10710](https://img.shields.io/badge/PR%20%2310710-ready-green)](https://github.com/velero-io/velero/pull/10710) **velero-io/velero** → `main` - Clean up CSI VolumeSnapshots of failed backups outside the Velero namespace
 - [![PR #10798](https://img.shields.io/badge/PR%20%2310798-ready-green)](https://github.com/velero-io/velero/pull/10798) **velero-io/velero** → `main` - test: add Go fuzz targets for the backup archive extractor
-- [![PR #10850](https://img.shields.io/badge/PR%20%2310850-ready-green)](https://github.com/velero-io/velero/pull/10850) **velero-io/velero** → `main` - Design: incremental block backups on storage that requires the base snapshot for delta
 - [![PR #10904](https://img.shields.io/badge/PR%20%2310904-ready-green)](https://github.com/velero-io/velero/pull/10904) **velero-io/velero** → `main` - backport: hint Copilot conflict resolution on conflicted backport PRs
 - [![PR #10918](https://img.shields.io/badge/PR%20%2310918-ready-green)](https://github.com/velero-io/velero/pull/10918) **velero-io/velero** → `main` - Show data mover activities in backup and restore describe
 - [![PR #266](https://img.shields.io/badge/PR%20%23266-ready-green)](https://github.com/velero-io/velero-plugin-for-gcp/pull/266) **velero-io/velero-plugin-for-gcp** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
@@ -55,6 +54,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #9770](https://img.shields.io/badge/PR%20%239770-stale-yellow)](https://github.com/velero-io/velero/pull/9770) **velero-io/velero** → `main` - design: Kubernetes name length enforcement for Velero-created objects (#8815)
 - [![PR #9910](https://img.shields.io/badge/PR%20%239910-stale-yellow)](https://github.com/velero-io/velero/pull/9910) **velero-io/velero** → `main` - feat: add CRD schema validation during server startup
 - [![PR #10749](https://img.shields.io/badge/PR%20%2310749-failing--ci-red)](https://github.com/velero-io/velero/pull/10749) **velero-io/velero** → `main` - e2e: bound each Kibishii verify attempt by the poll deadline
+- [![PR #10850](https://img.shields.io/badge/PR%20%2310850-failing--ci-red)](https://github.com/velero-io/velero/pull/10850) **velero-io/velero** → `main` - Design: incremental block backups on storage that requires the base snapshot for delta
 - [![PR #10955](https://img.shields.io/badge/PR%20%2310955-failing--ci-red)](https://github.com/velero-io/velero/pull/10955) **velero-io/velero** → `main` - backport: reapply source PR's release-scoped labels on backport PRs
 - [![PR #10956](https://img.shields.io/badge/PR%20%2310956-failing--ci-red)](https://github.com/velero-io/velero/pull/10956) **velero-io/velero** → `main` - fix(test): update GetCACertFromBSL call to new BSL-object signature
 - [![PR #9236](https://img.shields.io/badge/PR%20%239236-failing--ci-red)](https://github.com/velero-io/velero/pull/9236) **velero-io/velero** → `main` - Fix BackupRepositories becoming stale when BSL config changes while Velero is not running (milestone: **v1.20**)
@@ -173,7 +173,6 @@ No open PRs.
 - [![PR #2](https://img.shields.io/badge/PR%20%232-ready-green)](https://github.com/RuixiangHuang/Macbook_Duo_Effect/pull/2) **RuixiangHuang/Macbook_Duo_Effect** → `main` - Replace the rough taper estimate with a calibrated viewport projection
 - [![PR #2](https://img.shields.io/badge/PR%20%232-ready-green)](https://github.com/kaovilai/sill/pull/2) **kaovilai/sill** → `main` - CI: add an address to a saved Mac without pairing again
 - [![PR #375](https://img.shields.io/badge/PR%20%23375-ready-green)](https://github.com/socktainer/socktainer/pull/375) **socktainer/socktainer** → `main` - feat(libpod): add Podman /libpod/* API with opt-out, manifest lists, and multi-arch build support
-- [![PR #38407](https://img.shields.io/badge/PR%20%2338407-ready-green)](https://github.com/pingdotgg/t3code/pull/38407) **pingdotgg/t3code** → `main` - fix(tailscale): the desktop app finds the macOS Tailscale CLI without a shell PATH
 - [![PR #446](https://img.shields.io/badge/PR%20%23446-ready-green)](https://github.com/Saffsanity/sill/pull/446) **Saffsanity/sill** → `main` - iOS: Add an address to a saved Mac without pairing again
 - [![PR #468](https://img.shields.io/badge/PR%20%23468-ready-green)](https://github.com/kubevirt/kubevirt-velero-plugin/pull/468) **kubevirt/kubevirt-velero-plugin** → `main` - Select the live virt-launcher pod after live migration
 - [![PR #6479](https://img.shields.io/badge/PR%20%236479-ready-green)](https://github.com/kubernetes/enhancements/pull/6479) **kubernetes/enhancements** → `master` - KEP-3314: document requireBaseSnapshotForDelta on SnapshotMetadataService
@@ -223,6 +222,7 @@ No open PRs.
 - [![PR #737](https://img.shields.io/badge/PR%20%23737-stale-yellow)](https://github.com/actions/setup-go/pull/737) **actions/setup-go** → `main` - feat: support non-standard .mod files in go-version-file
 - [![PR #478](https://img.shields.io/badge/PR%20%23478-hold-yellow)](https://github.com/kubernetes-sigs/prow/pull/478) **kubernetes-sigs/prow** → `main` - branchprotector: remove protection from excluded branches
 - [![PR #18636](https://img.shields.io/badge/PR%20%2318636-failing--ci-red)](https://github.com/rook/rook/pull/18636) **rook/rook** → `master` - csi: enable selinux host mount in openshift example
+- [![PR #38407](https://img.shields.io/badge/PR%20%2338407-needs--attention-orange)](https://github.com/pingdotgg/t3code/pull/38407) **pingdotgg/t3code** → `main` - fix(tailscale): the desktop app finds the macOS Tailscale CLI without a shell PATH
 
 ---
 
