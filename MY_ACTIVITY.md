@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-09 — 2026-12-08
-> **Generated:** 2026-12-08 01:31:35 UTC
+> **Generated:** 2026-12-08 06:19:04 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,6 +234,7 @@
 ## PRs Reviewed (74)
 
 **velero-io** (45)
+- [#10935 docs: fix AWS backup locations in the migration guide](https://github.com/velero-io/velero/pull/10935) — velero-io/velero
 - [#10960 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208](https://github.com/velero-io/velero/pull/10960) — velero-io/velero
 - [#10961 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167](https://github.com/velero-io/velero/pull/10961) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
@@ -243,7 +244,6 @@
 - [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
 - [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
 - [#10944 docs: add Oreon IT to ADOPTERS.md](https://github.com/velero-io/velero/pull/10944) — velero-io/velero
-- [#10935 docs: fix AWS backup locations in the migration guide](https://github.com/velero-io/velero/pull/10935) — velero-io/velero
 - [#10940 [Backport release-1.19] fix(kopia): fix block restore write loop slice bounds](https://github.com/velero-io/velero/pull/10940) — velero-io/velero
 - [#10780 site: add a blog post on the CSI snapshot tests on kind](https://github.com/velero-io/velero/pull/10780) — velero-io/velero
 - [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
