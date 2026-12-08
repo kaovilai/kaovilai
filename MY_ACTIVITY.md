@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-09 — 2026-12-08
-> **Generated:** 2026-12-08 19:07:43 UTC
+> **Generated:** 2026-12-08 20:09:27 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,7 @@
 - [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
 ## PRs Reviewed (73)
 
-**velero-io** (43)
+**velero-io** (42)
 - [#10935 docs: fix AWS backup locations in the migration guide](https://github.com/velero-io/velero/pull/10935) — velero-io/velero
 - [#10960 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208](https://github.com/velero-io/velero/pull/10960) — velero-io/velero
 - [#10961 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167](https://github.com/velero-io/velero/pull/10961) — velero-io/velero
@@ -276,7 +276,6 @@
 - [#10880 [1.19] Issue 10839: remove the pod name when PVB is for a PVC](https://github.com/velero-io/velero/pull/10880) — velero-io/velero
 - [#10595 Improve schedule validation errors with actionable cron guidance](https://github.com/velero-io/velero/pull/10595) — velero-io/velero
 - [#343 [release-1.15] Bump Velero to v1.19.0](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/343) — velero-io/velero-plugin-for-microsoft-azure
-- [#292 [release-1.15] Bump Velero to v1.19.0](https://github.com/velero-io/velero-plugin-for-gcp/pull/292) — velero-io/velero-plugin-for-gcp
 
 **openshift** (14)
 - [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
@@ -294,7 +293,8 @@
 - [#607 Merge https://github.com/velero-io/velero:v1.16.2 (a608082) into oadp-1.5](https://github.com/openshift/velero/pull/607) — openshift/velero
 - [#608 Bump Go 1.25 → 1.26 and golangci-lint v2.5.0 → v2.15.0](https://github.com/openshift/velero/pull/608) — openshift/velero
 
-**migtools** (15)
+**migtools** (16)
+- [#261 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-controller/pull/261) — migtools/kubevirt-datamover-controller
 - [#68 fix(deps): Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/68) — migtools/kopia
 - [#49 Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6](https://github.com/migtools/oadp-vmdp/pull/49) — migtools/oadp-vmdp
 - [#69 Merge https://github.com/project-velero/kopia:v0.22.3-velero-patch (d946b1e) into oadp-1.6](https://github.com/migtools/kopia/pull/69) — migtools/kopia
