@@ -3,11 +3,11 @@
     "start": "2026-09-09",
     "end": "2026-12-08"
   },
-  "generatedAt": "2026-12-08T14:09:45Z",
+  "generatedAt": "2026-12-08T17:08:35Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 74,
+    "prsReviewed": 75,
     "issuesCommented": 100,
     "issuesClosed": 94
   },
@@ -1817,6 +1817,15 @@
   ],
   "prsReviewed": [
     {
+      "number": 68,
+      "repo": "migtools/kopia",
+      "org": "migtools",
+      "title": "Fix CVE-2026-116587, CVE-2026-78661",
+      "url": "https://github.com/migtools/kopia/pull/68",
+      "date": "2026-12-08T16:37:01Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 10935,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -2484,6 +2493,15 @@
     }
   ],
   "issuesCommented": [
+    {
+      "number": 8173,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Upgrading to any version beyond 1.12 we are getting error of expired token for backing up data using datamover after 1 hr with IRSA",
+      "url": "https://github.com/velero-io/velero/issues/8173",
+      "date": "2026-12-08T15:49:03Z",
+      "workstream": "Velero"
+    },
     {
       "number": 915,
       "repo": "kubernetes-sigs/prow",
@@ -3374,15 +3392,6 @@
       "url": "https://github.com/pingdotgg/t3code/issues/17655",
       "date": "2026-10-28T11:52:21Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10483,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[CSI][Async Backup] Progress() treats retryable VolumeSnapshotContent errors as terminal, failing backups the snapshot controller was about to retry",
-      "url": "https://github.com/velero-io/velero/issues/10483",
-      "date": "2026-10-27T17:47:29Z",
-      "workstream": "Velero"
     }
   ],
   "issuesClosed": [
