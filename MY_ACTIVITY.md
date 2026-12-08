@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-09 — 2026-12-08
-> **Generated:** 2026-12-08 18:11:47 UTC
+> **Generated:** 2026-12-08 19:07:43 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -295,7 +295,7 @@
 - [#608 Bump Go 1.25 → 1.26 and golangci-lint v2.5.0 → v2.15.0](https://github.com/openshift/velero/pull/608) — openshift/velero
 
 **migtools** (15)
-- [#68 Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/68) — migtools/kopia
+- [#68 fix(deps): Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/68) — migtools/kopia
 - [#49 Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6](https://github.com/migtools/oadp-vmdp/pull/49) — migtools/oadp-vmdp
 - [#69 Merge https://github.com/project-velero/kopia:v0.22.3-velero-patch (d946b1e) into oadp-1.6](https://github.com/migtools/kopia/pull/69) — migtools/kopia
 - [#57 Merge https://github.com/filebrowser/filebrowser:v2.63.23 (e8a388f) into oadp-1.6](https://github.com/migtools/filebrowser/pull/57) — migtools/filebrowser
