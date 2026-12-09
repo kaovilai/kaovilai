@@ -1,15 +1,15 @@
 {
   "period": {
-    "start": "2026-09-09",
-    "end": "2026-12-08"
+    "start": "2026-09-10",
+    "end": "2026-12-09"
   },
-  "generatedAt": "2026-12-08T23:09:46Z",
+  "generatedAt": "2026-12-09T00:28:26Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 73,
+    "prsReviewed": 74,
     "issuesCommented": 100,
-    "issuesClosed": 94
+    "issuesClosed": 92
   },
   "prsMerged": [
     {
@@ -1817,6 +1817,24 @@
   ],
   "prsReviewed": [
     {
+      "number": 238,
+      "repo": "migtools/kubevirt-datamover-controller",
+      "org": "migtools",
+      "title": "build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.40.0 to 1.45.0",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/238",
+      "date": "2026-12-08T23:38:21Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
+      "number": 239,
+      "repo": "migtools/kubevirt-datamover-controller",
+      "org": "migtools",
+      "title": "build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.40.0 to 1.45.0",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/239",
+      "date": "2026-12-08T23:38:19Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
       "number": 2535,
       "repo": "openshift/oadp-operator",
       "org": "openshift",
@@ -2462,15 +2480,6 @@
       "title": "Improve schedule validation errors with actionable cron guidance",
       "url": "https://github.com/velero-io/velero/pull/10595",
       "date": "2026-11-23T08:51:48Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 343,
-      "repo": "velero-io/velero-plugin-for-microsoft-azure",
-      "org": "velero-io",
-      "title": "[release-1.15] Bump Velero to v1.19.0",
-      "url": "https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/343",
-      "date": "2026-11-23T07:29:09Z",
       "workstream": "Velero"
     }
   ],
@@ -4203,24 +4212,6 @@
       "title": "CBT delta-error fallback marks the whole device dirty instead of the design's allocated-blocks full backup",
       "url": "https://github.com/velero-io/velero/issues/10295",
       "date": "2026-09-10T06:35:04Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10298,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Setting node-agent csiSnapshotMetadataServiceConfigs.saName breaks all CSI snapshot datamover backups (arg/flag name mismatch)",
-      "url": "https://github.com/velero-io/velero/issues/10298",
-      "date": "2026-09-09T06:34:08Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10294,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Generic CSI changeID retrieval returns empty — all non-vSphere drivers silently fall back to full backups",
-      "url": "https://github.com/velero-io/velero/issues/10294",
-      "date": "2026-09-09T00:36:33Z",
       "workstream": "Velero"
     }
   ]
