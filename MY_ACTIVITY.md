@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-10 — 2026-12-09
-> **Generated:** 2026-12-09 16:12:07 UTC
+> **Generated:** 2026-12-09 17:08:53 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -276,8 +276,8 @@
 - [#9 Add the governance review doc](https://github.com/velero-io/.github/pull/9) — velero-io/.github
 
 **openshift** (15)
-- [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
+- [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
 - [#96 Skip Auto Request Review on openshift fork](https://github.com/openshift/velero-plugin-for-csi/pull/96) — openshift/velero-plugin-for-csi
