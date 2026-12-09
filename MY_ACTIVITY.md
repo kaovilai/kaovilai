@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-10 — 2026-12-09
-> **Generated:** 2026-12-09 06:22:25 UTC
+> **Generated:** 2026-12-09 12:16:44 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,8 @@
 - [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
 ## PRs Reviewed (74)
 
-**velero-io** (41)
+**velero-io** (40)
+- [#10939 Reject negative parallel upload flags in backup create](https://github.com/velero-io/velero/pull/10939) — velero-io/velero
 - [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
 - [#10935 docs: fix AWS backup locations in the migration guide](https://github.com/velero-io/velero/pull/10935) — velero-io/velero
 - [#10960 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208](https://github.com/velero-io/velero/pull/10960) — velero-io/velero
@@ -273,10 +274,9 @@
 - [#10793 [release-1.18] fix: defer VGS cleanup until backup finalization (#10612)](https://github.com/velero-io/velero/pull/10793) — velero-io/velero
 - [#10849 docs: wait for successful backups before simulating disasters](https://github.com/velero-io/velero/pull/10849) — velero-io/velero
 - [#9 Add the governance review doc](https://github.com/velero-io/.github/pull/9) — velero-io/.github
-- [#10880 [1.19] Issue 10839: remove the pod name when PVB is for a PVC](https://github.com/velero-io/velero/pull/10880) — velero-io/velero
-- [#10595 Improve schedule validation errors with actionable cron guidance](https://github.com/velero-io/velero/pull/10595) — velero-io/velero
 
-**openshift** (14)
+**openshift** (15)
+- [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
 - [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator

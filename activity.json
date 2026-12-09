@@ -3,7 +3,7 @@
     "start": "2026-09-10",
     "end": "2026-12-09"
   },
-  "generatedAt": "2026-12-09T06:22:25Z",
+  "generatedAt": "2026-12-09T12:16:44Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,12 +1817,30 @@
   ],
   "prsReviewed": [
     {
+      "number": 610,
+      "repo": "openshift/velero",
+      "org": "openshift",
+      "title": "UPSTREAM: <carry>: Fix non-constant format string go vet violations",
+      "url": "https://github.com/openshift/velero/pull/610",
+      "date": "2026-12-09T12:16:39Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 10939,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Reject negative parallel upload flags in backup create",
+      "url": "https://github.com/velero-io/velero/pull/10939",
+      "date": "2026-12-09T12:12:37Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10954,
       "repo": "velero-io/velero",
       "org": "velero-io",
       "title": "[Backport release-1.19] Add S3 SSE-C headers to download requests",
       "url": "https://github.com/velero-io/velero/pull/10954",
-      "date": "2026-12-09T06:14:55Z",
+      "date": "2026-12-09T06:24:37Z",
       "workstream": "Velero"
     },
     {
@@ -2463,24 +2481,6 @@
       "url": "https://github.com/migtools/kopia/pull/65",
       "date": "2026-11-23T09:25:36Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10880,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[1.19] Issue 10839: remove the pod name when PVB is for a PVC",
-      "url": "https://github.com/velero-io/velero/pull/10880",
-      "date": "2026-11-23T09:02:15Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10595,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Improve schedule validation errors with actionable cron guidance",
-      "url": "https://github.com/velero-io/velero/pull/10595",
-      "date": "2026-11-23T08:51:48Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
