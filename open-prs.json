@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:12:14Z",
+  "updatedAt": "2026-12-09T16:13:30Z",
   "prs": [
     {
       "number": 5,
@@ -10783,7 +10783,7 @@
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-12-09T15:10:57Z",
+      "updatedAt": "2026-12-09T15:23:26Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -11032,7 +11032,7 @@
         },
         {
           "name": "ci/prow/e2e-test-aws",
-          "conclusion": "FAILURE"
+          "conclusion": "PENDING"
         },
         {
           "name": "CodeRabbit",
@@ -12595,7 +12595,7 @@
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-12-08T22:34:06Z",
+      "updatedAt": "2026-12-09T15:15:38Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -12717,7 +12717,7 @@
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-12-09T12:13:26Z",
+      "updatedAt": "2026-12-09T15:15:39Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -12839,7 +12839,7 @@
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-12-09T12:14:24Z",
+      "updatedAt": "2026-12-09T15:15:40Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -16238,7 +16238,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-09T15:12:14Z",
+    "updatedAt": "2026-12-09T16:13:30Z",
     "needsReview": [
       {
         "number": 68,
@@ -16413,7 +16413,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 244,
+        "waitingDays": 245,
         "updatedAt": "2026-04-08T15:23:08Z"
       },
       {
@@ -16475,7 +16475,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 160,
+        "waitingDays": 161,
         "updatedAt": "2026-07-01T15:33:31Z"
       },
       {
@@ -16515,7 +16515,7 @@
         "labels": [
           "do-not-merge/hold"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16542,7 +16542,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16681,7 +16681,7 @@
           "approved",
           "rehearsals-ack"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16976,37 +16976,6 @@
         "reason": "awaitingReview",
         "waitingDays": 70,
         "updatedAt": "2026-09-29T18:16:07Z"
-      },
-      {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 69,
-        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 245,
@@ -17508,7 +17477,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17932,7 +17901,7 @@
           "size/S",
           "lifecycle/stale"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18123,6 +18092,36 @@
         "updatedAt": "2026-11-25T01:39:31Z"
       },
       {
+        "number": 2473,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "fix(e2e): route/proxy 503 fallback and empty checksum exec flakes",
+        "url": "https://github.com/openshift/oadp-operator/pull/2473",
+        "targetBranch": "oadp-dev",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "hhpatel14",
+          "weshayutin",
+          "Joeavaikath"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 14,
+        "updatedAt": "2026-11-25T15:59:51Z"
+      },
+      {
         "number": 2519,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -18257,36 +18256,6 @@
         "updatedAt": "2026-11-25T14:39:45Z"
       },
       {
-        "number": 2473,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "fix(e2e): route/proxy 503 fallback and empty checksum exec flakes",
-        "url": "https://github.com/openshift/oadp-operator/pull/2473",
-        "targetBranch": "oadp-dev",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "hhpatel14",
-          "weshayutin",
-          "Joeavaikath"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 13,
-        "updatedAt": "2026-11-25T15:59:51Z"
-      },
-      {
         "number": 2379,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -18386,7 +18355,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18601,37 +18570,6 @@
         "updatedAt": "2026-12-08T05:47:30Z"
       },
       {
-        "number": 121974,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "feat(browser): recognize Comet, BrowserOS neo, Vivaldi, Opera, Opera GX, and Yandex for real-profile browsing",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/121974",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/feature",
-          "comp/cli",
-          "tool/browser",
-          "P2",
-          "os/windows",
-          "os/macos"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-08T17:20:10Z"
-      },
-      {
         "number": 90104,
         "repo": "openshift/release",
         "org": "openshift",
@@ -18642,7 +18580,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18746,7 +18684,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 244,
+        "waitingDays": 245,
         "updatedAt": "2026-04-08T15:22:30Z"
       },
       {
@@ -19278,7 +19216,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 43,
+        "waitingDays": 44,
         "updatedAt": "2026-10-26T16:02:32Z"
       },
       {
@@ -19874,7 +19812,7 @@
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
         "waitingDays": 0,
-        "updatedAt": "2026-12-09T15:10:57Z"
+        "updatedAt": "2026-12-09T15:23:26Z"
       }
     ]
   }
