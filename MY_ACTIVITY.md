@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-10 — 2026-12-09
-> **Generated:** 2026-12-09 14:11:30 UTC
+> **Generated:** 2026-12-09 15:11:04 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -292,7 +292,7 @@
 - [#607 Merge https://github.com/velero-io/velero:v1.16.2 (a608082) into oadp-1.5](https://github.com/openshift/velero/pull/607) — openshift/velero
 - [#608 Bump Go 1.25 → 1.26 and golangci-lint v2.5.0 → v2.15.0](https://github.com/openshift/velero/pull/608) — openshift/velero
 
-**migtools** (18)
+**migtools** (17)
 - [#238 build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.40.0 to 1.45.0](https://github.com/migtools/kubevirt-datamover-controller/pull/238) — migtools/kubevirt-datamover-controller
 - [#239 build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.40.0 to 1.45.0](https://github.com/migtools/kubevirt-datamover-controller/pull/239) — migtools/kubevirt-datamover-controller
 - [#261 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-controller/pull/261) — migtools/kubevirt-datamover-controller
@@ -310,9 +310,9 @@
 - [#400 Update Dockerfile to use golang:1.26](https://github.com/migtools/oadp-non-admin/pull/400) — migtools/oadp-non-admin
 - [#112 Merge https://github.com/kubevirt/kubevirt-velero-plugin:release-v0.8 (6cf0dc9) into oadp-1.5](https://github.com/migtools/kubevirt-velero-plugin/pull/112) — migtools/kubevirt-velero-plugin
 - [#385 RFE-9751: Add non-admin backup schedules](https://github.com/migtools/oadp-non-admin/pull/385) — migtools/oadp-non-admin
-- [#65 Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/65) — migtools/kopia
 
-**Other** (1)
+**Other** (2)
+- [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay
 - [#228 chai-trigger: exponential backoff on rate-limited API calls](https://github.com/oadp-rebasebot/oadp-rebase/pull/228) — oadp-rebasebot/oadp-rebase
 ## Issues/PRs Commented On (100)
 
