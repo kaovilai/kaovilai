@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-09 00:15:14 UTC
+> Last updated: 2026-12-09 06:11:46 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -56,7 +56,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #10749](https://img.shields.io/badge/PR%20%2310749-failing--ci-red)](https://github.com/velero-io/velero/pull/10749) **velero-io/velero** → `main` - e2e: bound each Kibishii verify attempt by the poll deadline
 - [![PR #10850](https://img.shields.io/badge/PR%20%2310850-failing--ci-red)](https://github.com/velero-io/velero/pull/10850) **velero-io/velero** → `main` - Design: incremental block backups on storage that requires the base snapshot for delta
 - [![PR #10955](https://img.shields.io/badge/PR%20%2310955-failing--ci-red)](https://github.com/velero-io/velero/pull/10955) **velero-io/velero** → `main` - backport: reapply source PR's release-scoped labels on backport PRs
-- [![PR #10956](https://img.shields.io/badge/PR%20%2310956-failing--ci-red)](https://github.com/velero-io/velero/pull/10956) **velero-io/velero** → `main` - fix(test): update GetCACertFromBSL call to new BSL-object signature
 - [![PR #9236](https://img.shields.io/badge/PR%20%239236-failing--ci-red)](https://github.com/velero-io/velero/pull/9236) **velero-io/velero** → `main` - Fix BackupRepositories becoming stale when BSL config changes while Velero is not running (milestone: **v1.20**)
 
 ## openshift
