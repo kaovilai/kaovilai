@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:12:23Z",
+  "updatedAt": "2026-12-10T17:10:34Z",
   "prs": [
     {
       "number": 5,
@@ -10768,10 +10768,6 @@
           "conclusion": "PENDING"
         },
         {
-          "name": "ci/prow/images",
-          "conclusion": "PENDING"
-        },
-        {
           "name": "CodeRabbit",
           "conclusion": "SUCCESS"
         },
@@ -10797,6 +10793,10 @@
         },
         {
           "name": "ci/prow/ci-bundle-oadp-operator-bundle",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
           "conclusion": "SUCCESS"
         },
         {
@@ -14256,12 +14256,13 @@
         "area/controller",
         "sig/storage",
         "release-note",
+        "lifecycle/stale",
         "approved",
         "dco-signoff: yes",
         "needs-approver-review",
         "approved-vep"
       ],
-      "updatedAt": "2026-10-26T16:02:32Z",
+      "updatedAt": "2026-12-10T16:20:36Z",
       "workstream": "KubeVirt Data Mover",
       "ciChecks": [
         {
@@ -16043,7 +16044,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-10T16:12:23Z",
+    "updatedAt": "2026-12-10T17:10:34Z",
     "needsReview": [
       {
         "number": 68,
@@ -16383,7 +16384,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 146,
+        "waitingDays": 147,
         "updatedAt": "2026-07-16T16:58:37Z"
       },
       {
@@ -16444,6 +16445,37 @@
         "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
+        "number": 80150,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
+        "url": "https://github.com/openshift/release/pull/80150",
+        "targetBranch": "main",
+        "author": "Prucek",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "do-not-merge/hold",
+          "approved",
+          "rehearsals-ack"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "pruan-rht",
+          "smg247"
+        ],
+        "group": "needsReview",
+        "reason": "hold",
+        "waitingDays": 120,
+        "updatedAt": "2026-08-11T20:28:19Z"
+      },
+      {
         "number": 7941,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16471,7 +16503,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 104,
+        "waitingDays": 105,
         "updatedAt": "2026-08-27T17:10:31Z"
       },
       {
@@ -16502,7 +16534,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 104,
+        "waitingDays": 105,
         "updatedAt": "2026-08-27T17:10:02Z"
       },
       {
@@ -16808,7 +16840,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 44,
+        "waitingDays": 45,
         "updatedAt": "2026-10-26T16:36:39Z"
       },
       {
@@ -17521,6 +17553,37 @@
         "updatedAt": "2026-11-17T01:31:33Z"
       },
       {
+        "number": 2555,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
+        "url": "https://github.com/openshift/oadp-operator/pull/2555",
+        "targetBranch": "oadp-1.5",
+        "author": "openshift-cherrypick-robot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "openshift-cherrypick-robot"
+        ],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "eemcmullan",
+          "kaovilai"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 22,
+        "updatedAt": "2026-11-18T16:57:33Z"
+      },
+      {
         "number": 198,
         "repo": "migtools/udistribution",
         "org": "migtools",
@@ -17573,37 +17636,6 @@
         "reason": "awaitingReview",
         "waitingDays": 21,
         "updatedAt": "2026-11-19T11:43:38Z"
-      },
-      {
-        "number": 2555,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
-        "url": "https://github.com/openshift/oadp-operator/pull/2555",
-        "targetBranch": "oadp-1.5",
-        "author": "openshift-cherrypick-robot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "openshift-cherrypick-robot"
-        ],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "eemcmullan",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 21,
-        "updatedAt": "2026-11-18T16:57:33Z"
       },
       {
         "number": 10032,
@@ -18237,6 +18269,33 @@
         "updatedAt": "2026-12-07T08:02:40Z"
       },
       {
+        "number": 90104,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "OADP: Increase CI build memory limit from 4Gi to 8Gi to fix OOM kills",
+        "url": "https://github.com/openshift/release/pull/90104",
+        "targetBranch": "main",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 2,
+        "updatedAt": "2026-12-08T17:02:24Z"
+      },
+      {
         "number": 10850,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -18295,33 +18354,6 @@
         "reason": "awaitingReview",
         "waitingDays": 1,
         "updatedAt": "2026-12-08T17:20:10Z"
-      },
-      {
-        "number": 90104,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "OADP: Increase CI build memory limit from 4Gi to 8Gi to fix OOM kills",
-        "url": "https://github.com/openshift/release/pull/90104",
-        "targetBranch": "main",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 1,
-        "updatedAt": "2026-12-08T17:02:24Z"
       },
       {
         "number": 10710,
@@ -18520,7 +18552,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 146,
+        "waitingDays": 147,
         "updatedAt": "2026-07-16T17:00:18Z"
       },
       {
@@ -18988,44 +19020,6 @@
         "reason": "pendingMerge",
         "waitingDays": 47,
         "updatedAt": "2026-10-23T22:09:08Z"
-      },
-      {
-        "number": 18725,
-        "repo": "kubevirt/kubevirt",
-        "org": "kubevirt",
-        "title": "Release the VMBackup finalizer when its BackupTracker is gone",
-        "url": "https://github.com/kubevirt/kubevirt/pull/18725",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "dollierp",
-          "Acedus"
-        ],
-        "labels": [
-          "size/S",
-          "area/controller",
-          "sig/storage",
-          "release-note",
-          "approved",
-          "dco-signoff: yes",
-          "needs-approver-review",
-          "approved-vep"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": true,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": null,
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "ShellyKa13"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 45,
-        "updatedAt": "2026-10-26T16:02:32Z"
       },
       {
         "number": 194,
@@ -19589,6 +19583,45 @@
         "reason": "pendingMerge",
         "waitingDays": 1,
         "updatedAt": "2026-12-09T01:31:38Z"
+      },
+      {
+        "number": 18725,
+        "repo": "kubevirt/kubevirt",
+        "org": "kubevirt",
+        "title": "Release the VMBackup finalizer when its BackupTracker is gone",
+        "url": "https://github.com/kubevirt/kubevirt/pull/18725",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "dollierp",
+          "Acedus"
+        ],
+        "labels": [
+          "size/S",
+          "area/controller",
+          "sig/storage",
+          "release-note",
+          "lifecycle/stale",
+          "approved",
+          "dco-signoff: yes",
+          "needs-approver-review",
+          "approved-vep"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": true,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": null,
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "ShellyKa13"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-10T16:20:36Z"
       },
       {
         "number": 2566,
