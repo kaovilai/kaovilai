@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:13:37Z",
+  "updatedAt": "2026-12-10T19:10:03Z",
   "prs": [
     {
       "number": 5,
@@ -8715,40 +8715,40 @@
         "lifecycle/stale",
         "approved"
       ],
-      "updatedAt": "2026-12-10T17:52:00Z",
+      "updatedAt": "2026-12-10T19:08:33Z",
       "workstream": "OADP",
       "ciChecks": [
         {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
           "name": "ci/prow/5.1-ci-index",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/5.1-images",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/5.2-ci-index",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/5.2-images",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/ci-bundle-oadp-operator-bundle",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/unit-test",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
         }
       ]
     },
@@ -10748,13 +10748,9 @@
         "lgtm",
         "ok-to-test"
       ],
-      "updatedAt": "2026-12-10T16:00:11Z",
+      "updatedAt": "2026-12-10T18:19:52Z",
       "workstream": "OADP",
       "ciChecks": [
-        {
-          "name": "ci/prow/5.1-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
         {
           "name": "CodeRabbit",
           "conclusion": "SUCCESS"
@@ -10765,6 +10761,10 @@
         },
         {
           "name": "ci/prow/5.1-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.1-e2e-test-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -16044,7 +16044,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-10T18:13:37Z",
+    "updatedAt": "2026-12-10T19:10:03Z",
     "needsReview": [
       {
         "number": 68,
@@ -16192,30 +16192,6 @@
         "reason": "awaitingReview",
         "waitingDays": 273,
         "updatedAt": "2026-03-12T15:09:43Z"
-      },
-      {
-        "number": 737,
-        "repo": "actions/setup-go",
-        "org": "actions",
-        "title": "feat: support non-standard .mod files in go-version-file",
-        "url": "https://github.com/actions/setup-go/pull/737",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 260,
-        "updatedAt": "2026-03-25T00:43:21Z"
       },
       {
         "number": 243,
@@ -16590,7 +16566,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 104,
+        "waitingDays": 105,
         "updatedAt": "2026-08-27T18:24:55Z"
       },
       {
@@ -16620,7 +16596,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 104,
+        "waitingDays": 105,
         "updatedAt": "2026-08-27T18:24:07Z"
       },
       {
@@ -16747,37 +16723,6 @@
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 71,
-        "updatedAt": "2026-09-30T15:17:14Z"
-      },
-      {
         "number": 10010,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16807,8 +16752,39 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 71,
+        "waitingDays": 72,
         "updatedAt": "2026-09-29T18:16:07Z"
+      },
+      {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 71,
+        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 245,
@@ -17201,30 +17177,6 @@
         "updatedAt": "2026-11-09T13:57:21Z"
       },
       {
-        "number": 375,
-        "repo": "socktainer/socktainer",
-        "org": "socktainer",
-        "title": "feat(libpod): add Podman /libpod/* API with opt-out, manifest lists, and multi-arch build support",
-        "url": "https://github.com/socktainer/socktainer/pull/375",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "CHANGES_REQUESTED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 30,
-        "updatedAt": "2026-11-09T22:22:24Z"
-      },
-      {
         "number": 10798,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -17304,7 +17256,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18519,7 +18471,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-10T17:52:00Z"
+        "updatedAt": "2026-12-10T19:08:33Z"
       },
       {
         "number": 2254,
@@ -19702,7 +19654,7 @@
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
         "waitingDays": 0,
-        "updatedAt": "2026-12-10T16:00:11Z"
+        "updatedAt": "2026-12-10T18:19:52Z"
       }
     ]
   }
