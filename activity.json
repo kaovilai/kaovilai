@@ -3,13 +3,13 @@
     "start": "2026-09-11",
     "end": "2026-12-10"
   },
-  "generatedAt": "2026-12-10T06:23:15Z",
+  "generatedAt": "2026-12-10T12:16:44Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 74,
     "issuesCommented": 100,
-    "issuesClosed": 92
+    "issuesClosed": 93
   },
   "prsMerged": [
     {
@@ -742,21 +742,21 @@
       "workstream": "Uncategorized"
     },
     {
-      "number": 649,
-      "repo": "kaovilai/dotfiles",
-      "org": "kaovilai",
-      "title": "ci: raise hosted-only-review max-turns 50 -> 300",
-      "url": "https://github.com/kaovilai/dotfiles/pull/649",
-      "date": "2026-11-12T13:59:14Z",
-      "workstream": "Uncategorized"
-    },
-    {
       "number": 648,
       "repo": "kaovilai/dotfiles",
       "org": "kaovilai",
       "title": "feat(zsh): add t3-triage function for the t3 triage claude shim",
       "url": "https://github.com/kaovilai/dotfiles/pull/648",
       "date": "2026-11-12T15:33:27Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 649,
+      "repo": "kaovilai/dotfiles",
+      "org": "kaovilai",
+      "title": "ci: raise hosted-only-review max-turns 50 -> 300",
+      "url": "https://github.com/kaovilai/dotfiles/pull/649",
+      "date": "2026-11-12T13:59:14Z",
       "workstream": "Uncategorized"
     },
     {
@@ -914,6 +914,15 @@
     }
   ],
   "prsOpened": [
+    {
+      "number": 670,
+      "repo": "kaovilai/dotfiles",
+      "org": "kaovilai",
+      "title": "Answer auto-mode safeguards server-side in hosted-only-go (survive the classifier retirement)",
+      "url": "https://github.com/kaovilai/dotfiles/pull/670",
+      "date": "2026-12-10T10:12:54Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 10956,
       "repo": "velero-io/velero",
@@ -1804,18 +1813,18 @@
       "url": "https://github.com/kaovilai/podm/pull/58",
       "date": "2026-11-12T05:54:26Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 57,
-      "repo": "kaovilai/podm",
-      "org": "kaovilai",
-      "title": "fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization",
-      "url": "https://github.com/kaovilai/podm/pull/57",
-      "date": "2026-11-11T23:57:29Z",
-      "workstream": "Uncategorized"
     }
   ],
   "prsReviewed": [
+    {
+      "number": 10677,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Modern backup format design",
+      "url": "https://github.com/velero-io/velero/pull/10677",
+      "date": "2026-12-10T08:44:02Z",
+      "workstream": "Velero"
+    },
     {
       "number": 349,
       "repo": "velero-io/velero-plugin-for-aws",
@@ -2129,15 +2138,6 @@
       "title": "[Backport release-1.18] Fix ReadyToStart backup recovery after restart",
       "url": "https://github.com/velero-io/velero/pull/10901",
       "date": "2026-12-01T16:05:09Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10677,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Modern backup format design",
-      "url": "https://github.com/velero-io/velero/pull/10677",
-      "date": "2026-12-01T09:33:05Z",
       "workstream": "Velero"
     },
     {
@@ -2484,6 +2484,24 @@
     }
   ],
   "issuesCommented": [
+    {
+      "number": 148413,
+      "repo": "microsoft/vscode",
+      "org": "microsoft",
+      "title": "View multiple debug consoles side by side in editor areas",
+      "url": "https://github.com/microsoft/vscode/issues/148413",
+      "date": "2026-12-10T10:21:24Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 1980,
+      "repo": "RikkaApps/Shizuku",
+      "org": "RikkaApps",
+      "title": "Feature Request: Add hiding/stealth mode so banking & UPI apps cannot detect Shizuku",
+      "url": "https://github.com/RikkaApps/Shizuku/issues/1980",
+      "date": "2026-12-10T09:29:56Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 10299,
       "repo": "velero-io/velero",
@@ -3365,27 +3383,18 @@
       "url": "https://github.com/velero-io/velero/issues/10018",
       "date": "2026-10-29T03:35:36Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 10675,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "E2E: Kibishii cases reachable on kind with CSI but never run there",
-      "url": "https://github.com/velero-io/velero/issues/10675",
-      "date": "2026-10-28T17:45:56Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 9650,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Restore fails when Service last-applied-configuration has \"healthCheckNodePort\": null",
-      "url": "https://github.com/velero-io/velero/issues/9650",
-      "date": "2026-10-28T12:24:07Z",
-      "workstream": "Velero"
     }
   ],
   "issuesClosed": [
+    {
+      "number": 52515,
+      "repo": "pingdotgg/t3code",
+      "org": "pingdotgg",
+      "title": "[Bug]: Server restart silently cancels unawaited `run_in_background` shell tasks — no restart notice; orphan scan only reports at next session start",
+      "url": "https://github.com/pingdotgg/t3code/issues/52515",
+      "date": "2026-12-10T10:13:51Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 10299,
       "repo": "velero-io/velero",
