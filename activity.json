@@ -3,13 +3,13 @@
     "start": "2026-09-11",
     "end": "2026-12-10"
   },
-  "generatedAt": "2026-12-10T00:32:05Z",
+  "generatedAt": "2026-12-10T06:23:15Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 74,
     "issuesCommented": 100,
-    "issuesClosed": 91
+    "issuesClosed": 92
   },
   "prsMerged": [
     {
@@ -1817,6 +1817,15 @@
   ],
   "prsReviewed": [
     {
+      "number": 349,
+      "repo": "velero-io/velero-plugin-for-aws",
+      "org": "velero-io",
+      "title": "Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager",
+      "url": "https://github.com/velero-io/velero-plugin-for-aws/pull/349",
+      "date": "2026-12-10T05:55:56Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 610,
       "repo": "openshift/velero",
       "org": "openshift",
@@ -2093,15 +2102,6 @@
       "title": "site: add a blog post on the CSI snapshot tests on kind",
       "url": "https://github.com/velero-io/velero/pull/10780",
       "date": "2026-12-02T18:05:00Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 349,
-      "repo": "velero-io/velero-plugin-for-aws",
-      "org": "velero-io",
-      "title": "Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager",
-      "url": "https://github.com/velero-io/velero-plugin-for-aws/pull/349",
-      "date": "2026-12-02T17:39:50Z",
       "workstream": "Velero"
     },
     {
@@ -2485,6 +2485,24 @@
   ],
   "issuesCommented": [
     {
+      "number": 10299,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag",
+      "url": "https://github.com/velero-io/velero/issues/10299",
+      "date": "2026-12-10T01:41:03Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10646,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Consider enrolling Velero in Anthropic OSS Scanner",
+      "url": "https://github.com/velero-io/velero/issues/10646",
+      "date": "2026-12-10T01:41:00Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
       "org": "redhat-best-practices-for-k8s",
@@ -2699,15 +2717,6 @@
       "url": "https://github.com/kubevirt/kubevirt/issues/18950",
       "date": "2026-11-25T12:46:56Z",
       "workstream": "KubeVirt Data Mover"
-    },
-    {
-      "number": 10299,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag",
-      "url": "https://github.com/velero-io/velero/issues/10299",
-      "date": "2026-11-25T01:36:25Z",
-      "workstream": "Velero"
     },
     {
       "number": 264,
@@ -3374,18 +3383,18 @@
       "url": "https://github.com/velero-io/velero/issues/9650",
       "date": "2026-10-28T12:24:07Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 17655,
-      "repo": "pingdotgg/t3code",
-      "org": "pingdotgg",
-      "title": "[Bug]: Composer: can't insert a second slash-command skill on the same line (needs Shift+Return)",
-      "url": "https://github.com/pingdotgg/t3code/issues/17655",
-      "date": "2026-10-28T11:52:21Z",
-      "workstream": "Uncategorized"
     }
   ],
   "issuesClosed": [
+    {
+      "number": 10299,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag",
+      "url": "https://github.com/velero-io/velero/issues/10299",
+      "date": "2026-12-10T01:41:03Z",
+      "workstream": "Velero"
+    },
     {
       "number": 6763,
       "repo": "ceph/ceph-csi",
