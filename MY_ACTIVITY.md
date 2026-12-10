@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-11 — 2026-12-10
-> **Generated:** 2026-12-10 15:10:39 UTC
+> **Generated:** 2026-12-10 16:11:06 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 74 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 93 |
+| Issues Closed | 94 |
 
 ---
 
@@ -40,6 +40,7 @@
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
 **Other** (82)
+- [#670 Answer auto-mode safeguards server-side in hosted-only-go (survive the classifier retirement)](https://github.com/kaovilai/dotfiles/pull/670) — kaovilai/dotfiles
 - [#229 chai-trigger: poll runs on the app installation token](https://github.com/oadp-rebasebot/oadp-rebase/pull/229) — oadp-rebasebot/oadp-rebase
 - [#2441 Search Homebrew's rustup keg bin folders too](https://github.com/storytold/craft-anything/pull/2441) — storytold/craft-anything
 - [#668 Generate fleet launchers immediately in scripted shells (zsh -ic)](https://github.com/kaovilai/dotfiles/pull/668) — kaovilai/dotfiles
@@ -121,7 +122,6 @@
 - [#48 feat(install): zsh completions in-repo + podman system connection](https://github.com/kaovilai/podm/pull/48) — kaovilai/podm
 - [#15 fix(ci): green main — the daemon gate in checks, the http manifest in tests, README back under cap](https://github.com/kaovilai/context-mode/pull/15) — kaovilai/context-mode
 - [#50 fix(build): accept absolute dockerfile paths — podman's -f wire format](https://github.com/kaovilai/podm/pull/50) — kaovilai/podm
-- [#1 Frozen-image viewport fold with one-shot eye calibration](https://github.com/kaovilai/Macbook_Duo_Effect/pull/1) — kaovilai/Macbook_Duo_Effect
 ## PRs Opened (100)
 
 **velero-io** (9)
@@ -423,7 +423,7 @@
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
 - [#17531 Claude provider hangs on Bash calls when a UI-dependent Claude Code mod (e.g. blast-radius) is installed](https://github.com/pingdotgg/t3code/issues/17531) — pingdotgg/t3code
 - [#2524 Clarify that pull_request_review_write create without event creates a pending review](https://github.com/github/github-mcp-server/issues/2524) — github/github-mcp-server
-## Issues Closed (93)
+## Issues Closed (94)
 
 **velero-io** (23)
 - [#10299 Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag](https://github.com/velero-io/velero/issues/10299) — velero-io/velero
@@ -462,7 +462,8 @@
 - [#448 Feature request: detect/reconcile SCC UID/GID-range mismatch on Namespace restore](https://github.com/openshift/openshift-velero-plugin/issues/448) — openshift/openshift-velero-plugin
 - [#2386 Expose kubevirt-datamover-controller --max-concurrent-data-movers via DPA CRD](https://github.com/openshift/oadp-operator/issues/2386) — openshift/oadp-operator
 
-**Other** (60)
+**Other** (61)
+- [#669 Keep auto mode working after the built-in classifier retires: answer the safeguards protocol in hosted-only-go](https://github.com/kaovilai/dotfiles/issues/669) — kaovilai/dotfiles
 - [#52515 [Bug]: Server restart silently cancels unawaited `run_in_background` shell tasks — no restart notice; orphan scan only reports at next session start](https://github.com/pingdotgg/t3code/issues/52515) — pingdotgg/t3code
 - [#6763 rbd: GetMetadataAllocated/GetMetadataDelta fail for VolumeGroupSnapshot member snapshots (SetSnapByID on the clone image instead of the source image)](https://github.com/ceph/ceph-csi/issues/6763) — ceph/ceph-csi
 - [#691 snapshot-metadata sidecar v1.2.0 enforces --audience: SnapshotMetadataService audience must match the Driver CR name](https://github.com/ceph/ceph-csi-operator/issues/691) — ceph/ceph-csi-operator
