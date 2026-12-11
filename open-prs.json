@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:10:36Z",
+  "updatedAt": "2026-12-11T18:14:28Z",
   "prs": [
     {
       "number": 5,
@@ -8715,7 +8715,7 @@
         "lifecycle/stale",
         "approved"
       ],
-      "updatedAt": "2026-12-11T16:19:16Z",
+      "updatedAt": "2026-12-11T18:07:22Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -8723,7 +8723,15 @@
           "conclusion": "PENDING"
         },
         {
+          "name": "ci/prow/5.1-images",
+          "conclusion": "PENDING"
+        },
+        {
           "name": "ci/prow/5.2-ci-index",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/5.2-images",
           "conclusion": "PENDING"
         },
         {
@@ -8731,24 +8739,16 @@
           "conclusion": "PENDING"
         },
         {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "ci/prow/5.1-images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/5.2-images",
-          "conclusion": "SUCCESS"
-        },
-        {
           "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/unit-test",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
         }
       ]
     },
@@ -14405,7 +14405,7 @@
       "assignees": [],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-12-11T08:33:53Z",
+      "updatedAt": "2026-12-11T17:34:18Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -16005,7 +16005,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-11T17:10:36Z",
+    "updatedAt": "2026-12-11T18:14:28Z",
     "needsReview": [
       {
         "number": 68,
@@ -16266,7 +16266,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 154,
+        "waitingDays": 155,
         "updatedAt": "2026-07-09T18:02:34Z"
       },
       {
@@ -16404,37 +16404,6 @@
         "reason": "awaitingReview",
         "waitingDays": 121,
         "updatedAt": "2026-08-12T04:09:10Z"
-      },
-      {
-        "number": 80150,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
-        "url": "https://github.com/openshift/release/pull/80150",
-        "targetBranch": "main",
-        "author": "Prucek",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved",
-          "rehearsals-ack"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "pruan-rht",
-          "smg247"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 121,
-        "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
         "number": 7941,
@@ -16680,39 +16649,8 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 79,
+        "waitingDays": 80,
         "updatedAt": "2026-09-22T17:31:15Z"
-      },
-      {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 72,
-        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 10010,
@@ -16744,8 +16682,39 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 72,
+        "waitingDays": 73,
         "updatedAt": "2026-09-29T18:16:07Z"
+      },
+      {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 72,
+        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 245,
@@ -16884,7 +16853,7 @@
           "needs-ok-to-test",
           "kind/kep"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18057,7 +18026,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18192,62 +18161,6 @@
         "updatedAt": "2026-12-07T08:02:40Z"
       },
       {
-        "number": 90104,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "OADP: Increase CI build memory limit from 4Gi to 8Gi to fix OOM kills",
-        "url": "https://github.com/openshift/release/pull/90104",
-        "targetBranch": "main",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 3,
-        "updatedAt": "2026-12-08T17:02:24Z"
-      },
-      {
-        "number": 10850,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Design: incremental block backups on storage that requires the base snapshot for delta",
-        "url": "https://github.com/velero-io/velero/pull/10850",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "Area/Design",
-          "has-changelog"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 3,
-        "updatedAt": "2026-12-08T05:47:30Z"
-      },
-      {
         "number": 121974,
         "repo": "NousResearch/hermes-agent",
         "org": "NousResearch",
@@ -18275,8 +18188,35 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 2,
+        "waitingDays": 3,
         "updatedAt": "2026-12-08T17:20:10Z"
+      },
+      {
+        "number": 90104,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "OADP: Increase CI build memory limit from 4Gi to 8Gi to fix OOM kills",
+        "url": "https://github.com/openshift/release/pull/90104",
+        "targetBranch": "main",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 3,
+        "updatedAt": "2026-12-08T17:02:24Z"
       },
       {
         "number": 10710,
@@ -18308,8 +18248,37 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 2,
+        "waitingDays": 3,
         "updatedAt": "2026-12-08T17:20:58Z"
+      },
+      {
+        "number": 10850,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Design: incremental block backups on storage that requires the base snapshot for delta",
+        "url": "https://github.com/velero-io/velero/pull/10850",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "Area/Design",
+          "has-changelog"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 3,
+        "updatedAt": "2026-12-08T05:47:30Z"
       },
       {
         "number": 10955,
@@ -18432,7 +18401,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-11T16:19:16Z"
+        "updatedAt": "2026-12-11T18:07:22Z"
       },
       {
         "number": 2254,
@@ -18456,7 +18425,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-11T08:33:53Z"
+        "updatedAt": "2026-12-11T17:34:18Z"
       }
     ],
     "approvedWaitingToLand": [
@@ -19036,7 +19005,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 36,
+        "waitingDays": 37,
         "updatedAt": "2026-11-04T17:27:37Z"
       },
       {
@@ -19198,7 +19167,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-11-25T17:13:36Z"
       },
       {
@@ -19229,7 +19198,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-11-25T17:21:07Z"
       },
       {
@@ -19260,7 +19229,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-11-25T17:18:18Z"
       },
       {
@@ -19291,7 +19260,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-11-25T17:15:13Z"
       },
       {
@@ -19445,7 +19414,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 8,
+        "waitingDays": 9,
         "updatedAt": "2026-12-02T18:12:03Z"
       },
       {
