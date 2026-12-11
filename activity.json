@@ -3,11 +3,11 @@
     "start": "2026-09-12",
     "end": "2026-12-11"
   },
-  "generatedAt": "2026-12-11T16:12:27Z",
+  "generatedAt": "2026-12-11T17:09:40Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 74,
+    "prsReviewed": 76,
     "issuesCommented": 100,
     "issuesClosed": 93
   },
@@ -1817,6 +1817,42 @@
   ],
   "prsReviewed": [
     {
+      "number": 347,
+      "repo": "openshift/hypershift-oadp-plugin",
+      "org": "openshift",
+      "title": "Merge https://github.com/openshift/hypershift-oadp-plugin/tree/oadp-1.5 (00399a8) into oadp-1.5",
+      "url": "https://github.com/openshift/hypershift-oadp-plugin/pull/347",
+      "date": "2026-12-11T16:45:57Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 615,
+      "repo": "openshift/velero",
+      "org": "openshift",
+      "title": "UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations",
+      "url": "https://github.com/openshift/velero/pull/615",
+      "date": "2026-12-11T16:41:03Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 139,
+      "repo": "openshift/velero-plugin-for-legacy-aws",
+      "org": "openshift",
+      "title": "Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5",
+      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139",
+      "date": "2026-12-11T16:36:29Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 266,
+      "repo": "migtools/kubevirt-datamover-controller",
+      "org": "migtools",
+      "title": "OADP-9072 Updated the go version to 1.27",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/266",
+      "date": "2026-12-11T16:31:50Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
       "number": 7381,
       "repo": "quay/quay",
       "org": "quay",
@@ -2462,24 +2498,6 @@
       "title": "[release-1.18] fix: defer VGS cleanup until backup finalization (#10612)",
       "url": "https://github.com/velero-io/velero/pull/10793",
       "date": "2026-11-24T03:44:30Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10849,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "docs: wait for successful backups before simulating disasters",
-      "url": "https://github.com/velero-io/velero/pull/10849",
-      "date": "2026-11-24T03:43:49Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 9,
-      "repo": "velero-io/.github",
-      "org": "velero-io",
-      "title": "Add the governance review doc",
-      "url": "https://github.com/velero-io/.github/pull/9",
-      "date": "2026-11-23T12:08:43Z",
       "workstream": "Velero"
     }
   ],
