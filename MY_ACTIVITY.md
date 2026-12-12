@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-13 — 2026-12-12
-> **Generated:** 2026-12-12 00:35:37 UTC
+> **Generated:** 2026-12-12 06:22:41 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 76 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 93 |
+| Issues Closed | 94 |
 
 ---
 
@@ -425,7 +425,7 @@
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
 - [#17531 Claude provider hangs on Bash calls when a UI-dependent Claude Code mod (e.g. blast-radius) is installed](https://github.com/pingdotgg/t3code/issues/17531) — pingdotgg/t3code
 - [#2524 Clarify that pull_request_review_write create without event creates a pending review](https://github.com/github/github-mcp-server/issues/2524) — github/github-mcp-server
-## Issues Closed (93)
+## Issues Closed (94)
 
 **velero-io** (23)
 - [#10299 Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag](https://github.com/velero-io/velero/issues/10299) — velero-io/velero
@@ -463,7 +463,8 @@
 - [#597 Testing Operators Built With The Operator SDK and Deployed Through OLM](https://github.com/openshift/ci-docs/issues/597) — openshift/ci-docs
 - [#448 Feature request: detect/reconcile SCC UID/GID-range mismatch on Namespace restore](https://github.com/openshift/openshift-velero-plugin/issues/448) — openshift/openshift-velero-plugin
 
-**Other** (61)
+**Other** (62)
+- [#184 brew's own `brew tap dantraynor/tailchrome` hint fails: tap repo is nonstandard (dantraynor/tailchrome, not homebrew-tailchrome)](https://github.com/dantraynor/tailchrome/issues/184) — dantraynor/tailchrome
 - [#669 Keep auto mode working after the built-in classifier retires: answer the safeguards protocol in hosted-only-go](https://github.com/kaovilai/dotfiles/issues/669) — kaovilai/dotfiles
 - [#52515 [Bug]: Server restart silently cancels unawaited `run_in_background` shell tasks — no restart notice; orphan scan only reports at next session start](https://github.com/pingdotgg/t3code/issues/52515) — pingdotgg/t3code
 - [#6763 rbd: GetMetadataAllocated/GetMetadataDelta fail for VolumeGroupSnapshot member snapshots (SetSnapByID on the clone image instead of the source image)](https://github.com/ceph/ceph-csi/issues/6763) — ceph/ceph-csi
