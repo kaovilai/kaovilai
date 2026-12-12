@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-13 — 2026-12-12
-> **Generated:** 2026-12-12 06:22:41 UTC
+> **Generated:** 2026-12-12 12:18:13 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,14 +234,14 @@
 ## PRs Reviewed (76)
 
 **velero-io** (37)
+- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
+- [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
 - [#10939 Reject negative parallel upload flags in backup create](https://github.com/velero-io/velero/pull/10939) — velero-io/velero
 - [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
 - [#10960 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208](https://github.com/velero-io/velero/pull/10960) — velero-io/velero
 - [#10961 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167](https://github.com/velero-io/velero/pull/10961) — velero-io/velero
-- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
-- [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10957 [Backport release-1.19] Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10957) — velero-io/velero
 - [#10942 Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10942) — velero-io/velero
 - [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
