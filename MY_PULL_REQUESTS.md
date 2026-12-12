@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-12 00:03:20 UTC
+> Last updated: 2026-12-12 06:01:15 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -13,6 +13,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #10699](https://img.shields.io/badge/PR%20%2310699-ready-green)](https://github.com/velero-io/velero/pull/10699) **velero-io/velero** → `main` - Delete the in-place restore baseline snapshot under a Retain class
 - [![PR #10710](https://img.shields.io/badge/PR%20%2310710-ready-green)](https://github.com/velero-io/velero/pull/10710) **velero-io/velero** → `main` - Clean up CSI VolumeSnapshots of failed backups outside the Velero namespace
 - [![PR #10798](https://img.shields.io/badge/PR%20%2310798-ready-green)](https://github.com/velero-io/velero/pull/10798) **velero-io/velero** → `main` - test: add Go fuzz targets for the backup archive extractor
+- [![PR #10850](https://img.shields.io/badge/PR%20%2310850-ready-green)](https://github.com/velero-io/velero/pull/10850) **velero-io/velero** → `main` - Design: incremental block backups on storage that requires the base snapshot for delta
 - [![PR #10904](https://img.shields.io/badge/PR%20%2310904-ready-green)](https://github.com/velero-io/velero/pull/10904) **velero-io/velero** → `main` - backport: hint Copilot conflict resolution on conflicted backport PRs
 - [![PR #10918](https://img.shields.io/badge/PR%20%2310918-ready-green)](https://github.com/velero-io/velero/pull/10918) **velero-io/velero** → `main` - Show data mover activities in backup and restore describe
 - [![PR #266](https://img.shields.io/badge/PR%20%23266-ready-green)](https://github.com/velero-io/velero-plugin-for-gcp/pull/266) **velero-io/velero-plugin-for-gcp** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
@@ -54,7 +55,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #9770](https://img.shields.io/badge/PR%20%239770-stale-yellow)](https://github.com/velero-io/velero/pull/9770) **velero-io/velero** → `main` - design: Kubernetes name length enforcement for Velero-created objects (#8815)
 - [![PR #9910](https://img.shields.io/badge/PR%20%239910-stale-yellow)](https://github.com/velero-io/velero/pull/9910) **velero-io/velero** → `main` - feat: add CRD schema validation during server startup
 - [![PR #10749](https://img.shields.io/badge/PR%20%2310749-failing--ci-red)](https://github.com/velero-io/velero/pull/10749) **velero-io/velero** → `main` - e2e: bound each Kibishii verify attempt by the poll deadline
-- [![PR #10850](https://img.shields.io/badge/PR%20%2310850-failing--ci-red)](https://github.com/velero-io/velero/pull/10850) **velero-io/velero** → `main` - Design: incremental block backups on storage that requires the base snapshot for delta
 - [![PR #10955](https://img.shields.io/badge/PR%20%2310955-failing--ci-red)](https://github.com/velero-io/velero/pull/10955) **velero-io/velero** → `main` - backport: reapply source PR's release-scoped labels on backport PRs
 - [![PR #9236](https://img.shields.io/badge/PR%20%239236-failing--ci-red)](https://github.com/velero-io/velero/pull/9236) **velero-io/velero** → `main` - Fix BackupRepositories becoming stale when BSL config changes while Velero is not running (milestone: **v1.20**)
 
