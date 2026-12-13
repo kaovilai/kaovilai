@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-14 — 2026-12-13
-> **Generated:** 2026-12-13 12:18:53 UTC
+> **Generated:** 2026-12-13 18:15:51 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,7 @@
 - [#58 ci(wire-contract): record real podman + docker CLI requests against a mock socket — upstream drift detection](https://github.com/kaovilai/podm/pull/58) — kaovilai/podm
 ## PRs Reviewed (79)
 
-**velero-io** (40)
+**velero-io** (39)
 - [#10859 e2e: make the backup deletion helper verify what it claims](https://github.com/velero-io/velero/pull/10859) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#296 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-gcp/pull/296) — velero-io/velero-plugin-for-gcp
@@ -273,12 +273,11 @@
 - [#10817 Treat omitted backup hook on-error as Fail](https://github.com/velero-io/velero/pull/10817) — velero-io/velero
 - [#10878 Update Dependabot release branches](https://github.com/velero-io/velero/pull/10878) — velero-io/velero
 - [#10905 [1.19] Add intolerate source node backupPVC configuration](https://github.com/velero-io/velero/pull/10905) — velero-io/velero
-- [#10889 Add intolerate source node backupPVC configuration](https://github.com/velero-io/velero/pull/10889) — velero-io/velero
 
 **openshift** (19)
+- [#139 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) — openshift/velero-plugin-for-legacy-aws
 - [#56 OADP-7954: Add Phase 1 OADP Agent Skills](https://github.com/openshift/agentic-skills/pull/56) — openshift/agentic-skills
 - [#513 Bump github.com/klauspost/compress from 1.18.7 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
-- [#139 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) — openshift/velero-plugin-for-legacy-aws
 - [#182 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182) — openshift/velero-plugin-for-microsoft-azure
 - [#347 Merge https://github.com/openshift/hypershift-oadp-plugin/tree/oadp-1.5 (00399a8) into oadp-1.5](https://github.com/openshift/hypershift-oadp-plugin/pull/347) — openshift/hypershift-oadp-plugin
 - [#615 UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations](https://github.com/openshift/velero/pull/615) — openshift/velero
@@ -296,7 +295,8 @@
 - [#2526 docs: add progress reporting section to kubevirt-datamover backup-restore guide](https://github.com/openshift/oadp-operator/pull/2526) — openshift/oadp-operator
 - [#2477 Add AGENTS.md and AI tool configs for agentic development readiness](https://github.com/openshift/oadp-operator/pull/2477) — openshift/oadp-operator
 
-**migtools** (18)
+**migtools** (19)
+- [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
 - [#291 Bump github.com/go-openapi/swag/yamlutils from 0.25.5 to 0.27.1](https://github.com/migtools/oadp-cli/pull/291) — migtools/oadp-cli
 - [#266 OADP-9072 Updated the go version to 1.27](https://github.com/migtools/kubevirt-datamover-controller/pull/266) — migtools/kubevirt-datamover-controller
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
