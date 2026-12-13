@@ -3,7 +3,7 @@
     "start": "2026-09-14",
     "end": "2026-12-13"
   },
-  "generatedAt": "2026-12-13T00:39:53Z",
+  "generatedAt": "2026-12-13T06:22:29Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,6 +1817,42 @@
   ],
   "prsReviewed": [
     {
+      "number": 291,
+      "repo": "migtools/oadp-cli",
+      "org": "migtools",
+      "title": "Bump github.com/go-openapi/swag/yamlutils from 0.25.5 to 0.27.1",
+      "url": "https://github.com/migtools/oadp-cli/pull/291",
+      "date": "2026-12-13T05:56:13Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 346,
+      "repo": "velero-io/velero-plugin-for-microsoft-azure",
+      "org": "velero-io",
+      "title": "Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1",
+      "url": "https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346",
+      "date": "2026-12-13T04:28:56Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10667,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Issue #10648: Retry transient errors when starting a backup or restore",
+      "url": "https://github.com/velero-io/velero/pull/10667",
+      "date": "2026-12-13T03:00:13Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 182,
+      "repo": "openshift/velero-plugin-for-microsoft-azure",
+      "org": "openshift",
+      "title": "Update auto-request-review action to v0.13.0",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182",
+      "date": "2026-12-13T01:35:18Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10977,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -2472,45 +2508,18 @@
       "url": "https://github.com/migtools/oadp-non-admin/pull/385",
       "date": "2026-11-24T20:27:37Z",
       "workstream": "OADP"
-    },
-    {
-      "number": 607,
-      "repo": "openshift/velero",
-      "org": "openshift",
-      "title": "Merge https://github.com/velero-io/velero:v1.16.2 (a608082) into oadp-1.5",
-      "url": "https://github.com/openshift/velero/pull/607",
-      "date": "2026-11-24T17:22:02Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 608,
-      "repo": "openshift/velero",
-      "org": "openshift",
-      "title": "Bump Go 1.25 → 1.26 and golangci-lint v2.5.0 → v2.15.0",
-      "url": "https://github.com/openshift/velero/pull/608",
-      "date": "2026-11-24T14:19:38Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 10866,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "fix(maintenance): propagate caller context in maintenance job helpers",
-      "url": "https://github.com/velero-io/velero/pull/10866",
-      "date": "2026-11-24T09:11:54Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10858,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "fix(controller): honor caller context when marking PVB/PVR as failed",
-      "url": "https://github.com/velero-io/velero/pull/10858",
-      "date": "2026-11-24T09:11:54Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
+    {
+      "number": 10266,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "docs: how to run CSI e2e specs against a local Kind cluster",
+      "url": "https://github.com/velero-io/velero/issues/10266",
+      "date": "2026-12-13T01:39:55Z",
+      "workstream": "Velero"
+    },
     {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
@@ -3401,15 +3410,6 @@
       "url": "https://github.com/github/github-mcp-server/issues/2524",
       "date": "2026-10-29T11:22:32Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10018,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Discussion: rely on CODEOWNERS instead of necojackarc/auto-request-review across velero-io repos",
-      "url": "https://github.com/velero-io/velero/issues/10018",
-      "date": "2026-10-29T03:35:36Z",
-      "workstream": "Velero"
     }
   ],
   "issuesClosed": [
