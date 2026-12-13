@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-13 06:01:23 UTC
+> Last updated: 2026-12-13 12:01:30 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -88,7 +88,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #80](https://img.shields.io/badge/PR%20%2380-ready-green)](https://github.com/openshift/restic/pull/80) **openshift/restic** → `oadp-dev` - oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)
 - [![PR #82734](https://img.shields.io/badge/PR%20%2382734-ready-green)](https://github.com/openshift/release/pull/82734) **openshift/release** → `main` - ci-operator/config: switch OADP build_root from image_stream_tag to project_image
 - [![PR #89](https://img.shields.io/badge/PR%20%2389-ready-green)](https://github.com/openshift/oadp-must-gather/pull/89) **openshift/oadp-must-gather** → `oadp-dev` - update the golang version
-- [![PR #90104](https://img.shields.io/badge/PR%20%2390104-ready-green)](https://github.com/openshift/release/pull/90104) **openshift/release** → `main` - OADP: Increase CI build memory limit from 4Gi to 8Gi to fix OOM kills
 - [![PR #139](https://img.shields.io/badge/PR%20%23139-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) **openshift/velero-plugin-for-legacy-aws** → `oadp-1.5` - Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5
 - [![PR #174](https://img.shields.io/badge/PR%20%23174-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/174) **openshift/velero-plugin-for-microsoft-azure** → `oadp-dev` - Remove bz-pr-action GitHub Actions workflow
 - [![PR #175](https://img.shields.io/badge/PR%20%23175-waiting--merge-blue)](https://github.com/openshift/oadp-must-gather/pull/175) **openshift/oadp-must-gather** → `oadp-dev` - Add AGENTS.md and AI tool configs for agentic development readiness
@@ -104,11 +103,12 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2526](https://img.shields.io/badge/PR%20%232526-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2526) **openshift/oadp-operator** → `oadp-dev` - docs: add progress reporting section to kubevirt-datamover backup-restore guide
 - [![PR #2544](https://img.shields.io/badge/PR%20%232544-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2544) **openshift/oadp-operator** → `oadp-1.6` - [oadp-1.6] OADP-8924: Add HCP guest cluster pod backup test case
 - [![PR #509](https://img.shields.io/badge/PR%20%23509-waiting--merge-blue)](https://github.com/openshift/openshift-velero-plugin/pull/509) **openshift/openshift-velero-plugin** → `oadp-1.6` - [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder
+- [![PR #513](https://img.shields.io/badge/PR%20%23513-waiting--merge-blue)](https://github.com/openshift/openshift-velero-plugin/pull/513) **openshift/openshift-velero-plugin** → `oadp-dev` - Bump github.com/klauspost/compress from 1.18.7 to 1.20.2
+- [![PR #90104](https://img.shields.io/badge/PR%20%2390104-waiting--merge-blue)](https://github.com/openshift/release/pull/90104) **openshift/release** → `main` - OADP: Increase CI build memory limit from 4Gi to 8Gi to fix OOM kills
 - [![PR #1800](https://img.shields.io/badge/PR%20%231800-draft-gray)](https://github.com/openshift/enhancements/pull/1800) **openshift/enhancements** → `master` - WIP: simplified-olm-token-auth
 - [![PR #2143](https://img.shields.io/badge/PR%20%232143-draft-gray)](https://github.com/openshift/oadp-operator/pull/2143) **openshift/oadp-operator** → `oadp-dev` - OADP-7660: Design for NonAdmin short-lived cloud credentials
 - [![PR #2360](https://img.shields.io/badge/PR%20%232360-draft-gray)](https://github.com/openshift/oadp-operator/pull/2360) **openshift/oadp-operator** → `oadp-dev` - docs: kubevirt-datamover design doc — 2026-08-06 implementation status
 - [![PR #2517](https://img.shields.io/badge/PR%20%232517-draft-gray)](https://github.com/openshift/oadp-operator/pull/2517) **openshift/oadp-operator** → `oadp-dev` - Delete registry secrets of BSLs removed from the DPA
-- [![PR #2518](https://img.shields.io/badge/PR%20%232518-draft-gray)](https://github.com/openshift/oadp-operator/pull/2518) **openshift/oadp-operator** → `oadp-dev` - Keep IPv6 brackets when stripping default port from s3Url
 - [![PR #2525](https://img.shields.io/badge/PR%20%232525-draft-gray)](https://github.com/openshift/oadp-operator/pull/2525) **openshift/oadp-operator** → `oadp-dev` - docs: describe descheduler impact on virtualization backups
 - [![PR #490](https://img.shields.io/badge/PR%20%23490-draft-gray)](https://github.com/openshift/velero/pull/490) **openshift/velero** → `oadp-1.4` - WIP: Fix BoostRepoConnect fallback to use PrepareRepo instead of ConnectToRepo (#8279)
 - [![PR #604](https://img.shields.io/badge/PR%20%23604-draft-gray)](https://github.com/openshift/velero/pull/604) **openshift/velero** → `oadp-1.6` - [oadp-1.6] Handle data mover and hook pods that go away during a backup
@@ -126,6 +126,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #1984](https://img.shields.io/badge/PR%20%231984-needs--attention-orange)](https://github.com/openshift/oadp-operator/pull/1984) **openshift/oadp-operator** → `oadp-dev` - Improve Makefile performance and reduce spurious bundle changes
 - [![PR #237](https://img.shields.io/badge/PR%20%23237-needs--attention-orange)](https://github.com/openshift/hypershift-oadp-plugin/pull/237) **openshift/hypershift-oadp-plugin** → `oadp-1.5` - feat: Add FIPS 140-3 support using Microsoft Go and Azure Linux
 - [![PR #2488](https://img.shields.io/badge/PR%20%232488-needs--attention-orange)](https://github.com/openshift/oadp-operator/pull/2488) **openshift/oadp-operator** → `oadp-dev` - Enable AllNamespaces install mode with multi-tenant DPA support
+- [![PR #2518](https://img.shields.io/badge/PR%20%232518-needs--attention-orange)](https://github.com/openshift/oadp-operator/pull/2518) **openshift/oadp-operator** → `oadp-dev` - Keep IPv6 brackets when stripping default port from s3Url
 - [![PR #2535](https://img.shields.io/badge/PR%20%232535-needs--attention-orange)](https://github.com/openshift/oadp-operator/pull/2535) **openshift/oadp-operator** → `oadp-dev` - fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0
 - [![PR #2536](https://img.shields.io/badge/PR%20%232536-needs--attention-orange)](https://github.com/openshift/oadp-operator/pull/2536) **openshift/oadp-operator** → `oadp-dev` - fix(CVE-2026-84303): upgrade google.golang.org/grpc v1.82.1 -> v1.83.1
 - [![PR #2539](https://img.shields.io/badge/PR%20%232539-needs--attention-orange)](https://github.com/openshift/oadp-operator/pull/2539) **openshift/oadp-operator** → `oadp-dev` - fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
