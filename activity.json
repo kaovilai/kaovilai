@@ -3,11 +3,11 @@
     "start": "2026-09-14",
     "end": "2026-12-13"
   },
-  "generatedAt": "2026-12-13T06:22:29Z",
+  "generatedAt": "2026-12-13T12:18:53Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 77,
+    "prsReviewed": 79,
     "issuesCommented": 100,
     "issuesClosed": 94
   },
@@ -1817,6 +1817,96 @@
   ],
   "prsReviewed": [
     {
+      "number": 56,
+      "repo": "openshift/agentic-skills",
+      "org": "openshift",
+      "title": "OADP-7954: Add Phase 1 OADP Agent Skills",
+      "url": "https://github.com/openshift/agentic-skills/pull/56",
+      "date": "2026-12-13T09:31:11Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 10859,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "e2e: make the backup deletion helper verify what it claims",
+      "url": "https://github.com/velero-io/velero/pull/10859",
+      "date": "2026-12-13T09:26:40Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10870,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
+      "url": "https://github.com/velero-io/velero/pull/10870",
+      "date": "2026-12-13T09:05:21Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 296,
+      "repo": "velero-io/velero-plugin-for-gcp",
+      "org": "velero-io",
+      "title": "Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1",
+      "url": "https://github.com/velero-io/velero-plugin-for-gcp/pull/296",
+      "date": "2026-12-13T08:33:53Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10976,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.167 to 0.0.168",
+      "url": "https://github.com/velero-io/velero/pull/10976",
+      "date": "2026-12-13T08:30:09Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10974,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Add Simafri to the Velero adopters",
+      "url": "https://github.com/velero-io/velero/pull/10974",
+      "date": "2026-12-13T08:25:43Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10863,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Create the VolumeGroupSnapshot restore stub with every member's snapshot handle",
+      "url": "https://github.com/velero-io/velero/pull/10863",
+      "date": "2026-12-13T08:22:50Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10667,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Issue #10648: Retry transient errors when starting a backup or restore",
+      "url": "https://github.com/velero-io/velero/pull/10667",
+      "date": "2026-12-13T07:30:13Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 513,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Bump github.com/klauspost/compress from 1.18.7 to 1.20.2",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/513",
+      "date": "2026-12-13T07:27:53Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 139,
+      "repo": "openshift/velero-plugin-for-legacy-aws",
+      "org": "openshift",
+      "title": "Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5",
+      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139",
+      "date": "2026-12-13T06:42:19Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 291,
       "repo": "migtools/oadp-cli",
       "org": "migtools",
@@ -1832,15 +1922,6 @@
       "title": "Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1",
       "url": "https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346",
       "date": "2026-12-13T04:28:56Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10667,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Issue #10648: Retry transient errors when starting a backup or restore",
-      "url": "https://github.com/velero-io/velero/pull/10667",
-      "date": "2026-12-13T03:00:13Z",
       "workstream": "Velero"
     },
     {
@@ -1871,30 +1952,12 @@
       "workstream": "Velero"
     },
     {
-      "number": 10976,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.167 to 0.0.168",
-      "url": "https://github.com/velero-io/velero/pull/10976",
-      "date": "2026-12-12T19:22:16Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 10796,
       "repo": "velero-io/velero",
       "org": "velero-io",
       "title": "Add a velero_backup_active metric",
       "url": "https://github.com/velero-io/velero/pull/10796",
       "date": "2026-12-12T10:27:57Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10870,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
-      "url": "https://github.com/velero-io/velero/pull/10870",
-      "date": "2026-12-12T10:27:54Z",
       "workstream": "Velero"
     },
     {
@@ -1914,15 +1977,6 @@
       "url": "https://github.com/openshift/velero/pull/615",
       "date": "2026-12-11T16:41:03Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 139,
-      "repo": "openshift/velero-plugin-for-legacy-aws",
-      "org": "openshift",
-      "title": "Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5",
-      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139",
-      "date": "2026-12-11T16:36:29Z",
-      "workstream": "Velero"
     },
     {
       "number": 266,
@@ -2472,42 +2526,6 @@
       "url": "https://github.com/velero-io/velero/pull/10889",
       "date": "2026-11-25T09:10:11Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 10890,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "docs: clarify BSL availability and directory layout requirements",
-      "url": "https://github.com/velero-io/velero/pull/10890",
-      "date": "2026-11-25T08:11:26Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10848,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Fix VGS backup failure when backup name exceeds 63 characters",
-      "url": "https://github.com/velero-io/velero/pull/10848",
-      "date": "2026-11-25T06:18:19Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 2521,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "Add hotfix image creation guide for development docs",
-      "url": "https://github.com/openshift/oadp-operator/pull/2521",
-      "date": "2026-11-25T01:29:43Z",
-      "workstream": "OADP"
-    },
-    {
-      "number": 385,
-      "repo": "migtools/oadp-non-admin",
-      "org": "migtools",
-      "title": "RFE-9751: Add non-admin backup schedules",
-      "url": "https://github.com/migtools/oadp-non-admin/pull/385",
-      "date": "2026-11-24T20:27:37Z",
-      "workstream": "OADP"
     }
   ],
   "issuesCommented": [
