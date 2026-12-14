@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:13:40Z",
+  "updatedAt": "2026-12-14T17:10:46Z",
   "prs": [
     {
       "number": 5,
@@ -9246,75 +9246,6 @@
       ]
     },
     {
-      "number": 2570,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "Sync Non Admin Controller (NAC) manifests",
-      "url": "https://github.com/openshift/oadp-operator/pull/2570",
-      "targetBranch": "oadp-dev",
-      "status": "ready",
-      "milestone": null,
-      "author": "Joeavaikath",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [
-        "approved"
-      ],
-      "updatedAt": "2026-12-14T16:11:37Z",
-      "workstream": "OADP",
-      "ciChecks": [
-        {
-          "name": "ci/prow/5.1-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.1-e2e-test-cli-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.2-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.2-e2e-test-cli-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/5.1-ci-index",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/5.1-images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/5.2-ci-index",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/5.2-images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/ci-bundle-oadp-operator-bundle",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/unit-test",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 118214,
       "repo": "openshift/openshift-docs",
       "org": "openshift",
@@ -14427,36 +14358,13 @@
       ]
     },
     {
-      "number": 2255,
-      "repo": "storytold/craft-anything",
-      "org": "storytold",
-      "title": "Show a model change as pending in Settings while its save waits",
-      "url": "https://github.com/storytold/craft-anything/pull/2255",
-      "targetBranch": "main",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-11-25T04:28:38Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        }
-      ]
-    },
-    {
       "number": 2254,
       "repo": "storytold/craft-anything",
       "org": "storytold",
       "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
       "url": "https://github.com/storytold/craft-anything/pull/2254",
       "targetBranch": "main",
-      "status": "ci-pending",
+      "status": "ready",
       "milestone": null,
       "author": "kaovilai",
       "isCopilotAuthored": false,
@@ -14504,7 +14412,7 @@
         },
         {
           "name": "gate / gate (ubuntu-24.04)",
-          "conclusion": ""
+          "conclusion": "SUCCESS"
         },
         {
           "name": "gate / cache warm (${{ matrix.os }})",
@@ -14516,12 +14424,43 @@
         },
         {
           "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache replace (gate)",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / gate (${{ matrix.os }})",
           "conclusion": "SKIPPED"
         },
         {
           "name": "gate / cache replace",
           "conclusion": "SKIPPED"
         },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
+        }
+      ]
+    },
+    {
+      "number": 2255,
+      "repo": "storytold/craft-anything",
+      "org": "storytold",
+      "title": "Show a model change as pending in Settings while its save waits",
+      "url": "https://github.com/storytold/craft-anything/pull/2255",
+      "targetBranch": "main",
+      "status": "ready",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [],
+      "updatedAt": "2026-11-25T04:28:38Z",
+      "workstream": "Uncategorized",
+      "ciChecks": [
         {
           "name": "CodeRabbit",
           "conclusion": "SKIPPED"
@@ -16034,7 +15973,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-14T16:13:40Z",
+    "updatedAt": "2026-12-14T17:10:46Z",
     "needsReview": [
       {
         "number": 68,
@@ -16374,7 +16313,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 150,
+        "waitingDays": 151,
         "updatedAt": "2026-07-16T16:58:37Z"
       },
       {
@@ -16435,6 +16374,37 @@
         "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
+        "number": 80150,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
+        "url": "https://github.com/openshift/release/pull/80150",
+        "targetBranch": "main",
+        "author": "Prucek",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "do-not-merge/hold",
+          "approved",
+          "rehearsals-ack"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "pruan-rht",
+          "smg247"
+        ],
+        "group": "needsReview",
+        "reason": "hold",
+        "waitingDays": 124,
+        "updatedAt": "2026-08-11T20:28:19Z"
+      },
+      {
         "number": 7941,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16462,7 +16432,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 108,
+        "waitingDays": 109,
         "updatedAt": "2026-08-27T17:10:31Z"
       },
       {
@@ -16493,7 +16463,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 108,
+        "waitingDays": 109,
         "updatedAt": "2026-08-27T17:10:02Z"
       },
       {
@@ -16600,7 +16570,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16682,6 +16652,37 @@
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 75,
+        "updatedAt": "2026-09-30T15:17:14Z"
+      },
+      {
         "number": 10010,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16727,7 +16728,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16756,7 +16757,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -16768,7 +16769,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 48,
+        "waitingDays": 49,
         "updatedAt": "2026-10-26T16:36:39Z"
       },
       {
@@ -17285,7 +17286,7 @@
         "labels": [
           "lifecycle/stale"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17419,6 +17420,37 @@
         "updatedAt": "2026-11-17T01:31:33Z"
       },
       {
+        "number": 2555,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
+        "url": "https://github.com/openshift/oadp-operator/pull/2555",
+        "targetBranch": "oadp-1.5",
+        "author": "openshift-cherrypick-robot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "openshift-cherrypick-robot"
+        ],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "eemcmullan",
+          "kaovilai"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 26,
+        "updatedAt": "2026-11-18T16:57:33Z"
+      },
+      {
         "number": 198,
         "repo": "migtools/udistribution",
         "org": "migtools",
@@ -17471,37 +17503,6 @@
         "reason": "awaitingReview",
         "waitingDays": 25,
         "updatedAt": "2026-11-19T11:43:38Z"
-      },
-      {
-        "number": 2555,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
-        "url": "https://github.com/openshift/oadp-operator/pull/2555",
-        "targetBranch": "oadp-1.5",
-        "author": "openshift-cherrypick-robot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "openshift-cherrypick-robot"
-        ],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "eemcmullan",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 25,
-        "updatedAt": "2026-11-18T16:57:33Z"
       },
       {
         "number": 10032,
@@ -18000,7 +18001,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18133,6 +18134,37 @@
         "reason": "awaitingReview",
         "waitingDays": 7,
         "updatedAt": "2026-12-07T08:02:40Z"
+      },
+      {
+        "number": 121974,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "feat(browser): recognize Comet, BrowserOS neo, Vivaldi, Opera, Opera GX, and Yandex for real-profile browsing",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/121974",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/feature",
+          "comp/cli",
+          "tool/browser",
+          "P2",
+          "os/windows",
+          "os/macos"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 5,
+        "updatedAt": "2026-12-08T17:20:10Z"
       },
       {
         "number": 10710,
@@ -18346,35 +18378,6 @@
         "updatedAt": "2026-12-14T15:12:39Z"
       },
       {
-        "number": 2570,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "Sync Non Admin Controller (NAC) manifests",
-        "url": "https://github.com/openshift/oadp-operator/pull/2570",
-        "targetBranch": "oadp-dev",
-        "author": "Joeavaikath",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "kaovilai",
-          "shubham-pampattiwar"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-14T16:11:37Z"
-      },
-      {
         "number": 517,
         "repo": "openshift/openshift-velero-plugin",
         "org": "openshift",
@@ -18483,7 +18486,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 150,
+        "waitingDays": 151,
         "updatedAt": "2026-07-16T17:00:18Z"
       },
       {
@@ -19456,7 +19459,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 3,
+        "waitingDays": 4,
         "updatedAt": "2026-12-10T16:20:36Z"
       },
       {
