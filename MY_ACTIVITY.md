@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-15 — 2026-12-14
-> **Generated:** 2026-12-14 15:11:11 UTC
+> **Generated:** 2026-12-14 16:12:35 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -274,6 +274,7 @@
 - [#10878 Update Dependabot release branches](https://github.com/velero-io/velero/pull/10878) — velero-io/velero
 
 **openshift** (19)
+- [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#139 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) — openshift/velero-plugin-for-legacy-aws
 - [#56 OADP-7954: Add Phase 1 OADP Agent Skills](https://github.com/openshift/agentic-skills/pull/56) — openshift/agentic-skills
 - [#513 Bump github.com/klauspost/compress from 1.18.7 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
@@ -282,7 +283,6 @@
 - [#615 UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations](https://github.com/openshift/velero/pull/615) — openshift/velero
 - [#183 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-gcp/pull/183) — openshift/velero-plugin-for-gcp
 - [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
-- [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
 - [#96 Skip Auto Request Review on openshift fork](https://github.com/openshift/velero-plugin-for-csi/pull/96) — openshift/velero-plugin-for-csi
