@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:10:46Z",
+  "updatedAt": "2026-12-14T18:13:42Z",
   "prs": [
     {
       "number": 5,
@@ -9401,7 +9401,7 @@
         "approved",
         "ok-to-test"
       ],
-      "updatedAt": "2026-12-14T15:50:07Z",
+      "updatedAt": "2026-12-14T17:53:21Z",
       "workstream": "Velero",
       "ciChecks": [
         {
@@ -9418,6 +9418,44 @@
         },
         {
           "name": "ci/prow/unit-test",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 519,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Migrate to go.podman.io/image/v5 (drops the filepath-securejoin pin)",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/519",
+      "targetBranch": "oadp-dev",
+      "status": "ready",
+      "milestone": null,
+      "author": "Joeavaikath",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [
+        "approved",
+        "ok-to-test"
+      ],
+      "updatedAt": "2026-12-14T18:00:43Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "ci/prow/e2e-test-aws",
+          "conclusion": "FAILURE"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "FAILURE"
+        },
+        {
+          "name": "ci/prow/unit-test",
+          "conclusion": "FAILURE"
+        },
+        {
+          "name": "CodeRabbit",
           "conclusion": "SUCCESS"
         }
       ]
@@ -15973,7 +16011,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-14T17:10:46Z",
+    "updatedAt": "2026-12-14T18:13:42Z",
     "needsReview": [
       {
         "number": 68,
@@ -16234,7 +16272,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 157,
+        "waitingDays": 158,
         "updatedAt": "2026-07-09T18:02:34Z"
       },
       {
@@ -16570,7 +16608,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16648,7 +16686,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 82,
+        "waitingDays": 83,
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
@@ -16728,7 +16766,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16757,7 +16795,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -17286,7 +17324,7 @@
         "labels": [
           "lifecycle/stale"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18001,7 +18039,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18163,7 +18201,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-12-08T17:20:10Z"
       },
       {
@@ -18196,7 +18234,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-12-08T17:20:58Z"
       },
       {
@@ -18405,7 +18443,37 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-14T15:50:07Z"
+        "updatedAt": "2026-12-14T17:53:21Z"
+      },
+      {
+        "number": 519,
+        "repo": "openshift/openshift-velero-plugin",
+        "org": "openshift",
+        "title": "Migrate to go.podman.io/image/v5 (drops the filepath-securejoin pin)",
+        "url": "https://github.com/openshift/openshift-velero-plugin/pull/519",
+        "targetBranch": "oadp-dev",
+        "author": "Joeavaikath",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "ok-to-test"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "shubham-pampattiwar"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-14T18:00:43Z"
       },
       {
         "number": 2254,
@@ -18947,7 +19015,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 39,
+        "waitingDays": 40,
         "updatedAt": "2026-11-04T17:27:37Z"
       },
       {
@@ -19109,7 +19177,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 18,
+        "waitingDays": 19,
         "updatedAt": "2026-11-25T17:13:36Z"
       },
       {
@@ -19140,7 +19208,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 18,
+        "waitingDays": 19,
         "updatedAt": "2026-11-25T17:21:07Z"
       },
       {
@@ -19171,7 +19239,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 18,
+        "waitingDays": 19,
         "updatedAt": "2026-11-25T17:18:18Z"
       },
       {
@@ -19202,7 +19270,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 18,
+        "waitingDays": 19,
         "updatedAt": "2026-11-25T17:15:13Z"
       },
       {
@@ -19356,7 +19424,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 11,
+        "waitingDays": 12,
         "updatedAt": "2026-12-02T18:12:03Z"
       },
       {
