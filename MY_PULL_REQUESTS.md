@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-14 00:18:59 UTC
+> Last updated: 2026-12-14 06:16:21 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -67,6 +67,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #157](https://img.shields.io/badge/PR%20%23157-ready-green)](https://github.com/openshift/oadp-must-gather/pull/157) **openshift/oadp-must-gather** → `oadp-1.5` - [oadp-1.5] Gather PVC/PV/Namespace(SCC) data for Backup/Restore namespaces
 - [![PR #193](https://img.shields.io/badge/PR%20%23193-ready-green)](https://github.com/openshift/velero-plugin-for-aws/pull/193) **openshift/velero-plugin-for-aws** → `oadp-dev` - Bump konflux.Dockerfile Go builder to 1.27
 - [![PR #194](https://img.shields.io/badge/PR%20%23194-ready-green)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/194) **openshift/velero-plugin-for-microsoft-azure** → `oadp-dev` - Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder
+- [![PR #199](https://img.shields.io/badge/PR%20%23199-ready-green)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/199) **openshift/velero-plugin-for-microsoft-azure** → `oadp-1.5` - Fix CVE-2026-116591
 - [![PR #2198](https://img.shields.io/badge/PR%20%232198-ready-green)](https://github.com/openshift/oadp-operator/pull/2198) **openshift/oadp-operator** → `oadp-dev` - fix: handle not-found error in nodeagent DaemonSet deletion
 - [![PR #2272](https://img.shields.io/badge/PR%20%232272-ready-green)](https://github.com/openshift/oadp-operator/pull/2272) **openshift/oadp-operator** → `oadp-dev` - validate container runtime availability before container operations
 - [![PR #2371](https://img.shields.io/badge/PR%20%232371-ready-green)](https://github.com/openshift/oadp-operator/pull/2371) **openshift/oadp-operator** → `oadp-dev` - design: AllNamespaces install mode
@@ -88,7 +89,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #80](https://img.shields.io/badge/PR%20%2380-ready-green)](https://github.com/openshift/restic/pull/80) **openshift/restic** → `oadp-dev` - oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)
 - [![PR #82734](https://img.shields.io/badge/PR%20%2382734-ready-green)](https://github.com/openshift/release/pull/82734) **openshift/release** → `main` - ci-operator/config: switch OADP build_root from image_stream_tag to project_image
 - [![PR #89](https://img.shields.io/badge/PR%20%2389-ready-green)](https://github.com/openshift/oadp-must-gather/pull/89) **openshift/oadp-must-gather** → `oadp-dev` - update the golang version
-- [![PR #139](https://img.shields.io/badge/PR%20%23139-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) **openshift/velero-plugin-for-legacy-aws** → `oadp-1.5` - Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5
 - [![PR #174](https://img.shields.io/badge/PR%20%23174-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/174) **openshift/velero-plugin-for-microsoft-azure** → `oadp-dev` - Remove bz-pr-action GitHub Actions workflow
 - [![PR #175](https://img.shields.io/badge/PR%20%23175-waiting--merge-blue)](https://github.com/openshift/oadp-must-gather/pull/175) **openshift/oadp-must-gather** → `oadp-dev` - Add AGENTS.md and AI tool configs for agentic development readiness
 - [![PR #175](https://img.shields.io/badge/PR%20%23175-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175) **openshift/velero-plugin-for-microsoft-azure** → `oadp-dev` - Remove obsolete bz-on-pr-merge workflow
