@@ -3,11 +3,11 @@
     "start": "2026-09-15",
     "end": "2026-12-14"
   },
-  "generatedAt": "2026-12-14T00:36:13Z",
+  "generatedAt": "2026-12-14T06:31:11Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 79,
+    "prsReviewed": 78,
     "issuesCommented": 100,
     "issuesClosed": 94
   },
@@ -1817,13 +1817,40 @@
   ],
   "prsReviewed": [
     {
-      "number": 62,
-      "repo": "migtools/filebrowser",
-      "org": "migtools",
-      "title": "OADP-9072 Updated the go.mod version to 1.27 for filebrowser",
-      "url": "https://github.com/migtools/filebrowser/pull/62",
-      "date": "2026-12-13T17:46:38Z",
-      "workstream": "Uncategorized"
+      "number": 10677,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Modern backup format design",
+      "url": "https://github.com/velero-io/velero/pull/10677",
+      "date": "2026-12-14T06:10:43Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10859,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "e2e: make the backup deletion helper verify what it claims",
+      "url": "https://github.com/velero-io/velero/pull/10859",
+      "date": "2026-12-14T05:29:59Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10977,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "build(deps): bump the github-actions group with 3 updates",
+      "url": "https://github.com/velero-io/velero/pull/10977",
+      "date": "2026-12-14T05:19:35Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10975,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.208 to 0.2.210",
+      "url": "https://github.com/velero-io/velero/pull/10975",
+      "date": "2026-12-14T05:18:53Z",
+      "workstream": "Velero"
     },
     {
       "number": 139,
@@ -1831,8 +1858,35 @@
       "org": "openshift",
       "title": "Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5",
       "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139",
-      "date": "2026-12-13T15:56:17Z",
+      "date": "2026-12-14T05:16:19Z",
       "workstream": "Velero"
+    },
+    {
+      "number": 10667,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Issue #10648: Retry transient errors when starting a backup or restore",
+      "url": "https://github.com/velero-io/velero/pull/10667",
+      "date": "2026-12-14T03:19:42Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 296,
+      "repo": "velero-io/velero-plugin-for-gcp",
+      "org": "velero-io",
+      "title": "Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1",
+      "url": "https://github.com/velero-io/velero-plugin-for-gcp/pull/296",
+      "date": "2026-12-14T03:05:39Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 62,
+      "repo": "migtools/filebrowser",
+      "org": "migtools",
+      "title": "OADP-9072 Updated the go.mod version to 1.27 for filebrowser",
+      "url": "https://github.com/migtools/filebrowser/pull/62",
+      "date": "2026-12-13T17:46:38Z",
+      "workstream": "Uncategorized"
     },
     {
       "number": 56,
@@ -1844,30 +1898,12 @@
       "workstream": "Uncategorized"
     },
     {
-      "number": 10859,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "e2e: make the backup deletion helper verify what it claims",
-      "url": "https://github.com/velero-io/velero/pull/10859",
-      "date": "2026-12-13T09:26:40Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 10870,
       "repo": "velero-io/velero",
       "org": "velero-io",
       "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
       "url": "https://github.com/velero-io/velero/pull/10870",
       "date": "2026-12-13T09:05:21Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 296,
-      "repo": "velero-io/velero-plugin-for-gcp",
-      "org": "velero-io",
-      "title": "Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1",
-      "url": "https://github.com/velero-io/velero-plugin-for-gcp/pull/296",
-      "date": "2026-12-13T08:33:53Z",
       "workstream": "Velero"
     },
     {
@@ -1895,15 +1931,6 @@
       "title": "Create the VolumeGroupSnapshot restore stub with every member's snapshot handle",
       "url": "https://github.com/velero-io/velero/pull/10863",
       "date": "2026-12-13T08:22:50Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10667,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Issue #10648: Retry transient errors when starting a backup or restore",
-      "url": "https://github.com/velero-io/velero/pull/10667",
-      "date": "2026-12-13T07:30:13Z",
       "workstream": "Velero"
     },
     {
@@ -1940,24 +1967,6 @@
       "title": "Update auto-request-review action to v0.13.0",
       "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182",
       "date": "2026-12-13T01:35:18Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10977,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "build(deps): bump the github-actions group with 3 updates",
-      "url": "https://github.com/velero-io/velero/pull/10977",
-      "date": "2026-12-12T19:26:22Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10975,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.208 to 0.2.210",
-      "url": "https://github.com/velero-io/velero/pull/10975",
-      "date": "2026-12-12T19:23:57Z",
       "workstream": "Velero"
     },
     {
@@ -2004,15 +2013,6 @@
       "url": "https://github.com/quay/quay/pull/7381",
       "date": "2026-12-11T08:15:06Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10677,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Modern backup format design",
-      "url": "https://github.com/velero-io/velero/pull/10677",
-      "date": "2026-12-11T07:57:39Z",
-      "workstream": "Velero"
     },
     {
       "number": 349,
@@ -2516,15 +2516,6 @@
       "title": "Update Dependabot release branches",
       "url": "https://github.com/velero-io/velero/pull/10878",
       "date": "2026-11-25T09:44:48Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10905,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[1.19] Add intolerate source node backupPVC configuration",
-      "url": "https://github.com/velero-io/velero/pull/10905",
-      "date": "2026-11-25T09:26:12Z",
       "workstream": "Velero"
     }
   ],
