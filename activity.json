@@ -3,7 +3,7 @@
     "start": "2026-09-15",
     "end": "2026-12-14"
   },
-  "generatedAt": "2026-12-14T21:10:11Z",
+  "generatedAt": "2026-12-14T22:10:13Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,13 +1817,31 @@
   ],
   "prsReviewed": [
     {
-      "number": 266,
-      "repo": "migtools/kubevirt-datamover-controller",
-      "org": "migtools",
-      "title": "OADP-9072 Updated the go version to 1.27",
-      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/266",
-      "date": "2026-12-14T17:03:11Z",
-      "workstream": "KubeVirt Data Mover"
+      "number": 513,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Bump github.com/klauspost/compress from 1.20.1 to 1.20.2",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/513",
+      "date": "2026-12-14T21:53:23Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 618,
+      "repo": "openshift/velero",
+      "org": "openshift",
+      "title": "Merge https://github.com/velero-io/velero/tree/v1.16.2 (a608082) into oadp-1.5",
+      "url": "https://github.com/openshift/velero/pull/618",
+      "date": "2026-12-14T21:49:06Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 511,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/511",
+      "date": "2026-12-14T21:21:49Z",
+      "workstream": "Velero"
     },
     {
       "number": 2535,
@@ -1831,8 +1849,17 @@
       "org": "openshift",
       "title": "fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0",
       "url": "https://github.com/openshift/oadp-operator/pull/2535",
-      "date": "2026-12-14T16:09:17Z",
+      "date": "2026-12-14T21:15:57Z",
       "workstream": "OADP"
+    },
+    {
+      "number": 266,
+      "repo": "migtools/kubevirt-datamover-controller",
+      "org": "migtools",
+      "title": "OADP-9072 Updated the go version to 1.27",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/266",
+      "date": "2026-12-14T17:03:11Z",
+      "workstream": "KubeVirt Data Mover"
     },
     {
       "number": 10667,
@@ -1949,15 +1976,6 @@
       "title": "Create the VolumeGroupSnapshot restore stub with every member's snapshot handle",
       "url": "https://github.com/velero-io/velero/pull/10863",
       "date": "2026-12-13T08:22:50Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 513,
-      "repo": "openshift/openshift-velero-plugin",
-      "org": "openshift",
-      "title": "Bump github.com/klauspost/compress from 1.18.7 to 1.20.2",
-      "url": "https://github.com/openshift/openshift-velero-plugin/pull/513",
-      "date": "2026-12-13T07:27:53Z",
       "workstream": "Velero"
     },
     {
@@ -2499,24 +2517,6 @@
       "url": "https://github.com/migtools/oadp-non-admin/pull/400",
       "date": "2026-11-25T17:05:32Z",
       "workstream": "OADP"
-    },
-    {
-      "number": 112,
-      "repo": "migtools/kubevirt-velero-plugin",
-      "org": "migtools",
-      "title": "Merge https://github.com/kubevirt/kubevirt-velero-plugin:release-v0.8 (6cf0dc9) into oadp-1.5",
-      "url": "https://github.com/migtools/kubevirt-velero-plugin/pull/112",
-      "date": "2026-11-25T14:05:12Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 10878,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Update Dependabot release branches",
-      "url": "https://github.com/velero-io/velero/pull/10878",
-      "date": "2026-11-25T09:44:48Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
