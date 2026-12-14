@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-15 — 2026-12-14
-> **Generated:** 2026-12-14 14:12:19 UTC
+> **Generated:** 2026-12-14 15:11:11 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,11 +234,11 @@
 ## PRs Reviewed (78)
 
 **velero-io** (38)
+- [#10667 Issue #10648: Retry transient errors when starting a backup or restore](https://github.com/velero-io/velero/pull/10667) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10859 e2e: make the backup deletion helper verify what it claims](https://github.com/velero-io/velero/pull/10859) — velero-io/velero
 - [#10977 build(deps): bump the github-actions group with 3 updates](https://github.com/velero-io/velero/pull/10977) — velero-io/velero
 - [#10975 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.208 to 0.2.210](https://github.com/velero-io/velero/pull/10975) — velero-io/velero
-- [#10667 Issue #10648: Retry transient errors when starting a backup or restore](https://github.com/velero-io/velero/pull/10667) — velero-io/velero
 - [#296 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-gcp/pull/296) — velero-io/velero-plugin-for-gcp
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10976 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.167 to 0.0.168](https://github.com/velero-io/velero/pull/10976) — velero-io/velero
@@ -295,9 +295,9 @@
 - [#2477 Add AGENTS.md and AI tool configs for agentic development readiness](https://github.com/openshift/oadp-operator/pull/2477) — openshift/oadp-operator
 
 **migtools** (19)
+- [#266 OADP-9072 Updated the go version to 1.27](https://github.com/migtools/kubevirt-datamover-controller/pull/266) — migtools/kubevirt-datamover-controller
 - [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
 - [#291 Bump github.com/go-openapi/swag/yamlutils from 0.25.5 to 0.27.1](https://github.com/migtools/oadp-cli/pull/291) — migtools/oadp-cli
-- [#266 OADP-9072 Updated the go version to 1.27](https://github.com/migtools/kubevirt-datamover-controller/pull/266) — migtools/kubevirt-datamover-controller
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
 - [#238 build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.40.0 to 1.45.0](https://github.com/migtools/kubevirt-datamover-controller/pull/238) — migtools/kubevirt-datamover-controller
 - [#239 build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.40.0 to 1.45.0](https://github.com/migtools/kubevirt-datamover-controller/pull/239) — migtools/kubevirt-datamover-controller
