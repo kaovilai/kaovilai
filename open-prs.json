@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:01:05Z",
+  "updatedAt": "2026-12-14T00:18:59Z",
   "prs": [
     {
       "number": 5,
@@ -15760,7 +15760,7 @@
         "takeover:blocked",
         "needs-rebase"
       ],
-      "updatedAt": "2026-12-08T05:28:45Z",
+      "updatedAt": "2026-12-14T00:09:54Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -15983,7 +15983,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-13T18:01:05Z",
+    "updatedAt": "2026-12-14T00:18:59Z",
     "needsReview": [
       {
         "number": 68,
@@ -16188,7 +16188,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 186,
+        "waitingDays": 187,
         "updatedAt": "2026-06-09T20:45:40Z"
       },
       {
@@ -16360,30 +16360,6 @@
         "updatedAt": "2026-08-03T14:39:22Z"
       },
       {
-        "number": 35,
-        "repo": "HASHCUT69/Blend-n-Run",
-        "org": "HASHCUT69",
-        "title": "Fix: stop injecting popup-only Bootstrap bundle + popup.js into every site",
-        "url": "https://github.com/HASHCUT69/Blend-n-Run/pull/35",
-        "targetBranch": "master",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 123,
-        "updatedAt": "2026-08-12T04:09:10Z"
-      },
-      {
         "number": 80150,
         "repo": "openshift/release",
         "org": "openshift",
@@ -16411,8 +16387,32 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 123,
+        "waitingDays": 124,
         "updatedAt": "2026-08-11T20:28:19Z"
+      },
+      {
+        "number": 35,
+        "repo": "HASHCUT69/Blend-n-Run",
+        "org": "HASHCUT69",
+        "title": "Fix: stop injecting popup-only Bootstrap bundle + popup.js into every site",
+        "url": "https://github.com/HASHCUT69/Blend-n-Run/pull/35",
+        "targetBranch": "master",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 123,
+        "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
         "number": 7941,
@@ -16505,7 +16505,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 107,
+        "waitingDays": 108,
         "updatedAt": "2026-08-27T18:24:55Z"
       },
       {
@@ -16535,7 +16535,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 107,
+        "waitingDays": 108,
         "updatedAt": "2026-08-27T18:24:07Z"
       },
       {
@@ -16564,7 +16564,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 103,
+        "waitingDays": 104,
         "updatedAt": "2026-08-31T20:24:39Z"
       },
       {
@@ -16593,7 +16593,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 93,
+        "waitingDays": 94,
         "updatedAt": "2026-09-10T20:07:54Z"
       },
       {
@@ -16662,6 +16662,39 @@
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
+        "number": 10010,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Design for CRD schema validation at server startup",
+        "url": "https://github.com/velero-io/velero/pull/10010",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "Area/Design",
+          "kind/changelog-not-required",
+          "target/1.19.1"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "Lyndon-Li",
+          "reasonerjt"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 75,
+        "updatedAt": "2026-09-29T18:16:07Z"
+      },
+      {
         "number": 123138,
         "repo": "NousResearch/hermes-agent",
         "org": "NousResearch",
@@ -16693,39 +16726,6 @@
         "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
-        "number": 10010,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Design for CRD schema validation at server startup",
-        "url": "https://github.com/velero-io/velero/pull/10010",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "Area/Design",
-          "kind/changelog-not-required",
-          "target/1.19.1"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "Lyndon-Li",
-          "reasonerjt"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 74,
-        "updatedAt": "2026-09-29T18:16:07Z"
-      },
-      {
         "number": 245,
         "repo": "migtools/kubevirt-datamover-controller",
         "org": "migtools",
@@ -16751,7 +16751,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 53,
+        "waitingDays": 54,
         "updatedAt": "2026-10-20T23:42:58Z"
       },
       {
@@ -16875,7 +16875,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 45,
+        "waitingDays": 46,
         "updatedAt": "2026-10-29T00:08:40Z"
       },
       {
@@ -16904,7 +16904,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 45,
+        "waitingDays": 46,
         "updatedAt": "2026-10-28T20:14:37Z"
       },
       {
@@ -16995,7 +16995,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 37,
+        "waitingDays": 38,
         "updatedAt": "2026-11-05T21:23:09Z"
       },
       {
@@ -17025,7 +17025,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 37,
+        "waitingDays": 38,
         "updatedAt": "2026-11-05T21:23:40Z"
       },
       {
@@ -17912,6 +17912,35 @@
         "updatedAt": "2026-11-25T14:39:45Z"
       },
       {
+        "number": 193,
+        "repo": "openshift/velero-plugin-for-aws",
+        "org": "openshift",
+        "title": "Bump konflux.Dockerfile Go builder to 1.27",
+        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "redhat-chai-bot"
+        ],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 13,
+        "updatedAt": "2026-11-30T20:16:25Z"
+      },
+      {
         "number": 2379,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17940,35 +17969,6 @@
         "reason": "awaitingReview",
         "waitingDays": 12,
         "updatedAt": "2026-12-01T01:31:51Z"
-      },
-      {
-        "number": 193,
-        "repo": "openshift/velero-plugin-for-aws",
-        "org": "openshift",
-        "title": "Bump konflux.Dockerfile Go builder to 1.27",
-        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "redhat-chai-bot"
-        ],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 12,
-        "updatedAt": "2026-11-30T20:16:25Z"
       },
       {
         "number": 10918,
@@ -18024,7 +18024,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 8,
+        "waitingDays": 9,
         "updatedAt": "2026-12-04T23:18:28Z"
       },
       {
@@ -18306,6 +18306,32 @@
         "updatedAt": "2026-12-11T13:21:55Z"
       },
       {
+        "number": 18636,
+        "repo": "rook/rook",
+        "org": "rook",
+        "title": "csi: enable selinux host mount in openshift example",
+        "url": "https://github.com/rook/rook/pull/18636",
+        "targetBranch": "master",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "stale"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 2,
+        "updatedAt": "2026-12-11T20:03:15Z"
+      },
+      {
         "number": 2371,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -18331,32 +18357,6 @@
         "reason": "awaitingReview",
         "waitingDays": 1,
         "updatedAt": "2026-12-12T14:49:12Z"
-      },
-      {
-        "number": 18636,
-        "repo": "rook/rook",
-        "org": "rook",
-        "title": "csi: enable selinux host mount in openshift example",
-        "url": "https://github.com/rook/rook/pull/18636",
-        "targetBranch": "master",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "stale"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 1,
-        "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
         "number": 10850,
@@ -18557,7 +18557,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 110,
+        "waitingDays": 111,
         "updatedAt": "2026-08-24T20:54:41Z"
       },
       {
@@ -18583,7 +18583,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 110,
+        "waitingDays": 111,
         "updatedAt": "2026-08-24T20:54:27Z"
       },
       {
@@ -18609,7 +18609,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 110,
+        "waitingDays": 111,
         "updatedAt": "2026-08-24T20:54:48Z"
       },
       {
@@ -18635,7 +18635,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 110,
+        "waitingDays": 111,
         "updatedAt": "2026-08-24T20:55:14Z"
       },
       {
@@ -18867,7 +18867,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 45,
+        "waitingDays": 46,
         "updatedAt": "2026-10-28T20:19:05Z"
       },
       {
@@ -19336,7 +19336,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 10,
+        "waitingDays": 11,
         "updatedAt": "2026-12-02T18:12:03Z"
       },
       {
