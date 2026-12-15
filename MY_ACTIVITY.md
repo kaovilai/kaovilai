@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-16 — 2026-12-15
-> **Generated:** 2026-12-15 16:12:31 UTC
+> **Generated:** 2026-12-15 17:08:46 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -273,13 +273,13 @@
 - [#10817 Treat omitted backup hook on-error as Fail](https://github.com/velero-io/velero/pull/10817) — velero-io/velero
 
 **openshift** (24)
+- [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#620 Fix CVE-2026-116587, CVE-2026-116591, CVE-2026-78661](https://github.com/openshift/velero/pull/620) — openshift/velero
 - [#194 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/194) — openshift/velero-plugin-for-microsoft-azure
 - [#330 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/hypershift-oadp-plugin/pull/330) — openshift/hypershift-oadp-plugin
 - [#618 Merge https://github.com/velero-io/velero/tree/v1.16.2 (a608082) into oadp-1.5](https://github.com/openshift/velero/pull/618) — openshift/velero
 - [#513 Bump github.com/klauspost/compress from 1.20.1 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
 - [#511 Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/openshift/openshift-velero-plugin/pull/511) — openshift/openshift-velero-plugin
-- [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#139 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) — openshift/velero-plugin-for-legacy-aws
 - [#56 OADP-7954: Add Phase 1 OADP Agent Skills](https://github.com/openshift/agentic-skills/pull/56) — openshift/agentic-skills
 - [#182 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182) — openshift/velero-plugin-for-microsoft-azure
