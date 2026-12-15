@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:10:01Z",
+  "updatedAt": "2026-12-15T18:14:38Z",
   "prs": [
     {
       "number": 5,
@@ -8677,40 +8677,40 @@
         "lifecycle/stale",
         "approved"
       ],
-      "updatedAt": "2026-12-14T22:32:34Z",
+      "updatedAt": "2026-12-15T18:03:16Z",
       "workstream": "OADP",
       "ciChecks": [
         {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
           "name": "ci/prow/5.1-ci-index",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/5.1-images",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/5.2-ci-index",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/5.2-images",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/ci-bundle-oadp-operator-bundle",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
         },
         {
           "name": "ci/prow/unit-test",
-          "conclusion": "SUCCESS"
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
         }
       ]
     },
@@ -16164,7 +16164,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-15T17:10:01Z",
+    "updatedAt": "2026-12-15T18:14:38Z",
     "needsReview": [
       {
         "number": 68,
@@ -16425,7 +16425,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 158,
+        "waitingDays": 159,
         "updatedAt": "2026-07-09T18:02:34Z"
       },
       {
@@ -16730,7 +16730,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16808,39 +16808,8 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 83,
+        "waitingDays": 84,
         "updatedAt": "2026-09-22T17:31:15Z"
-      },
-      {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 76,
-        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 10010,
@@ -16872,8 +16841,39 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 76,
+        "waitingDays": 77,
         "updatedAt": "2026-09-29T18:16:07Z"
+      },
+      {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 76,
+        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 250,
@@ -18176,7 +18176,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-12-08T17:20:10Z"
       },
       {
@@ -18209,7 +18209,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-12-08T17:20:58Z"
       },
       {
@@ -18441,7 +18441,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-14T22:32:34Z"
+        "updatedAt": "2026-12-15T18:03:16Z"
       }
     ],
     "approvedWaitingToLand": [
@@ -18929,7 +18929,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 40,
+        "waitingDays": 41,
         "updatedAt": "2026-11-04T17:27:37Z"
       },
       {
@@ -19091,7 +19091,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 19,
+        "waitingDays": 20,
         "updatedAt": "2026-11-25T17:13:36Z"
       },
       {
@@ -19122,7 +19122,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 19,
+        "waitingDays": 20,
         "updatedAt": "2026-11-25T17:21:07Z"
       },
       {
@@ -19153,7 +19153,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 19,
+        "waitingDays": 20,
         "updatedAt": "2026-11-25T17:18:18Z"
       },
       {
@@ -19184,7 +19184,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 19,
+        "waitingDays": 20,
         "updatedAt": "2026-11-25T17:15:13Z"
       },
       {
@@ -19338,7 +19338,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 12,
+        "waitingDays": 13,
         "updatedAt": "2026-12-02T18:12:03Z"
       },
       {
@@ -19429,7 +19429,7 @@
           "needs-approver-review",
           "approved-vep"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
