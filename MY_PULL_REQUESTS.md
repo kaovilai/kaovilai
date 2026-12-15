@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-15 14:12:31 UTC
+> Last updated: 2026-12-15 15:11:52 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -129,7 +129,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #260](https://img.shields.io/badge/PR%20%23260-needs--attention-orange)](https://github.com/openshift/hypershift-oadp-plugin/pull/260) **openshift/hypershift-oadp-plugin** → `main` - fix: prevent false PartiallyFailed on non-HCP backups
 - [![PR #426](https://img.shields.io/badge/PR%20%23426-needs--attention-orange)](https://github.com/openshift/openshift-velero-plugin/pull/426) **openshift/openshift-velero-plugin** → `oadp-dev` - Bump github.com/sigstore/fulcio from 1.8.5 to 1.8.6
 - [![PR #480](https://img.shields.io/badge/PR%20%23480-needs--attention-orange)](https://github.com/openshift/velero/pull/480) **openshift/velero** → `oadp-1.4` - Do not merge: Poll for snaphandle every second
-- [![PR #519](https://img.shields.io/badge/PR%20%23519-needs--attention-orange)](https://github.com/openshift/openshift-velero-plugin/pull/519) **openshift/openshift-velero-plugin** → `oadp-dev` - Migrate to go.podman.io/image/v5 (drops the filepath-securejoin pin)
 - [![PR #603](https://img.shields.io/badge/PR%20%23603-needs--attention-orange)](https://github.com/openshift/velero/pull/603) **openshift/velero** → `oadp-dev` - Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder
 
 ## migtools
