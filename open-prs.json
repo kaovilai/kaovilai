@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:13:53Z",
+  "updatedAt": "2026-12-15T17:10:01Z",
   "prs": [
     {
       "number": 5,
@@ -12439,7 +12439,7 @@
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-12-14T21:15:57Z",
+      "updatedAt": "2026-12-15T17:01:04Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -12561,7 +12561,7 @@
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-12-14T21:15:58Z",
+      "updatedAt": "2026-12-15T17:01:07Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -12683,7 +12683,7 @@
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-12-14T21:16:00Z",
+      "updatedAt": "2026-12-15T17:01:06Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -16164,7 +16164,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-15T16:13:53Z",
+    "updatedAt": "2026-12-15T17:10:01Z",
     "needsReview": [
       {
         "number": 68,
@@ -16468,7 +16468,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "CLEAN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16504,7 +16504,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 151,
+        "waitingDays": 152,
         "updatedAt": "2026-07-16T16:58:37Z"
       },
       {
@@ -16592,7 +16592,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 109,
+        "waitingDays": 110,
         "updatedAt": "2026-08-27T17:10:31Z"
       },
       {
@@ -16623,7 +16623,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 109,
+        "waitingDays": 110,
         "updatedAt": "2026-08-27T17:10:02Z"
       },
       {
@@ -16900,7 +16900,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 49,
+        "waitingDays": 50,
         "updatedAt": "2026-10-26T16:36:39Z"
       },
       {
@@ -17460,6 +17460,37 @@
         "updatedAt": "2026-11-17T01:31:33Z"
       },
       {
+        "number": 2555,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
+        "url": "https://github.com/openshift/oadp-operator/pull/2555",
+        "targetBranch": "oadp-1.5",
+        "author": "openshift-cherrypick-robot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "openshift-cherrypick-robot"
+        ],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "eemcmullan",
+          "kaovilai"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 27,
+        "updatedAt": "2026-11-18T16:57:33Z"
+      },
+      {
         "number": 198,
         "repo": "migtools/udistribution",
         "org": "migtools",
@@ -17512,37 +17543,6 @@
         "reason": "awaitingReview",
         "waitingDays": 26,
         "updatedAt": "2026-11-19T11:43:38Z"
-      },
-      {
-        "number": 2555,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
-        "url": "https://github.com/openshift/oadp-operator/pull/2555",
-        "targetBranch": "oadp-1.5",
-        "author": "openshift-cherrypick-robot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "openshift-cherrypick-robot"
-        ],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "eemcmullan",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 26,
-        "updatedAt": "2026-11-18T16:57:33Z"
       },
       {
         "number": 10032,
@@ -18498,7 +18498,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 151,
+        "waitingDays": 152,
         "updatedAt": "2026-07-16T17:00:18Z"
       },
       {
@@ -19441,7 +19441,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 4,
+        "waitingDays": 5,
         "updatedAt": "2026-12-10T16:20:36Z"
       },
       {
