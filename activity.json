@@ -3,15 +3,24 @@
     "start": "2026-09-16",
     "end": "2026-12-15"
   },
-  "generatedAt": "2026-12-15T00:33:43Z",
+  "generatedAt": "2026-12-15T06:23:26Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 80,
+    "prsReviewed": 82,
     "issuesCommented": 100,
     "issuesClosed": 94
   },
   "prsMerged": [
+    {
+      "number": 10956,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "fix(test): update GetCACertFromBSL call to new BSL-object signature",
+      "url": "https://github.com/velero-io/velero/pull/10956",
+      "date": "2026-12-09T06:09:36Z",
+      "workstream": "Velero"
+    },
     {
       "number": 229,
       "repo": "kaovilai/github-bot-command-palette",
@@ -29,15 +38,6 @@
       "url": "https://github.com/kaovilai/dotfiles/pull/670",
       "date": "2026-12-10T15:51:25Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10956,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "fix(test): update GetCACertFromBSL call to new BSL-object signature",
-      "url": "https://github.com/velero-io/velero/pull/10956",
-      "date": "2026-12-09T06:09:36Z",
-      "workstream": "Velero"
     },
     {
       "number": 229,
@@ -1817,6 +1817,51 @@
   ],
   "prsReviewed": [
     {
+      "number": 10677,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Modern backup format design",
+      "url": "https://github.com/velero-io/velero/pull/10677",
+      "date": "2026-12-15T05:40:52Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 620,
+      "repo": "openshift/velero",
+      "org": "openshift",
+      "title": "Fix CVE-2026-116587, CVE-2026-116591, CVE-2026-78661",
+      "url": "https://github.com/openshift/velero/pull/620",
+      "date": "2026-12-15T04:44:39Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 194,
+      "repo": "openshift/velero-plugin-for-microsoft-azure",
+      "org": "openshift",
+      "title": "Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/194",
+      "date": "2026-12-15T02:03:32Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 330,
+      "repo": "openshift/hypershift-oadp-plugin",
+      "org": "openshift",
+      "title": "Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder",
+      "url": "https://github.com/openshift/hypershift-oadp-plugin/pull/330",
+      "date": "2026-12-15T01:48:48Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 618,
+      "repo": "openshift/velero",
+      "org": "openshift",
+      "title": "Merge https://github.com/velero-io/velero/tree/v1.16.2 (a608082) into oadp-1.5",
+      "url": "https://github.com/openshift/velero/pull/618",
+      "date": "2026-12-15T00:42:05Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 513,
       "repo": "openshift/openshift-velero-plugin",
       "org": "openshift",
@@ -1851,15 +1896,6 @@
       "url": "https://github.com/migtools/oadp-vm-file-restore/pull/125",
       "date": "2026-12-14T22:26:33Z",
       "workstream": "OADP"
-    },
-    {
-      "number": 618,
-      "repo": "openshift/velero",
-      "org": "openshift",
-      "title": "Merge https://github.com/velero-io/velero/tree/v1.16.2 (a608082) into oadp-1.5",
-      "url": "https://github.com/openshift/velero/pull/618",
-      "date": "2026-12-14T21:49:06Z",
-      "workstream": "Uncategorized"
     },
     {
       "number": 511,
@@ -1905,15 +1941,6 @@
       "url": "https://github.com/migtools/filebrowser/pull/62",
       "date": "2026-12-14T14:44:13Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10677,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Modern backup format design",
-      "url": "https://github.com/velero-io/velero/pull/10677",
-      "date": "2026-12-14T07:57:43Z",
-      "workstream": "Velero"
     },
     {
       "number": 10859,
@@ -2137,7 +2164,7 @@
       "org": "migtools",
       "title": "build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0",
       "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/261",
-      "date": "2026-12-08T21:24:55Z",
+      "date": "2026-12-15T00:33:51Z",
       "workstream": "KubeVirt Data Mover"
     },
     {
@@ -2526,18 +2553,18 @@
       "url": "https://github.com/openshift/oadp-operator/pull/2477",
       "date": "2026-11-25T17:13:36Z",
       "workstream": "OADP"
-    },
-    {
-      "number": 400,
-      "repo": "migtools/oadp-non-admin",
-      "org": "migtools",
-      "title": "Update Dockerfile to use golang:1.26",
-      "url": "https://github.com/migtools/oadp-non-admin/pull/400",
-      "date": "2026-11-25T17:05:32Z",
-      "workstream": "OADP"
     }
   ],
   "issuesCommented": [
+    {
+      "number": 39,
+      "repo": "redhat-best-practices-for-k8s/telco-bot",
+      "org": "redhat-best-practices-for-k8s",
+      "title": "Tracking Out of Date Golang Versions",
+      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
+      "date": "2026-12-15T00:39:58Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 10483,
       "repo": "velero-io/velero",
@@ -2546,15 +2573,6 @@
       "url": "https://github.com/velero-io/velero/issues/10483",
       "date": "2026-12-14T23:47:06Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 39,
-      "repo": "redhat-best-practices-for-k8s/telco-bot",
-      "org": "redhat-best-practices-for-k8s",
-      "title": "Tracking Out of Date Golang Versions",
-      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
-      "date": "2026-12-13T20:59:57Z",
-      "workstream": "Uncategorized"
     },
     {
       "number": 10266,

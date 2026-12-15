@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-16 — 2026-12-15
-> **Generated:** 2026-12-15 00:33:43 UTC
+> **Generated:** 2026-12-15 06:23:26 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 80 |
+| PRs Reviewed | 82 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 94 |
 
@@ -231,12 +231,12 @@
 - [#60 feat(build): sizeable builder VMs — RAM/CPU knobs for big + multi-arch builds](https://github.com/kaovilai/podm/pull/60) — kaovilai/podm
 - [#16 [fork-sync] reconciled rebase onto upstream/main](https://github.com/kaovilai/context-mode/pull/16) — kaovilai/context-mode
 - [#59 ci(wire-contract): podman 6.2.0 canary catch — baseline refresh, push platform fix, new-command detection](https://github.com/kaovilai/podm/pull/59) — kaovilai/podm
-## PRs Reviewed (80)
+## PRs Reviewed (82)
 
 **velero-io** (37)
+- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#346 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346) — velero-io/velero-plugin-for-microsoft-azure
 - [#10667 Issue #10648: Retry transient errors when starting a backup or restore](https://github.com/velero-io/velero/pull/10667) — velero-io/velero
-- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10859 e2e: make the backup deletion helper verify what it claims](https://github.com/velero-io/velero/pull/10859) — velero-io/velero
 - [#10977 build(deps): bump the github-actions group with 3 updates](https://github.com/velero-io/velero/pull/10977) — velero-io/velero
 - [#10975 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.208 to 0.2.210](https://github.com/velero-io/velero/pull/10975) — velero-io/velero
@@ -272,9 +272,12 @@
 - [#10917 [1.19] Issue 10912: retry of retrieving data mover CR before it reaches to InProgress- #10914](https://github.com/velero-io/velero/pull/10917) — velero-io/velero
 - [#10817 Treat omitted backup hook on-error as Fail](https://github.com/velero-io/velero/pull/10817) — velero-io/velero
 
-**openshift** (21)
-- [#513 Bump github.com/klauspost/compress from 1.20.1 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
+**openshift** (24)
+- [#620 Fix CVE-2026-116587, CVE-2026-116591, CVE-2026-78661](https://github.com/openshift/velero/pull/620) — openshift/velero
+- [#194 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/194) — openshift/velero-plugin-for-microsoft-azure
+- [#330 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/hypershift-oadp-plugin/pull/330) — openshift/hypershift-oadp-plugin
 - [#618 Merge https://github.com/velero-io/velero/tree/v1.16.2 (a608082) into oadp-1.5](https://github.com/openshift/velero/pull/618) — openshift/velero
+- [#513 Bump github.com/klauspost/compress from 1.20.1 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
 - [#511 Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/openshift/openshift-velero-plugin/pull/511) — openshift/openshift-velero-plugin
 - [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#139 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) — openshift/velero-plugin-for-legacy-aws
@@ -295,7 +298,7 @@
 - [#2526 docs: add progress reporting section to kubevirt-datamover backup-restore guide](https://github.com/openshift/oadp-operator/pull/2526) — openshift/oadp-operator
 - [#2477 Add AGENTS.md and AI tool configs for agentic development readiness](https://github.com/openshift/oadp-operator/pull/2477) — openshift/oadp-operator
 
-**migtools** (20)
+**migtools** (19)
 - [#385 RFE-9751: Add non-admin backup schedules](https://github.com/migtools/oadp-non-admin/pull/385) — migtools/oadp-non-admin
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 - [#266 OADP-9072 Updated the go version to 1.27](https://github.com/migtools/kubevirt-datamover-controller/pull/266) — migtools/kubevirt-datamover-controller
@@ -315,7 +318,6 @@
 - [#289 Merge https://github.com/migtools/oadp-cli:oadp-1.5 (5e73459) into oadp-1.5](https://github.com/migtools/oadp-cli/pull/289) — migtools/oadp-cli
 - [#290 Update Containerfile.download to golang:1.26](https://github.com/migtools/oadp-cli/pull/290) — migtools/oadp-cli
 - [#399 Merge https://github.com/migtools/oadp-non-admin:oadp-1.5 (b07428a) into oadp-1.5](https://github.com/migtools/oadp-non-admin/pull/399) — migtools/oadp-non-admin
-- [#400 Update Dockerfile to use golang:1.26](https://github.com/migtools/oadp-non-admin/pull/400) — migtools/oadp-non-admin
 
 **Other** (2)
 - [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay
