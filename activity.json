@@ -1,13 +1,13 @@
 {
   "period": {
-    "start": "2026-09-15",
-    "end": "2026-12-14"
+    "start": "2026-09-16",
+    "end": "2026-12-15"
   },
-  "generatedAt": "2026-12-14T23:11:31Z",
+  "generatedAt": "2026-12-15T00:33:43Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 79,
+    "prsReviewed": 80,
     "issuesCommented": 100,
     "issuesClosed": 94
   },
@@ -915,6 +915,15 @@
   ],
   "prsOpened": [
     {
+      "number": 671,
+      "repo": "kaovilai/dotfiles",
+      "org": "kaovilai",
+      "title": "Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot",
+      "url": "https://github.com/kaovilai/dotfiles/pull/671",
+      "date": "2026-12-14T23:45:25Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 229,
       "repo": "kaovilai/github-bot-command-palette",
       "org": "kaovilai",
@@ -1804,18 +1813,36 @@
       "url": "https://github.com/kaovilai/podm/pull/59",
       "date": "2026-11-12T08:12:51Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 211,
-      "repo": "kaovilai/github-bot-command-palette",
-      "org": "kaovilai",
-      "title": "fix(checks): prevent duplicate Test/Override buttons from overlapping injects",
-      "url": "https://github.com/kaovilai/github-bot-command-palette/pull/211",
-      "date": "2026-11-12T06:54:32Z",
-      "workstream": "Uncategorized"
     }
   ],
   "prsReviewed": [
+    {
+      "number": 513,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Bump github.com/klauspost/compress from 1.20.1 to 1.20.2",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/513",
+      "date": "2026-12-15T00:09:12Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 385,
+      "repo": "migtools/oadp-non-admin",
+      "org": "migtools",
+      "title": "RFE-9751: Add non-admin backup schedules",
+      "url": "https://github.com/migtools/oadp-non-admin/pull/385",
+      "date": "2026-12-14T23:55:28Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 346,
+      "repo": "velero-io/velero-plugin-for-microsoft-azure",
+      "org": "velero-io",
+      "title": "Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1",
+      "url": "https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346",
+      "date": "2026-12-14T23:48:43Z",
+      "workstream": "Velero"
+    },
     {
       "number": 125,
       "repo": "migtools/oadp-vm-file-restore",
@@ -1824,15 +1851,6 @@
       "url": "https://github.com/migtools/oadp-vm-file-restore/pull/125",
       "date": "2026-12-14T22:26:33Z",
       "workstream": "OADP"
-    },
-    {
-      "number": 513,
-      "repo": "openshift/openshift-velero-plugin",
-      "org": "openshift",
-      "title": "Bump github.com/klauspost/compress from 1.20.1 to 1.20.2",
-      "url": "https://github.com/openshift/openshift-velero-plugin/pull/513",
-      "date": "2026-12-14T21:53:23Z",
-      "workstream": "Velero"
     },
     {
       "number": 618,
@@ -1995,15 +2013,6 @@
       "url": "https://github.com/migtools/oadp-cli/pull/291",
       "date": "2026-12-13T05:56:13Z",
       "workstream": "OADP"
-    },
-    {
-      "number": 346,
-      "repo": "velero-io/velero-plugin-for-microsoft-azure",
-      "org": "velero-io",
-      "title": "Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1",
-      "url": "https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346",
-      "date": "2026-12-13T04:28:56Z",
-      "workstream": "Velero"
     },
     {
       "number": 182,
@@ -2529,6 +2538,15 @@
     }
   ],
   "issuesCommented": [
+    {
+      "number": 10483,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[CSI][Async Backup] Progress() treats retryable VolumeSnapshotContent errors as terminal, failing backups the snapshot controller was about to retry",
+      "url": "https://github.com/velero-io/velero/issues/10483",
+      "date": "2026-12-14T23:47:06Z",
+      "workstream": "Velero"
+    },
     {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
@@ -3418,15 +3436,6 @@
       "title": "Claude provider hangs on Bash calls when a UI-dependent Claude Code mod (e.g. blast-radius) is installed",
       "url": "https://github.com/pingdotgg/t3code/issues/17531",
       "date": "2026-10-30T05:14:19Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 2524,
-      "repo": "github/github-mcp-server",
-      "org": "github",
-      "title": "Clarify that pull_request_review_write create without event creates a pending review",
-      "url": "https://github.com/github/github-mcp-server/issues/2524",
-      "date": "2026-10-29T11:22:32Z",
       "workstream": "Uncategorized"
     }
   ],
