@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:14:38Z",
+  "updatedAt": "2026-12-15T19:09:31Z",
   "prs": [
     {
       "number": 5,
@@ -8661,60 +8661,6 @@
       "ciChecks": []
     },
     {
-      "number": 2371,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "design: AllNamespaces install mode",
-      "url": "https://github.com/openshift/oadp-operator/pull/2371",
-      "targetBranch": "oadp-dev",
-      "status": "ready",
-      "milestone": null,
-      "author": "Joeavaikath",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [
-        "lifecycle/stale",
-        "approved"
-      ],
-      "updatedAt": "2026-12-15T18:03:16Z",
-      "workstream": "OADP",
-      "ciChecks": [
-        {
-          "name": "ci/prow/5.1-ci-index",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.1-images",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.2-ci-index",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.2-images",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/ci-bundle-oadp-operator-bundle",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/unit-test",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        }
-      ]
-    },
-    {
       "number": 2379,
       "repo": "openshift/oadp-operator",
       "org": "openshift",
@@ -10053,6 +9999,67 @@
         },
         {
           "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 2371,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "design: AllNamespaces install mode",
+      "url": "https://github.com/openshift/oadp-operator/pull/2371",
+      "targetBranch": "oadp-dev",
+      "status": "waiting-merge",
+      "milestone": null,
+      "author": "Joeavaikath",
+      "isCopilotAuthored": false,
+      "assignees": [
+        "shubham-pampattiwar"
+      ],
+      "isDraft": false,
+      "labels": [
+        "lifecycle/stale",
+        "approved",
+        "lgtm"
+      ],
+      "updatedAt": "2026-12-15T18:54:44Z",
+      "workstream": "OADP",
+      "ciChecks": [
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "ci/pipeline-gate",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.1-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.1-images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/ci-bundle-oadp-operator-bundle",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/unit-test",
           "conclusion": "SUCCESS"
         }
       ]
@@ -16164,7 +16171,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-15T18:14:38Z",
+    "updatedAt": "2026-12-15T19:09:31Z",
     "needsReview": [
       {
         "number": 68,
@@ -16655,7 +16662,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 109,
+        "waitingDays": 110,
         "updatedAt": "2026-08-27T18:24:55Z"
       },
       {
@@ -16685,7 +16692,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 109,
+        "waitingDays": 110,
         "updatedAt": "2026-08-27T18:24:07Z"
       },
       {
@@ -16730,7 +16737,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17557,7 +17564,7 @@
         "labels": [
           "lifecycle/rotten"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18415,33 +18422,6 @@
         "reason": "awaitingReview",
         "waitingDays": 0,
         "updatedAt": "2026-12-15T12:16:23Z"
-      },
-      {
-        "number": 2371,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "design: AllNamespaces install mode",
-        "url": "https://github.com/openshift/oadp-operator/pull/2371",
-        "targetBranch": "oadp-dev",
-        "author": "Joeavaikath",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "lifecycle/stale",
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-15T18:03:16Z"
       }
     ],
     "approvedWaitingToLand": [
@@ -18917,7 +18897,7 @@
           "approved",
           "jira/valid-reference"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -19429,7 +19409,7 @@
           "needs-approver-review",
           "approved-vep"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -19542,6 +19522,36 @@
         "reason": "pendingMerge",
         "waitingDays": 2,
         "updatedAt": "2026-12-13T01:35:18Z"
+      },
+      {
+        "number": 2371,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "design: AllNamespaces install mode",
+        "url": "https://github.com/openshift/oadp-operator/pull/2371",
+        "targetBranch": "oadp-dev",
+        "author": "Joeavaikath",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "shubham-pampattiwar"
+        ],
+        "labels": [
+          "lifecycle/stale",
+          "approved",
+          "lgtm"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": true,
+        "hasProwApproval": true,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-15T18:54:44Z"
       },
       {
         "number": 2520,
