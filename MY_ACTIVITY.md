@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-17 — 2026-12-16
-> **Generated:** 2026-12-16 14:09:14 UTC
+> **Generated:** 2026-12-16 15:07:58 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -272,7 +272,8 @@
 - [#10917 [1.19] Issue 10912: retry of retrieving data mover CR before it reaches to InProgress- #10914](https://github.com/velero-io/velero/pull/10917) — velero-io/velero
 - [#10817 Treat omitted backup hook on-error as Fail](https://github.com/velero-io/velero/pull/10817) — velero-io/velero
 
-**openshift** (24)
+**openshift** (23)
+- [#187 Migrate to the velero-io module path](https://github.com/openshift/oadp-must-gather/pull/187) — openshift/oadp-must-gather
 - [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#620 Fix CVE-2026-116587, CVE-2026-116591, CVE-2026-78661](https://github.com/openshift/velero/pull/620) — openshift/velero
 - [#194 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/194) — openshift/velero-plugin-for-microsoft-azure
@@ -295,10 +296,10 @@
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-gcp/pull/175) — openshift/velero-plugin-for-gcp
 - [#183 Merge https://github.com/openshift/oadp-must-gather:oadp-1.5 (95e5a0e) into oadp-1.5](https://github.com/openshift/oadp-must-gather/pull/183) — openshift/oadp-must-gather
 - [#512 Merge https://github.com/openshift/openshift-velero-plugin:oadp-1.5 (de1b5c0) into oadp-1.5](https://github.com/openshift/openshift-velero-plugin/pull/512) — openshift/openshift-velero-plugin
-- [#2526 docs: add progress reporting section to kubevirt-datamover backup-restore guide](https://github.com/openshift/oadp-operator/pull/2526) — openshift/oadp-operator
-- [#2477 Add AGENTS.md and AI tool configs for agentic development readiness](https://github.com/openshift/oadp-operator/pull/2477) — openshift/oadp-operator
 
-**migtools** (19)
+**migtools** (20)
+- [#80 Migrate to the velero-io module path](https://github.com/migtools/kubevirt-datamover-plugin/pull/80) — migtools/kubevirt-datamover-plugin
+- [#294 Migrate to the velero-io module path](https://github.com/migtools/oadp-cli/pull/294) — migtools/oadp-cli
 - [#266 OADP-9072 Updated the go version to 1.27](https://github.com/migtools/kubevirt-datamover-controller/pull/266) — migtools/kubevirt-datamover-controller
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 - [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
@@ -317,7 +318,6 @@
 - [#289 Merge https://github.com/migtools/oadp-cli:oadp-1.5 (5e73459) into oadp-1.5](https://github.com/migtools/oadp-cli/pull/289) — migtools/oadp-cli
 - [#290 Update Containerfile.download to golang:1.26](https://github.com/migtools/oadp-cli/pull/290) — migtools/oadp-cli
 - [#399 Merge https://github.com/migtools/oadp-non-admin:oadp-1.5 (b07428a) into oadp-1.5](https://github.com/migtools/oadp-non-admin/pull/399) — migtools/oadp-non-admin
-- [#400 Update Dockerfile to use golang:1.26](https://github.com/migtools/oadp-non-admin/pull/400) — migtools/oadp-non-admin
 
 **Other** (2)
 - [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay
@@ -471,6 +471,7 @@
 - [#448 Feature request: detect/reconcile SCC UID/GID-range mismatch on Namespace restore](https://github.com/openshift/openshift-velero-plugin/issues/448) — openshift/openshift-velero-plugin
 
 **Other** (62)
+- [#90071 Model reimplements ad-hoc polling scripts instead of using an available, more specific installed skill](https://github.com/anthropics/claude-code/issues/90071) — anthropics/claude-code
 - [#184 brew's own `brew tap dantraynor/tailchrome` hint fails: tap repo is nonstandard (dantraynor/tailchrome, not homebrew-tailchrome)](https://github.com/dantraynor/tailchrome/issues/184) — dantraynor/tailchrome
 - [#669 Keep auto mode working after the built-in classifier retires: answer the safeguards protocol in hosted-only-go](https://github.com/kaovilai/dotfiles/issues/669) — kaovilai/dotfiles
 - [#52515 [Bug]: Server restart silently cancels unawaited `run_in_background` shell tasks — no restart notice; orphan scan only reports at next session start](https://github.com/pingdotgg/t3code/issues/52515) — pingdotgg/t3code
@@ -518,7 +519,6 @@
 - [#13212 What's New: should link to latest...current to show diff from installed version](https://github.com/podman-desktop/podman-desktop/issues/13212) — podman-desktop/podman-desktop
 - [#23825 [Bug]: Deferred MCP App forms never display; write tool returns awaiting_user_submission with no fallback](https://github.com/pingdotgg/t3code/issues/23825) — pingdotgg/t3code
 - [#17531 Claude provider hangs on Bash calls when a UI-dependent Claude Code mod (e.g. blast-radius) is installed](https://github.com/pingdotgg/t3code/issues/17531) — pingdotgg/t3code
-- [#90071 Model reimplements ad-hoc polling scripts instead of using an available, more specific installed skill](https://github.com/anthropics/claude-code/issues/90071) — anthropics/claude-code
 - [#6679 rbd: Filesystem volume mounted without SELinux `context=` although CSIDriver sets `seLinuxMount: true`; non-root pods get EACCES (`unlabeled_t`)](https://github.com/ceph/ceph-csi/issues/6679) — ceph/ceph-csi
 - [#601 Icon request: fusion360](https://github.com/devicons/devicon/issues/601) — devicons/devicon
 - [#19736 [Bug]: A message queued behind a running turn pushes the "Working for…" header below it](https://github.com/pingdotgg/t3code/issues/19736) — pingdotgg/t3code

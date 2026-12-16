@@ -3,7 +3,7 @@
     "start": "2026-09-17",
     "end": "2026-12-16"
   },
-  "generatedAt": "2026-12-16T14:09:14Z",
+  "generatedAt": "2026-12-16T15:07:58Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,6 +1817,33 @@
   ],
   "prsReviewed": [
     {
+      "number": 187,
+      "repo": "openshift/oadp-must-gather",
+      "org": "openshift",
+      "title": "Migrate to the velero-io module path",
+      "url": "https://github.com/openshift/oadp-must-gather/pull/187",
+      "date": "2026-12-16T15:06:24Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 80,
+      "repo": "migtools/kubevirt-datamover-plugin",
+      "org": "migtools",
+      "title": "Migrate to the velero-io module path",
+      "url": "https://github.com/migtools/kubevirt-datamover-plugin/pull/80",
+      "date": "2026-12-16T15:03:02Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
+      "number": 294,
+      "repo": "migtools/oadp-cli",
+      "org": "migtools",
+      "title": "Migrate to the velero-io module path",
+      "url": "https://github.com/migtools/oadp-cli/pull/294",
+      "date": "2026-12-16T15:03:04Z",
+      "workstream": "OADP"
+    },
+    {
       "number": 2535,
       "repo": "openshift/oadp-operator",
       "org": "openshift",
@@ -2526,33 +2553,6 @@
       "url": "https://github.com/openshift/openshift-velero-plugin/pull/512",
       "date": "2026-11-25T17:48:57Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 2526,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "docs: add progress reporting section to kubevirt-datamover backup-restore guide",
-      "url": "https://github.com/openshift/oadp-operator/pull/2526",
-      "date": "2026-11-25T17:15:13Z",
-      "workstream": "OADP"
-    },
-    {
-      "number": 2477,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "Add AGENTS.md and AI tool configs for agentic development readiness",
-      "url": "https://github.com/openshift/oadp-operator/pull/2477",
-      "date": "2026-11-25T17:13:36Z",
-      "workstream": "OADP"
-    },
-    {
-      "number": 400,
-      "repo": "migtools/oadp-non-admin",
-      "org": "migtools",
-      "title": "Update Dockerfile to use golang:1.26",
-      "url": "https://github.com/migtools/oadp-non-admin/pull/400",
-      "date": "2026-11-25T17:05:32Z",
-      "workstream": "OADP"
     }
   ],
   "issuesCommented": [
@@ -3459,6 +3459,15 @@
   ],
   "issuesClosed": [
     {
+      "number": 90071,
+      "repo": "anthropics/claude-code",
+      "org": "anthropics",
+      "title": "Model reimplements ad-hoc polling scripts instead of using an available, more specific installed skill",
+      "url": "https://github.com/anthropics/claude-code/issues/90071",
+      "date": "2026-10-29T10:13:03Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 10738,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -4041,15 +4050,6 @@
       "title": "Claude provider hangs on Bash calls when a UI-dependent Claude Code mod (e.g. blast-radius) is installed",
       "url": "https://github.com/pingdotgg/t3code/issues/17531",
       "date": "2026-10-30T05:14:19Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 90071,
-      "repo": "anthropics/claude-code",
-      "org": "anthropics",
-      "title": "Model reimplements ad-hoc polling scripts instead of using an available, more specific installed skill",
-      "url": "https://github.com/anthropics/claude-code/issues/90071",
-      "date": "2026-10-29T10:13:03Z",
       "workstream": "Uncategorized"
     },
     {
