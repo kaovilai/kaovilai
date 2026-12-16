@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-17 — 2026-12-16
-> **Generated:** 2026-12-16 19:05:59 UTC
+> **Generated:** 2026-12-16 20:09:11 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 81 |
+| PRs Reviewed | 82 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 95 |
 
@@ -32,14 +32,15 @@
 - [#2545 fix: retry AWS bucket region discovery on transient S3 errors](https://github.com/openshift/oadp-operator/pull/2545) — openshift/oadp-operator
 - [#2542 Fall back to pinned HCO 1.19.0 on clusters too old for the nightly index](https://github.com/openshift/oadp-operator/pull/2542) — openshift/oadp-operator
 
-**migtools** (5)
+**migtools** (6)
+- [#287 Group Go security updates in Dependabot](https://github.com/migtools/oadp-cli/pull/287) — migtools/oadp-cli
 - [#106 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/106) — migtools/kubevirt-velero-plugin
 - [#107 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/107) — migtools/kubevirt-velero-plugin
 - [#109 Add akarol to OWNERS_ALIASES](https://github.com/migtools/kubevirt-velero-plugin/pull/109) — migtools/kubevirt-velero-plugin
 - [#108 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/108) — migtools/kubevirt-velero-plugin
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
-**Other** (82)
+**Other** (81)
 - [#671 Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot](https://github.com/kaovilai/dotfiles/pull/671) — kaovilai/dotfiles
 - [#229 fix(ui): track the latest Primer drawer + Files view DOM](https://github.com/kaovilai/github-bot-command-palette/pull/229) — kaovilai/github-bot-command-palette
 - [#670 Answer auto-mode safeguards server-side in hosted-only-go (survive the classifier retirement)](https://github.com/kaovilai/dotfiles/pull/670) — kaovilai/dotfiles
@@ -121,7 +122,6 @@
 - [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
 - [#51 fix(containers): recover from wedged Apple container runtime jobs instead of hanging](https://github.com/kaovilai/podm/pull/51) — kaovilai/podm
 - [#56 fix(build): tag every requested image, emit aux, honor quiet](https://github.com/kaovilai/podm/pull/56) — kaovilai/podm
-- [#48 feat(install): zsh completions in-repo + podman system connection](https://github.com/kaovilai/podm/pull/48) — kaovilai/podm
 ## PRs Opened (100)
 
 **velero-io** (9)
@@ -231,9 +231,12 @@
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 - [#60 feat(build): sizeable builder VMs — RAM/CPU knobs for big + multi-arch builds](https://github.com/kaovilai/podm/pull/60) — kaovilai/podm
 - [#16 [fork-sync] reconciled rebase onto upstream/main](https://github.com/kaovilai/context-mode/pull/16) — kaovilai/context-mode
-## PRs Reviewed (81)
+## PRs Reviewed (82)
 
-**velero-io** (37)
+**velero-io** (40)
+- [#10992 Fix NewBackupDeletionReconciler call in backup deletion test](https://github.com/velero-io/velero/pull/10992) — velero-io/velero
+- [#10994 [Backport release-1.19] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10994) — velero-io/velero
+- [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#346 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346) — velero-io/velero-plugin-for-microsoft-azure
 - [#10667 Issue #10648: Retry transient errors when starting a backup or restore](https://github.com/velero-io/velero/pull/10667) — velero-io/velero
@@ -272,7 +275,7 @@
 - [#10917 [1.19] Issue 10912: retry of retrieving data mover CR before it reaches to InProgress- #10914](https://github.com/velero-io/velero/pull/10917) — velero-io/velero
 - [#10817 Treat omitted backup hook on-error as Fail](https://github.com/velero-io/velero/pull/10817) — velero-io/velero
 
-**openshift** (22)
+**openshift** (21)
 - [#187 Migrate to the velero-io module path](https://github.com/openshift/oadp-must-gather/pull/187) — openshift/oadp-must-gather
 - [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#620 Fix CVE-2026-116587, CVE-2026-116591, CVE-2026-78661](https://github.com/openshift/velero/pull/620) — openshift/velero
@@ -294,9 +297,8 @@
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175) — openshift/velero-plugin-for-microsoft-azure
 - [#69 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/restic/pull/69) — openshift/restic
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-gcp/pull/175) — openshift/velero-plugin-for-gcp
-- [#183 Merge https://github.com/openshift/oadp-must-gather:oadp-1.5 (95e5a0e) into oadp-1.5](https://github.com/openshift/oadp-must-gather/pull/183) — openshift/oadp-must-gather
 
-**migtools** (20)
+**migtools** (19)
 - [#267 Only reconcile DataUploads/DataDownloads in the OADP namespace](https://github.com/migtools/kubevirt-datamover-controller/pull/267) — migtools/kubevirt-datamover-controller
 - [#291 Bump github.com/go-openapi/swag/yamlutils from 0.25.5 to 0.27.1](https://github.com/migtools/oadp-cli/pull/291) — migtools/oadp-cli
 - [#80 Migrate to the velero-io module path](https://github.com/migtools/kubevirt-datamover-plugin/pull/80) — migtools/kubevirt-datamover-plugin
@@ -316,7 +318,6 @@
 - [#55 chore(deps): bump dompurify from 3.4.12 to 3.5.0 in /frontend](https://github.com/migtools/filebrowser/pull/55) — migtools/filebrowser
 - [#51 chore(deps): bump dompurify from 3.4.12 to 3.4.17 in /frontend](https://github.com/migtools/filebrowser/pull/51) — migtools/filebrowser
 - [#289 Merge https://github.com/migtools/oadp-cli:oadp-1.5 (5e73459) into oadp-1.5](https://github.com/migtools/oadp-cli/pull/289) — migtools/oadp-cli
-- [#290 Update Containerfile.download to golang:1.26](https://github.com/migtools/oadp-cli/pull/290) — migtools/oadp-cli
 
 **Other** (2)
 - [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay
@@ -382,6 +383,7 @@
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
 **Other** (48)
+- [#481 Support using a later patch release than what's in go.mod](https://github.com/actions/setup-go/issues/481) — actions/setup-go
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#438 Add regex support for branch matching in Tide status controller](https://github.com/kubernetes-sigs/prow/issues/438) — kubernetes-sigs/prow
 - [#477 branchprotector: excluded branches retain existing protection instead of being removed](https://github.com/kubernetes-sigs/prow/issues/477) — kubernetes-sigs/prow
@@ -391,7 +393,6 @@
 - [#260 Idea: a Pinch Behavior setting, so two fingers can zoom the picture or the Mac's app](https://github.com/Saffsanity/sill/issues/260) — Saffsanity/sill
 - [#915 branchprotector cannot manage required status check GitHub App identity](https://github.com/kubernetes-sigs/prow/issues/915) — kubernetes-sigs/prow
 - [#2525 `pull_request_review_write` combines create/submit/delete into one tool, making fine-grained permissions by method impossible](https://github.com/github/github-mcp-server/issues/2525) — github/github-mcp-server
-- [#481 Support using a later patch release than what's in go.mod](https://github.com/actions/setup-go/issues/481) — actions/setup-go
 - [#17014 [Bug]: After re-pairing, an environment's other routes keep the expired login, and removing a route deletes the new one](https://github.com/pingdotgg/t3code/issues/17014) — pingdotgg/t3code
 - [#1032 If system disk is SSD and backups are large, Duplicati's default options will cause write-wear](https://github.com/duplicati/duplicati/issues/1032) — duplicati/duplicati
 - [#760 command lookup from `.zsh_sessions` do not correctly get selected.](https://github.com/marlonrichert/zsh-autocomplete/issues/760) — marlonrichert/zsh-autocomplete
