@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-17 — 2026-12-16
-> **Generated:** 2026-12-16 06:16:46 UTC
+> **Generated:** 2026-12-16 12:12:03 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,13 +9,14 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 82 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 94 |
+| Issues Closed | 95 |
 
 ---
 
 ## PRs Merged (100)
 
-**velero-io** (7)
+**velero-io** (8)
+- [#10710 Clean up CSI VolumeSnapshots of failed backups outside the Velero namespace](https://github.com/velero-io/velero/pull/10710) — velero-io/velero
 - [#10956 fix(test): update GetCACertFromBSL call to new BSL-object signature](https://github.com/velero-io/velero/pull/10956) — velero-io/velero
 - [#344 Raise default block blob upload block size from 1 MiB to 4 MiB](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/344) — velero-io/velero-plugin-for-microsoft-azure
 - [#10794 Enable TLS for MinIO in the kind E2E workflow](https://github.com/velero-io/velero/pull/10794) — velero-io/velero
@@ -24,13 +25,12 @@
 - [#327 [release-1.14] feat: Add SAS token authentication for Azure Blob Storage object store (cherry-pick #314)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/327) — velero-io/velero-plugin-for-microsoft-azure
 - [#325 [release-1.13] Update AzureAD Microsoft Authentication Library to v1.5.0 (cherry-pick #294)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/325) — velero-io/velero-plugin-for-microsoft-azure
 
-**openshift** (6)
+**openshift** (5)
 - [#2508 Sync NonAdmin CRDs with oadp-non-admin oadp-dev](https://github.com/openshift/oadp-operator/pull/2508) — openshift/oadp-operator
 - [#89243 OADP: tide query for rebasebot-app PRs (oadp-bot label)](https://github.com/openshift/release/pull/89243) — openshift/release
 - [#88500 OADP Depends-On: run an unmerged oadp-operator PR's e2e test code via TESTS_SOURCE sentinel](https://github.com/openshift/release/pull/88500) — openshift/release
 - [#2545 fix: retry AWS bucket region discovery on transient S3 errors](https://github.com/openshift/oadp-operator/pull/2545) — openshift/oadp-operator
 - [#2542 Fall back to pinned HCO 1.19.0 on clusters too old for the nightly index](https://github.com/openshift/oadp-operator/pull/2542) — openshift/oadp-operator
-- [#2547 fix(virt-kdm-e2e): skip as pending when the kubevirt/kubevirt#18957 event-only flake hides the VMB backup type [oadp-1.6]](https://github.com/openshift/oadp-operator/pull/2547) — openshift/oadp-operator
 
 **migtools** (5)
 - [#106 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/106) — migtools/kubevirt-velero-plugin
@@ -431,9 +431,10 @@
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
 - [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
-## Issues Closed (94)
+## Issues Closed (95)
 
-**velero-io** (23)
+**velero-io** (24)
+- [#10738 Deleting a backup marked Failed after a Velero restart doesn't clean up its CSI VolumeSnapshots in workload namespaces](https://github.com/velero-io/velero/issues/10738) — velero-io/velero
 - [#10299 Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag](https://github.com/velero-io/velero/issues/10299) — velero-io/velero
 - [#10544 CRD schema check: self-resolution for `strict` mode failures (`/readyz` instead of crash-loop)](https://github.com/velero-io/velero/issues/10544) — velero-io/velero
 - [#10546 Design follow-up: detect/handle CRD-ahead-of-server (extra field) compatibility case](https://github.com/velero-io/velero/issues/10546) — velero-io/velero

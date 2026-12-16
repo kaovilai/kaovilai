@@ -3,15 +3,24 @@
     "start": "2026-09-17",
     "end": "2026-12-16"
   },
-  "generatedAt": "2026-12-16T06:16:46Z",
+  "generatedAt": "2026-12-16T12:12:03Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 82,
     "issuesCommented": 100,
-    "issuesClosed": 94
+    "issuesClosed": 95
   },
   "prsMerged": [
+    {
+      "number": 10710,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Clean up CSI VolumeSnapshots of failed backups outside the Velero namespace",
+      "url": "https://github.com/velero-io/velero/pull/10710",
+      "date": "2026-12-16T09:50:16Z",
+      "workstream": "Velero"
+    },
     {
       "number": 10956,
       "repo": "velero-io/velero",
@@ -902,15 +911,6 @@
       "url": "https://github.com/kaovilai/context-mode/pull/15",
       "date": "2026-11-11T18:56:41Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 2547,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "fix(virt-kdm-e2e): skip as pending when the kubevirt/kubevirt#18957 event-only flake hides the VMB backup type [oadp-1.6]",
-      "url": "https://github.com/openshift/oadp-operator/pull/2547",
-      "date": "2026-11-11T18:54:10Z",
-      "workstream": "OADP"
     }
   ],
   "prsOpened": [
@@ -3458,6 +3458,15 @@
     }
   ],
   "issuesClosed": [
+    {
+      "number": 10738,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Deleting a backup marked Failed after a Velero restart doesn't clean up its CSI VolumeSnapshots in workload namespaces",
+      "url": "https://github.com/velero-io/velero/issues/10738",
+      "date": "2026-12-16T09:50:17Z",
+      "workstream": "Velero"
+    },
     {
       "number": 184,
       "repo": "dantraynor/tailchrome",
