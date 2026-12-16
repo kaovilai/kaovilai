@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-16 12:13:25 UTC
+> Last updated: 2026-12-16 14:10:01 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -68,7 +68,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #200](https://img.shields.io/badge/PR%20%23200-ready-green)](https://github.com/openshift/velero-plugin-for-aws/pull/200) **openshift/velero-plugin-for-aws** → `oadp-1.4` - fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047
 - [![PR #201](https://img.shields.io/badge/PR%20%23201-ready-green)](https://github.com/openshift/velero-plugin-for-gcp/pull/201) **openshift/velero-plugin-for-gcp** → `oadp-1.4` - Merge https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.10.1 (a88cb92) into oadp-1.4
 - [![PR #201](https://img.shields.io/badge/PR%20%23201-ready-green)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201) **openshift/velero-plugin-for-microsoft-azure** → `oadp-1.4` - Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4
-- [![PR #202](https://img.shields.io/badge/PR%20%23202-ready-green)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/202) **openshift/velero-plugin-for-microsoft-azure** → `oadp-1.4` - fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047
 - [![PR #2198](https://img.shields.io/badge/PR%20%232198-ready-green)](https://github.com/openshift/oadp-operator/pull/2198) **openshift/oadp-operator** → `oadp-dev` - fix: handle not-found error in nodeagent DaemonSet deletion
 - [![PR #2272](https://img.shields.io/badge/PR%20%232272-ready-green)](https://github.com/openshift/oadp-operator/pull/2272) **openshift/oadp-operator** → `oadp-dev` - validate container runtime availability before container operations
 - [![PR #2379](https://img.shields.io/badge/PR%20%232379-ready-green)](https://github.com/openshift/oadp-operator/pull/2379) **openshift/oadp-operator** → `oadp-1.4` - Fix ENVTESTPATH arch decided at Makefile-parse time on cold bin/
