@@ -1,9 +1,9 @@
 {
   "period": {
-    "start": "2026-09-16",
-    "end": "2026-12-15"
+    "start": "2026-09-17",
+    "end": "2026-12-16"
   },
-  "generatedAt": "2026-12-15T23:11:35Z",
+  "generatedAt": "2026-12-16T00:28:13Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,15 +1817,6 @@
   ],
   "prsReviewed": [
     {
-      "number": 385,
-      "repo": "migtools/oadp-non-admin",
-      "org": "migtools",
-      "title": "RFE-9751: Add non-admin backup schedules",
-      "url": "https://github.com/migtools/oadp-non-admin/pull/385",
-      "date": "2026-12-15T19:10:50Z",
-      "workstream": "OADP"
-    },
-    {
       "number": 2535,
       "repo": "openshift/oadp-operator",
       "org": "openshift",
@@ -2553,9 +2544,27 @@
       "url": "https://github.com/openshift/oadp-operator/pull/2477",
       "date": "2026-11-25T17:13:36Z",
       "workstream": "OADP"
+    },
+    {
+      "number": 400,
+      "repo": "migtools/oadp-non-admin",
+      "org": "migtools",
+      "title": "Update Dockerfile to use golang:1.26",
+      "url": "https://github.com/migtools/oadp-non-admin/pull/400",
+      "date": "2026-11-25T17:05:32Z",
+      "workstream": "OADP"
     }
   ],
   "issuesCommented": [
+    {
+      "number": 438,
+      "repo": "kubernetes-sigs/prow",
+      "org": "kubernetes-sigs",
+      "title": "Add regex support for branch matching in Tide status controller",
+      "url": "https://github.com/kubernetes-sigs/prow/issues/438",
+      "date": "2026-12-15T23:55:33Z",
+      "workstream": "Kubernetes"
+    },
     {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
@@ -3446,15 +3455,6 @@
       "url": "https://github.com/velero-io/velero/issues/9894",
       "date": "2026-11-01T01:36:46Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 17531,
-      "repo": "pingdotgg/t3code",
-      "org": "pingdotgg",
-      "title": "Claude provider hangs on Bash calls when a UI-dependent Claude Code mod (e.g. blast-radius) is installed",
-      "url": "https://github.com/pingdotgg/t3code/issues/17531",
-      "date": "2026-10-30T05:14:19Z",
-      "workstream": "Uncategorized"
     }
   ],
   "issuesClosed": [
