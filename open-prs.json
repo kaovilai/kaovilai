@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:06:54Z",
+  "updatedAt": "2026-12-16T20:10:03Z",
   "prs": [
     {
       "number": 5,
@@ -8669,6 +8669,76 @@
       ]
     },
     {
+      "number": 2577,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "RFE-10188: Support hostAliases in DPA podConfig",
+      "url": "https://github.com/openshift/oadp-operator/pull/2577",
+      "targetBranch": "oadp-dev",
+      "status": "ready",
+      "milestone": null,
+      "author": "shubham-pampattiwar",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [
+        "approved",
+        "jira/valid-reference"
+      ],
+      "updatedAt": "2026-12-16T19:54:08Z",
+      "workstream": "OADP",
+      "ciChecks": [
+        {
+          "name": "ci/prow/5.1-e2e-test-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/5.1-e2e-test-cli-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/5.1-images",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/5.2-e2e-test-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/5.2-e2e-test-cli-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/unit-test",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.1-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/ci-bundle-oadp-operator-bundle",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
       "number": 118214,
       "repo": "openshift/openshift-docs",
       "org": "openshift",
@@ -8688,44 +8758,6 @@
       "updatedAt": "2026-11-21T01:32:41Z",
       "workstream": "Uncategorized",
       "ciChecks": []
-    },
-    {
-      "number": 504,
-      "repo": "openshift/openshift-velero-plugin",
-      "org": "openshift",
-      "title": "NO-JIRA: Group Go security updates in Dependabot",
-      "url": "https://github.com/openshift/openshift-velero-plugin/pull/504",
-      "targetBranch": "oadp-dev",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [
-        "approved",
-        "jira/valid-reference"
-      ],
-      "updatedAt": "2026-11-09T13:57:21Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "ci/prow/e2e-test-aws",
-          "conclusion": "FAILURE"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/unit-test",
-          "conclusion": "SUCCESS"
-        }
-      ]
     },
     {
       "number": 507,
@@ -10196,6 +10228,47 @@
         },
         {
           "name": "ci/prow/ci-bundle-oadp-operator-bundle",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/unit-test",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 504,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "NO-JIRA: Group Go security updates in Dependabot",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/504",
+      "targetBranch": "oadp-dev",
+      "status": "waiting-merge",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [
+        "shubham-pampattiwar"
+      ],
+      "isDraft": false,
+      "labels": [
+        "approved",
+        "lgtm",
+        "jira/valid-reference"
+      ],
+      "updatedAt": "2026-12-16T19:38:08Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "ci/prow/e2e-test-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeRabbit",
           "conclusion": "SUCCESS"
         },
         {
@@ -12748,51 +12821,6 @@
       ]
     },
     {
-      "number": 250,
-      "repo": "migtools/kubevirt-datamover-controller",
-      "org": "migtools",
-      "title": "Group Go security updates in Dependabot",
-      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/250",
-      "targetBranch": "oadp-dev",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [
-        "approved"
-      ],
-      "updatedAt": "2026-10-26T16:36:39Z",
-      "workstream": "KubeVirt Data Mover",
-      "ciChecks": [
-        {
-          "name": "Run on Ubuntu",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run on Ubuntu",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run on Ubuntu",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/virt-kdm-e2e-test-aws",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 198,
       "repo": "migtools/udistribution",
       "org": "migtools",
@@ -12928,66 +12956,42 @@
       ]
     },
     {
-      "number": 287,
-      "repo": "migtools/oadp-cli",
+      "number": 250,
+      "repo": "migtools/kubevirt-datamover-controller",
       "org": "migtools",
       "title": "Group Go security updates in Dependabot",
-      "url": "https://github.com/migtools/oadp-cli/pull/287",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/250",
       "targetBranch": "oadp-dev",
       "status": "waiting-merge",
       "milestone": null,
       "author": "kaovilai",
       "isCopilotAuthored": false,
       "assignees": [
-        "Joeavaikath"
+        "shubham-pampattiwar"
       ],
       "isDraft": false,
       "labels": [
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-11-19T13:52:00Z",
-      "workstream": "OADP",
+      "updatedAt": "2026-12-16T19:10:25Z",
+      "workstream": "KubeVirt Data Mover",
       "ciChecks": [
         {
-          "name": "Build All Architectures",
+          "name": "Run on Ubuntu",
           "conclusion": "SUCCESS"
         },
         {
-          "name": "lint",
+          "name": "Run on Ubuntu",
           "conclusion": "SUCCESS"
         },
         {
-          "name": "test",
+          "name": "Run on Ubuntu",
           "conclusion": "SUCCESS"
         },
         {
-          "name": "Test Linux (ubuntu-latest, amd64, kubectl-oadp_linux_amd64)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Test Linux (ubuntu-24.04-arm, arm64, kubectl-oadp_linux_arm64)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Test macOS (macos-15-intel, amd64, kubectl-oadp_darwin_amd64)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Test macOS (macos-latest, arm64, kubectl-oadp_darwin_arm64)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Test Windows (windows-latest, amd64, kubectl-oadp_windows_amd64.exe)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Test Windows (windows-11-arm, arm64, kubectl-oadp_windows_arm64.exe)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Test Summary",
-          "conclusion": "SUCCESS"
+          "name": "ci/prow/virt-kdm-e2e-test-aws",
+          "conclusion": "PENDING"
         },
         {
           "name": "CodeRabbit",
@@ -15535,7 +15539,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-16T19:06:54Z",
+    "updatedAt": "2026-12-16T20:10:03Z",
     "needsReview": [
       {
         "number": 68,
@@ -15685,6 +15689,30 @@
         "updatedAt": "2026-03-12T15:09:43Z"
       },
       {
+        "number": 737,
+        "repo": "actions/setup-go",
+        "org": "actions",
+        "title": "feat: support non-standard .mod files in go-version-file",
+        "url": "https://github.com/actions/setup-go/pull/737",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 266,
+        "updatedAt": "2026-03-25T00:43:21Z"
+      },
+      {
         "number": 243,
         "repo": "migtools/oadp-non-admin",
         "org": "migtools",
@@ -15760,7 +15788,7 @@
           "approved",
           "needs-ok-to-test"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -15938,6 +15966,35 @@
         "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
+        "number": 10041,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "[e2e][repro] NFSOwnership test: fs-backup restore silently loses file ownership on root-squashing NFS (#10040)",
+        "url": "https://github.com/velero-io/velero/pull/10041",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "has-changelog",
+          "has-e2e-2tests"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 111,
+        "updatedAt": "2026-08-27T17:00:09Z"
+      },
+      {
         "number": 7941,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -15952,7 +16009,7 @@
         "labels": [
           "kind/changelog-not-required"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -15984,7 +16041,7 @@
           "has-unit-tests",
           "has-changelog"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -16015,7 +16072,7 @@
           "kind/changelog-not-required",
           "Documentation"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -16046,7 +16103,7 @@
         "labels": [
           "kind/changelog-not-required"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -16116,7 +16173,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 96,
+        "waitingDays": 97,
         "updatedAt": "2026-09-10T20:07:54Z"
       },
       {
@@ -16135,7 +16192,7 @@
           "Area/Design",
           "kind/changelog-not-required"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16169,7 +16226,7 @@
           "Area/Design",
           "kind/changelog-not-required"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -16201,7 +16258,7 @@
           "kind/changelog-not-required",
           "target/1.19.1"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16249,32 +16306,37 @@
         "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
-        "number": 250,
-        "repo": "migtools/kubevirt-datamover-controller",
-        "org": "migtools",
-        "title": "Group Go security updates in Dependabot",
-        "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/250",
-        "targetBranch": "oadp-dev",
+        "number": 9910,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "feat: add CRD schema validation during server startup",
+        "url": "https://github.com/velero-io/velero/pull/9910",
+        "targetBranch": "main",
         "author": "kaovilai",
         "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved"
+        "assignees": [
+          "kaovilai"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "labels": [
+          "has-unit-tests",
+          "has-changelog",
+          "has-e2e-2tests",
+          "target/1.19.1"
+        ],
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
         "reviewDecision": "REVIEW_REQUIRED",
         "approvalCount": 1,
-        "requiredApprovals": 2,
+        "requiredApprovals": null,
         "reviewRequests": [
           "shubham-pampattiwar"
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 51,
-        "updatedAt": "2026-10-26T16:36:39Z"
+        "waitingDays": 77,
+        "updatedAt": "2026-09-29T21:00:44Z"
       },
       {
         "number": 10699,
@@ -16371,6 +16433,39 @@
         "reason": "awaitingReview",
         "waitingDays": 48,
         "updatedAt": "2026-10-29T00:08:40Z"
+      },
+      {
+        "number": 9236,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Fix BackupRepositories becoming stale when BSL config changes while Velero is not running",
+        "url": "https://github.com/velero-io/velero/pull/9236",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "has-unit-tests",
+          "has-changelog",
+          "has-e2e-2tests"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "blackpiglet",
+          "shubham-pampattiwar"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 44,
+        "updatedAt": "2026-11-02T07:27:53Z"
       },
       {
         "number": 104,
@@ -16491,33 +16586,28 @@
         "updatedAt": "2026-11-08T05:26:06Z"
       },
       {
-        "number": 504,
-        "repo": "openshift/openshift-velero-plugin",
-        "org": "openshift",
-        "title": "NO-JIRA: Group Go security updates in Dependabot",
-        "url": "https://github.com/openshift/openshift-velero-plugin/pull/504",
-        "targetBranch": "oadp-dev",
+        "number": 375,
+        "repo": "socktainer/socktainer",
+        "org": "socktainer",
+        "title": "feat(libpod): add Podman /libpod/* API with opt-out, manifest lists, and multi-arch build support",
+        "url": "https://github.com/socktainer/socktainer/pull/375",
+        "targetBranch": "main",
         "author": "kaovilai",
         "isCopilotAuthored": false,
         "assignees": [],
-        "labels": [
-          "approved",
-          "jira/valid-reference"
-        ],
-        "mergeStateStatus": "BLOCKED",
+        "labels": [],
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "shubham-pampattiwar"
-        ],
+        "hasGithubApproval": false,
+        "reviewDecision": "CHANGES_REQUESTED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 37,
-        "updatedAt": "2026-11-09T13:57:21Z"
+        "waitingDays": 36,
+        "updatedAt": "2026-11-09T22:22:24Z"
       },
       {
         "number": 10798,
@@ -16900,7 +16990,7 @@
         "labels": [
           "lifecycle/rotten"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17641,7 +17731,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 4,
+        "waitingDays": 5,
         "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
@@ -17701,6 +17791,36 @@
         "reason": "awaitingReview",
         "waitingDays": 1,
         "updatedAt": "2026-12-15T12:16:23Z"
+      },
+      {
+        "number": 2577,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "RFE-10188: Support hostAliases in DPA podConfig",
+        "url": "https://github.com/openshift/oadp-operator/pull/2577",
+        "targetBranch": "oadp-dev",
+        "author": "shubham-pampattiwar",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "jira/valid-reference"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-16T19:54:08Z"
       },
       {
         "number": 2254,
@@ -17783,6 +17903,36 @@
         "reason": "pendingMerge",
         "waitingDays": 153,
         "updatedAt": "2026-07-16T17:00:18Z"
+      },
+      {
+        "number": 10028,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Bump actions/labeler from v5 to v6",
+        "url": "https://github.com/velero-io/velero/pull/10028",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "kind/changelog-not-required"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": true,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "APPROVED",
+        "approvalCount": 2,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "shubham-pampattiwar"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 145,
+        "updatedAt": "2026-07-23T20:59:18Z"
       },
       {
         "number": 253,
@@ -18079,7 +18229,7 @@
         "labels": [
           "has-changelog"
         ],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -18108,7 +18258,7 @@
           "has-unit-tests",
           "has-changelog"
         ],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -18140,7 +18290,7 @@
           "has-unit-tests",
           "has-changelog"
         ],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -18169,7 +18319,7 @@
           "approved",
           "jira/valid-reference"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -18283,37 +18433,6 @@
         "reason": "pendingMerge",
         "waitingDays": 28,
         "updatedAt": "2026-11-18T02:52:59Z"
-      },
-      {
-        "number": 287,
-        "repo": "migtools/oadp-cli",
-        "org": "migtools",
-        "title": "Group Go security updates in Dependabot",
-        "url": "https://github.com/migtools/oadp-cli/pull/287",
-        "targetBranch": "oadp-dev",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "Joeavaikath"
-        ],
-        "labels": [
-          "approved",
-          "lgtm"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "mpryc"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 27,
-        "updatedAt": "2026-11-19T13:52:00Z"
       },
       {
         "number": 2477,
@@ -18828,6 +18947,35 @@
         "updatedAt": "2026-12-15T02:33:52Z"
       },
       {
+        "number": 250,
+        "repo": "migtools/kubevirt-datamover-controller",
+        "org": "migtools",
+        "title": "Group Go security updates in Dependabot",
+        "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/250",
+        "targetBranch": "oadp-dev",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "shubham-pampattiwar"
+        ],
+        "labels": [
+          "approved",
+          "lgtm"
+        ],
+        "mergeStateStatus": "UNSTABLE",
+        "isApproved": true,
+        "hasProwApproval": true,
+        "hasGithubApproval": true,
+        "reviewDecision": "APPROVED",
+        "approvalCount": 2,
+        "requiredApprovals": 2,
+        "reviewRequests": [],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-16T19:10:25Z"
+      },
+      {
         "number": 2371,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -18888,6 +19036,36 @@
         "reason": "pendingMerge",
         "waitingDays": 0,
         "updatedAt": "2026-12-16T09:36:41Z"
+      },
+      {
+        "number": 504,
+        "repo": "openshift/openshift-velero-plugin",
+        "org": "openshift",
+        "title": "NO-JIRA: Group Go security updates in Dependabot",
+        "url": "https://github.com/openshift/openshift-velero-plugin/pull/504",
+        "targetBranch": "oadp-dev",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "shubham-pampattiwar"
+        ],
+        "labels": [
+          "approved",
+          "lgtm",
+          "jira/valid-reference"
+        ],
+        "mergeStateStatus": "UNSTABLE",
+        "isApproved": true,
+        "hasProwApproval": true,
+        "hasGithubApproval": true,
+        "reviewDecision": "APPROVED",
+        "approvalCount": 2,
+        "requiredApprovals": 2,
+        "reviewRequests": [],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-16T19:38:08Z"
       }
     ]
   }
