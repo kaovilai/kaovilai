@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-17 — 2026-12-16
-> **Generated:** 2026-12-16 18:09:36 UTC
+> **Generated:** 2026-12-16 19:05:59 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -297,6 +297,7 @@
 - [#183 Merge https://github.com/openshift/oadp-must-gather:oadp-1.5 (95e5a0e) into oadp-1.5](https://github.com/openshift/oadp-must-gather/pull/183) — openshift/oadp-must-gather
 
 **migtools** (20)
+- [#267 Only reconcile DataUploads/DataDownloads in the OADP namespace](https://github.com/migtools/kubevirt-datamover-controller/pull/267) — migtools/kubevirt-datamover-controller
 - [#291 Bump github.com/go-openapi/swag/yamlutils from 0.25.5 to 0.27.1](https://github.com/migtools/oadp-cli/pull/291) — migtools/oadp-cli
 - [#80 Migrate to the velero-io module path](https://github.com/migtools/kubevirt-datamover-plugin/pull/80) — migtools/kubevirt-datamover-plugin
 - [#294 Migrate to the velero-io module path](https://github.com/migtools/oadp-cli/pull/294) — migtools/oadp-cli
@@ -316,7 +317,6 @@
 - [#51 chore(deps): bump dompurify from 3.4.12 to 3.4.17 in /frontend](https://github.com/migtools/filebrowser/pull/51) — migtools/filebrowser
 - [#289 Merge https://github.com/migtools/oadp-cli:oadp-1.5 (5e73459) into oadp-1.5](https://github.com/migtools/oadp-cli/pull/289) — migtools/oadp-cli
 - [#290 Update Containerfile.download to golang:1.26](https://github.com/migtools/oadp-cli/pull/290) — migtools/oadp-cli
-- [#399 Merge https://github.com/migtools/oadp-non-admin:oadp-1.5 (b07428a) into oadp-1.5](https://github.com/migtools/oadp-non-admin/pull/399) — migtools/oadp-non-admin
 
 **Other** (2)
 - [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay
