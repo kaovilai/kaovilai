@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-17 — 2026-12-16
-> **Generated:** 2026-12-16 22:07:39 UTC
+> **Generated:** 2026-12-16 23:08:06 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 82 |
+| PRs Reviewed | 83 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 95 |
 
@@ -25,7 +25,8 @@
 - [#327 [release-1.14] feat: Add SAS token authentication for Azure Blob Storage object store (cherry-pick #314)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/327) — velero-io/velero-plugin-for-microsoft-azure
 - [#325 [release-1.13] Update AzureAD Microsoft Authentication Library to v1.5.0 (cherry-pick #294)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/325) — velero-io/velero-plugin-for-microsoft-azure
 
-**openshift** (5)
+**openshift** (6)
+- [#504 NO-JIRA: Group Go security updates in Dependabot](https://github.com/openshift/openshift-velero-plugin/pull/504) — openshift/openshift-velero-plugin
 - [#2508 Sync NonAdmin CRDs with oadp-non-admin oadp-dev](https://github.com/openshift/oadp-operator/pull/2508) — openshift/oadp-operator
 - [#89243 OADP: tide query for rebasebot-app PRs (oadp-bot label)](https://github.com/openshift/release/pull/89243) — openshift/release
 - [#88500 OADP Depends-On: run an unmerged oadp-operator PR's e2e test code via TESTS_SOURCE sentinel](https://github.com/openshift/release/pull/88500) — openshift/release
@@ -40,7 +41,7 @@
 - [#108 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/108) — migtools/kubevirt-velero-plugin
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
-**Other** (81)
+**Other** (80)
 - [#671 Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot](https://github.com/kaovilai/dotfiles/pull/671) — kaovilai/dotfiles
 - [#229 fix(ui): track the latest Primer drawer + Files view DOM](https://github.com/kaovilai/github-bot-command-palette/pull/229) — kaovilai/github-bot-command-palette
 - [#670 Answer auto-mode safeguards server-side in hosted-only-go (survive the classifier retirement)](https://github.com/kaovilai/dotfiles/pull/670) — kaovilai/dotfiles
@@ -121,7 +122,6 @@
 - [#211 fix(checks): prevent duplicate Test/Override buttons from overlapping injects](https://github.com/kaovilai/github-bot-command-palette/pull/211) — kaovilai/github-bot-command-palette
 - [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
 - [#51 fix(containers): recover from wedged Apple container runtime jobs instead of hanging](https://github.com/kaovilai/podm/pull/51) — kaovilai/podm
-- [#56 fix(build): tag every requested image, emit aux, honor quiet](https://github.com/kaovilai/podm/pull/56) — kaovilai/podm
 ## PRs Opened (100)
 
 **velero-io** (9)
@@ -231,7 +231,7 @@
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 - [#60 feat(build): sizeable builder VMs — RAM/CPU knobs for big + multi-arch builds](https://github.com/kaovilai/podm/pull/60) — kaovilai/podm
 - [#16 [fork-sync] reconciled rebase onto upstream/main](https://github.com/kaovilai/context-mode/pull/16) — kaovilai/context-mode
-## PRs Reviewed (82)
+## PRs Reviewed (83)
 
 **velero-io** (40)
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
@@ -275,7 +275,8 @@
 - [#10917 [1.19] Issue 10912: retry of retrieving data mover CR before it reaches to InProgress- #10914](https://github.com/velero-io/velero/pull/10917) — velero-io/velero
 - [#10817 Treat omitted backup hook on-error as Fail](https://github.com/velero-io/velero/pull/10817) — velero-io/velero
 
-**openshift** (21)
+**openshift** (22)
+- [#521 Bump the go-dependencies group with 6 updates](https://github.com/openshift/openshift-velero-plugin/pull/521) — openshift/openshift-velero-plugin
 - [#187 Migrate to the velero-io module path](https://github.com/openshift/oadp-must-gather/pull/187) — openshift/oadp-must-gather
 - [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
 - [#620 Fix CVE-2026-116587, CVE-2026-116591, CVE-2026-78661](https://github.com/openshift/velero/pull/620) — openshift/velero
