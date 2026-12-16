@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:08:54Z",
+  "updatedAt": "2026-12-16T17:07:41Z",
   "prs": [
     {
       "number": 5,
@@ -9248,105 +9248,6 @@
       ]
     },
     {
-      "number": 200,
-      "repo": "openshift/velero-plugin-for-aws",
-      "org": "openshift",
-      "title": "fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047",
-      "url": "https://github.com/openshift/velero-plugin-for-aws/pull/200",
-      "targetBranch": "oadp-1.4",
-      "status": "ready",
-      "milestone": null,
-      "author": "oadp-rebasebot-app[bot]",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [
-        "oadp-bot"
-      ],
-      "updatedAt": "2026-12-16T13:47:25Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
-      "number": 201,
-      "repo": "openshift/velero-plugin-for-gcp",
-      "org": "openshift",
-      "title": "Merge https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.10.1 (a88cb92) into oadp-1.4",
-      "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/201",
-      "targetBranch": "oadp-1.4",
-      "status": "ready",
-      "milestone": null,
-      "author": "oadp-rebasebot-app[bot]",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-12-16T12:20:19Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
-      "number": 201,
-      "repo": "openshift/velero-plugin-for-microsoft-azure",
-      "org": "openshift",
-      "title": "Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4",
-      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201",
-      "targetBranch": "oadp-1.4",
-      "status": "ready",
-      "milestone": null,
-      "author": "oadp-rebasebot-app[bot]",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-12-16T12:00:35Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 225,
       "repo": "openshift/hypershift-oadp-plugin",
       "org": "openshift",
@@ -12648,6 +12549,74 @@
       ]
     },
     {
+      "number": 201,
+      "repo": "openshift/velero-plugin-for-gcp",
+      "org": "openshift",
+      "title": "Merge https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.10.1 (a88cb92) into oadp-1.4",
+      "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/201",
+      "targetBranch": "oadp-1.4",
+      "status": "needs-attention",
+      "milestone": null,
+      "author": "oadp-rebasebot-app[bot]",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [
+        "needs-rebase",
+        "approved"
+      ],
+      "updatedAt": "2026-12-16T16:35:16Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "Run CI",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 201,
+      "repo": "openshift/velero-plugin-for-microsoft-azure",
+      "org": "openshift",
+      "title": "Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201",
+      "targetBranch": "oadp-1.4",
+      "status": "needs-attention",
+      "milestone": null,
+      "author": "oadp-rebasebot-app[bot]",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [
+        "needs-rebase",
+        "approved"
+      ],
+      "updatedAt": "2026-12-16T16:36:10Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "Run CI",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
       "number": 53,
       "repo": "migtools/filebrowser",
       "org": "migtools",
@@ -13951,61 +13920,25 @@
       ]
     },
     {
-      "number": 671,
-      "repo": "kaovilai/dotfiles",
-      "org": "kaovilai",
-      "title": "Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot",
-      "url": "https://github.com/kaovilai/dotfiles/pull/671",
+      "number": 1244,
+      "repo": "walidboulanouar/freefall",
+      "org": "walidboulanouar",
+      "title": "Onboarding and Settings: point a provider at your own endpoint",
+      "url": "https://github.com/walidboulanouar/freefall/pull/1244",
       "targetBranch": "main",
-      "status": "ci-pending",
+      "status": "ready",
       "milestone": null,
       "author": "kaovilai",
       "isCopilotAuthored": false,
       "assignees": [],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-12-16T16:04:57Z",
+      "updatedAt": "2026-12-16T17:07:15Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
-          "name": "Analyze (go)",
-          "conclusion": ""
-        },
-        {
-          "name": "test (stable, scripts/hosted-only-go)",
-          "conclusion": ""
-        },
-        {
-          "name": "validate-shell-files",
-          "conclusion": ""
-        },
-        {
-          "name": "Analyze (python)",
-          "conclusion": ""
-        },
-        {
-          "name": "test (stable, scripts/claude-provider-go)",
-          "conclusion": ""
-        },
-        {
-          "name": "Analyze (javascript)",
-          "conclusion": ""
-        },
-        {
-          "name": "test (1.21, scripts/hosted-only-go)",
-          "conclusion": ""
-        },
-        {
-          "name": "test (1.21, scripts/claude-provider-go)",
-          "conclusion": ""
-        },
-        {
-          "name": "verify (fedora)",
-          "conclusion": ""
-        },
-        {
-          "name": "verify (macos)",
-          "conclusion": ""
+          "name": "GitGuardian Security Checks",
+          "conclusion": "SUCCESS"
         }
       ]
     },
@@ -15602,7 +15535,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-16T16:08:54Z",
+    "updatedAt": "2026-12-16T17:07:41Z",
     "needsReview": [
       {
         "number": 68,
@@ -15827,7 +15760,7 @@
           "approved",
           "needs-ok-to-test"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -15913,7 +15846,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 152,
+        "waitingDays": 153,
         "updatedAt": "2026-07-16T16:58:37Z"
       },
       {
@@ -15972,37 +15905,6 @@
         "reason": "awaitingReview",
         "waitingDays": 126,
         "updatedAt": "2026-08-12T04:09:10Z"
-      },
-      {
-        "number": 80150,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
-        "url": "https://github.com/openshift/release/pull/80150",
-        "targetBranch": "main",
-        "author": "Prucek",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved",
-          "rehearsals-ack"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "pruan-rht",
-          "smg247"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 126,
-        "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
         "number": 7941,
@@ -16340,7 +16242,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 50,
+        "waitingDays": 51,
         "updatedAt": "2026-10-26T16:36:39Z"
       },
       {
@@ -16585,30 +16487,6 @@
         "reason": "awaitingReview",
         "waitingDays": 37,
         "updatedAt": "2026-11-09T13:57:21Z"
-      },
-      {
-        "number": 375,
-        "repo": "socktainer/socktainer",
-        "org": "socktainer",
-        "title": "feat(libpod): add Podman /libpod/* API with opt-out, manifest lists, and multi-arch build support",
-        "url": "https://github.com/socktainer/socktainer/pull/375",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "CHANGES_REQUESTED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 36,
-        "updatedAt": "2026-11-09T22:22:24Z"
       },
       {
         "number": 10798,
@@ -16894,6 +16772,37 @@
         "updatedAt": "2026-11-17T01:31:33Z"
       },
       {
+        "number": 2555,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
+        "url": "https://github.com/openshift/oadp-operator/pull/2555",
+        "targetBranch": "oadp-1.5",
+        "author": "openshift-cherrypick-robot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "openshift-cherrypick-robot"
+        ],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "eemcmullan",
+          "kaovilai"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 28,
+        "updatedAt": "2026-11-18T16:57:33Z"
+      },
+      {
         "number": 198,
         "repo": "migtools/udistribution",
         "org": "migtools",
@@ -16946,37 +16855,6 @@
         "reason": "awaitingReview",
         "waitingDays": 27,
         "updatedAt": "2026-11-19T11:43:38Z"
-      },
-      {
-        "number": 2555,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
-        "url": "https://github.com/openshift/oadp-operator/pull/2555",
-        "targetBranch": "oadp-1.5",
-        "author": "openshift-cherrypick-robot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "openshift-cherrypick-robot"
-        ],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "eemcmullan",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 27,
-        "updatedAt": "2026-11-18T16:57:33Z"
       },
       {
         "number": 10032,
@@ -17794,35 +17672,6 @@
         "updatedAt": "2026-12-15T12:16:23Z"
       },
       {
-        "number": 200,
-        "repo": "openshift/velero-plugin-for-aws",
-        "org": "openshift",
-        "title": "fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047",
-        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/200",
-        "targetBranch": "oadp-1.4",
-        "author": "oadp-rebasebot-app[bot]",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "oadp-bot"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "akarol",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-16T13:47:25Z"
-      },
-      {
         "number": 2254,
         "repo": "storytold/craft-anything",
         "org": "storytold",
@@ -17901,7 +17750,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 152,
+        "waitingDays": 153,
         "updatedAt": "2026-07-16T17:00:18Z"
       },
       {
@@ -18801,7 +18650,7 @@
           "needs-approver-review",
           "approved-vep"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -18813,7 +18662,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-12-10T16:20:36Z"
       },
       {
