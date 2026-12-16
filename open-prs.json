@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:16:06Z",
+  "updatedAt": "2026-12-16T06:08:29Z",
   "prs": [
     {
       "number": 5,
@@ -10613,286 +10613,6 @@
       ]
     },
     {
-      "number": 619,
-      "repo": "openshift/velero",
-      "org": "openshift",
-      "title": "Merge https://github.com/velero-io/velero/tree/v1.14.0 (2fc6300) into oadp-1.4",
-      "url": "https://github.com/openshift/velero/pull/619",
-      "targetBranch": "oadp-1.4",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "oadp-rebasebot-app[bot]",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "sseago"
-      ],
-      "isDraft": false,
-      "labels": [
-        "approved",
-        "lgtm"
-      ],
-      "updatedAt": "2026-12-16T00:00:31Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "Run Codespell",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run Linter Check",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "build",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "build-cli",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.23.17)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.24.17)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.25.16)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.26.13)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.27.10)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.28.6)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.29.1)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/e2e-test-aws",
-          "conclusion": "FAILURE"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 183,
       "repo": "openshift/velero-plugin-for-gcp",
       "org": "openshift",
@@ -11101,9 +10821,10 @@
       "assignees": [],
       "isDraft": true,
       "labels": [
-        "do-not-merge/work-in-progress"
+        "do-not-merge/work-in-progress",
+        "lifecycle/stale"
       ],
-      "updatedAt": "2026-10-31T03:00:52Z",
+      "updatedAt": "2026-12-16T01:32:23Z",
       "workstream": "Uncategorized",
       "ciChecks": []
     },
@@ -14559,93 +14280,6 @@
       ]
     },
     {
-      "number": 2254,
-      "repo": "storytold/craft-anything",
-      "org": "storytold",
-      "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
-      "url": "https://github.com/storytold/craft-anything/pull/2254",
-      "targetBranch": "main",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-12-14T16:06:25Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "gate / main CI turn",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / Plan coverage shards",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / select legs",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / Build instrumented test archive",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / build (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / Tests ${{ matrix.shard }}/${{ inputs.shards }}",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / lint (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / SonarCloud Scan",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / cache warm ${{ matrix.shard }}/${{ inputs.test-shards }} (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / gate (ubuntu-24.04)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache replace (gate)",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / gate (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache replace",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        }
-      ]
-    },
-    {
       "number": 2255,
       "repo": "storytold/craft-anything",
       "org": "storytold",
@@ -15933,6 +15567,93 @@
       ]
     },
     {
+      "number": 2254,
+      "repo": "storytold/craft-anything",
+      "org": "storytold",
+      "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
+      "url": "https://github.com/storytold/craft-anything/pull/2254",
+      "targetBranch": "main",
+      "status": "failing-ci",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [],
+      "updatedAt": "2026-12-16T06:06:54Z",
+      "workstream": "Uncategorized",
+      "ciChecks": [
+        {
+          "name": "gate / main CI turn",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Plan coverage shards",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / select legs",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Build instrumented test archive",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / build (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Tests ${{ matrix.shard }}/${{ inputs.shards }}",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / lint (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / SonarCloud Scan",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / cache warm ${{ matrix.shard }}/${{ inputs.test-shards }} (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / gate (ubuntu-24.04)",
+          "conclusion": "FAILURE"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache replace (gate)",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / gate (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache replace",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
+        }
+      ]
+    },
+    {
       "number": 38407,
       "repo": "pingdotgg/t3code",
       "org": "pingdotgg",
@@ -16174,7 +15895,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-16T00:16:06Z",
+    "updatedAt": "2026-12-16T06:08:29Z",
     "needsReview": [
       {
         "number": 68,
@@ -16197,7 +15918,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 761,
+        "waitingDays": 762,
         "updatedAt": "2024-11-14T00:22:29Z"
       },
       {
@@ -16221,7 +15942,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 610,
+        "waitingDays": 611,
         "updatedAt": "2025-04-14T05:34:25Z"
       },
       {
@@ -16245,7 +15966,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 599,
+        "waitingDays": 600,
         "updatedAt": "2025-04-25T01:27:53Z"
       },
       {
@@ -16269,7 +15990,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 592,
+        "waitingDays": 593,
         "updatedAt": "2025-05-02T03:17:47Z"
       },
       {
@@ -16459,7 +16180,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 153,
+        "waitingDays": 154,
         "updatedAt": "2026-07-15T00:42:51Z"
       },
       {
@@ -16522,6 +16243,30 @@
         "updatedAt": "2026-08-03T14:39:22Z"
       },
       {
+        "number": 35,
+        "repo": "HASHCUT69/Blend-n-Run",
+        "org": "HASHCUT69",
+        "title": "Fix: stop injecting popup-only Bootstrap bundle + popup.js into every site",
+        "url": "https://github.com/HASHCUT69/Blend-n-Run/pull/35",
+        "targetBranch": "master",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 126,
+        "updatedAt": "2026-08-12T04:09:10Z"
+      },
+      {
         "number": 80150,
         "repo": "openshift/release",
         "org": "openshift",
@@ -16551,30 +16296,6 @@
         "reason": "hold",
         "waitingDays": 126,
         "updatedAt": "2026-08-11T20:28:19Z"
-      },
-      {
-        "number": 35,
-        "repo": "HASHCUT69/Blend-n-Run",
-        "org": "HASHCUT69",
-        "title": "Fix: stop injecting popup-only Bootstrap bundle + popup.js into every site",
-        "url": "https://github.com/HASHCUT69/Blend-n-Run/pull/35",
-        "targetBranch": "master",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 125,
-        "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
         "number": 7941,
@@ -16789,7 +16510,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 87,
+        "waitingDays": 88,
         "updatedAt": "2026-09-19T02:25:17Z"
       },
       {
@@ -16857,6 +16578,37 @@
         "updatedAt": "2026-09-29T18:16:07Z"
       },
       {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 76,
+        "updatedAt": "2026-09-30T15:17:14Z"
+      },
+      {
         "number": 250,
         "repo": "migtools/kubevirt-datamover-controller",
         "org": "migtools",
@@ -16883,36 +16635,6 @@
         "reason": "awaitingReview",
         "waitingDays": 50,
         "updatedAt": "2026-10-26T16:36:39Z"
-      },
-      {
-        "number": 10699,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Delete the in-place restore baseline snapshot under a Retain class",
-        "url": "https://github.com/velero-io/velero/pull/10699",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "has-unit-tests",
-          "has-changelog",
-          "Needs triage"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 49,
-        "updatedAt": "2026-10-27T07:49:22Z"
       },
       {
         "number": 674,
@@ -16944,8 +16666,38 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 48,
+        "waitingDays": 49,
         "updatedAt": "2026-10-28T00:56:31Z"
+      },
+      {
+        "number": 10699,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Delete the in-place restore baseline snapshot under a Retain class",
+        "url": "https://github.com/velero-io/velero/pull/10699",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "has-unit-tests",
+          "has-changelog",
+          "Needs triage"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 49,
+        "updatedAt": "2026-10-27T07:49:22Z"
       },
       {
         "number": 6479,
@@ -17037,7 +16789,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 40,
+        "waitingDays": 41,
         "updatedAt": "2026-11-05T01:31:19Z"
       },
       {
@@ -17071,6 +16823,35 @@
         "updatedAt": "2026-11-05T21:23:40Z"
       },
       {
+        "number": 10749,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "e2e: bound each Kibishii verify attempt by the poll deadline",
+        "url": "https://github.com/velero-io/velero/pull/10749",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "kind/changelog-not-required",
+          "E2E Tests"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 38,
+        "updatedAt": "2026-11-08T05:26:06Z"
+      },
+      {
         "number": 2272,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17100,35 +16881,6 @@
         "updatedAt": "2026-11-08T12:45:01Z"
       },
       {
-        "number": 10749,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "e2e: bound each Kibishii verify attempt by the poll deadline",
-        "url": "https://github.com/velero-io/velero/pull/10749",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "kind/changelog-not-required",
-          "E2E Tests"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 37,
-        "updatedAt": "2026-11-08T05:26:06Z"
-      },
-      {
         "number": 504,
         "repo": "openshift/openshift-velero-plugin",
         "org": "openshift",
@@ -17156,6 +16908,34 @@
         "reason": "awaitingReview",
         "waitingDays": 36,
         "updatedAt": "2026-11-09T13:57:21Z"
+      },
+      {
+        "number": 10281,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Make backport/pr-filepath-check/auto_assign_prs reusable across velero-io repos",
+        "url": "https://github.com/velero-io/velero/pull/10281",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "kind/changelog-not-required"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 35,
+        "updatedAt": "2026-11-11T03:36:17Z"
       },
       {
         "number": 10798,
@@ -17189,34 +16969,6 @@
         "updatedAt": "2026-11-10T06:29:35Z"
       },
       {
-        "number": 10281,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Make backport/pr-filepath-check/auto_assign_prs reusable across velero-io repos",
-        "url": "https://github.com/velero-io/velero/pull/10281",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "kind/changelog-not-required"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 34,
-        "updatedAt": "2026-11-11T03:36:17Z"
-      },
-      {
         "number": 319,
         "repo": "velero-io/velero-plugin-for-aws",
         "org": "velero-io",
@@ -17241,7 +16993,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 34,
+        "waitingDays": 35,
         "updatedAt": "2026-11-11T03:26:04Z"
       },
       {
@@ -17267,7 +17019,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 34,
+        "waitingDays": 35,
         "updatedAt": "2026-11-11T03:26:22Z"
       },
       {
@@ -17355,6 +17107,39 @@
         "updatedAt": "2026-11-14T09:31:51Z"
       },
       {
+        "number": 598,
+        "repo": "openshift/ci-docs",
+        "org": "openshift",
+        "title": "Document FBC catalog builds and OLM v1 testing workflows",
+        "url": "https://github.com/openshift/ci-docs/pull/598",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "hector-vido"
+        ],
+        "labels": [
+          "approved",
+          "lifecycle/stale"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "hector-vido",
+          "jmguzik",
+          "joelanford"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 29,
+        "updatedAt": "2026-11-17T01:31:33Z"
+      },
+      {
         "number": 606,
         "repo": "openshift/velero",
         "org": "openshift",
@@ -17406,39 +17191,6 @@
         "reason": "awaitingReview",
         "waitingDays": 29,
         "updatedAt": "2026-11-16T09:33:27Z"
-      },
-      {
-        "number": 598,
-        "repo": "openshift/ci-docs",
-        "org": "openshift",
-        "title": "Document FBC catalog builds and OLM v1 testing workflows",
-        "url": "https://github.com/openshift/ci-docs/pull/598",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "hector-vido"
-        ],
-        "labels": [
-          "approved",
-          "lifecycle/stale"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "hector-vido",
-          "jmguzik",
-          "joelanford"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 28,
-        "updatedAt": "2026-11-17T01:31:33Z"
       },
       {
         "number": 2555,
@@ -17526,6 +17278,33 @@
         "updatedAt": "2026-11-19T11:43:38Z"
       },
       {
+        "number": 118214,
+        "repo": "openshift/openshift-docs",
+        "org": "openshift",
+        "title": "Replace credentialsFile with spec.credential in OADP VSL examples",
+        "url": "https://github.com/openshift/openshift-docs/pull/118214",
+        "targetBranch": "main",
+        "author": "Joeavaikath",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "size/S",
+          "lifecycle/stale"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 25,
+        "updatedAt": "2026-11-21T01:32:41Z"
+      },
+      {
         "number": 10032,
         "repo": "openshift/installer",
         "org": "openshift",
@@ -17555,33 +17334,6 @@
         "updatedAt": "2026-11-21T08:30:44Z"
       },
       {
-        "number": 118214,
-        "repo": "openshift/openshift-docs",
-        "org": "openshift",
-        "title": "Replace credentialsFile with spec.credential in OADP VSL examples",
-        "url": "https://github.com/openshift/openshift-docs/pull/118214",
-        "targetBranch": "main",
-        "author": "Joeavaikath",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "size/S",
-          "lifecycle/stale"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 24,
-        "updatedAt": "2026-11-21T01:32:41Z"
-      },
-      {
         "number": 10555,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -17608,8 +17360,120 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-11-23T03:39:51Z"
+      },
+      {
+        "number": 2198,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "fix: handle not-found error in nodeagent DaemonSet deletion",
+        "url": "https://github.com/openshift/oadp-operator/pull/2198",
+        "targetBranch": "oadp-dev",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "mpryc",
+          "mrnold"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 21,
+        "updatedAt": "2026-11-25T01:39:31Z"
+      },
+      {
+        "number": 2519,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "docs: note that nodeAgent.loadAffinity also limits File System Backup",
+        "url": "https://github.com/openshift/oadp-operator/pull/2519",
+        "targetBranch": "oadp-dev",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "mpryc",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 21,
+        "updatedAt": "2026-11-25T01:30:21Z"
+      },
+      {
+        "number": 2521,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "Add hotfix image creation guide for development docs",
+        "url": "https://github.com/openshift/oadp-operator/pull/2521",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "Joeavaikath",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 21,
+        "updatedAt": "2026-11-25T01:29:43Z"
+      },
+      {
+        "number": 2523,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "fix(e2e): handle Terminating namespace in CreateNamespace",
+        "url": "https://github.com/openshift/oadp-operator/pull/2523",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "weshayutin"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 21,
+        "updatedAt": "2026-11-25T01:29:20Z"
       },
       {
         "number": 53,
@@ -17730,35 +17594,6 @@
         "updatedAt": "2026-11-25T14:39:42Z"
       },
       {
-        "number": 2198,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "fix: handle not-found error in nodeagent DaemonSet deletion",
-        "url": "https://github.com/openshift/oadp-operator/pull/2198",
-        "targetBranch": "oadp-dev",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "mpryc",
-          "mrnold"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 20,
-        "updatedAt": "2026-11-25T01:39:31Z"
-      },
-      {
         "number": 2473,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17789,89 +17624,6 @@
         "updatedAt": "2026-11-25T15:59:51Z"
       },
       {
-        "number": 2519,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "docs: note that nodeAgent.loadAffinity also limits File System Backup",
-        "url": "https://github.com/openshift/oadp-operator/pull/2519",
-        "targetBranch": "oadp-dev",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "mpryc",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 20,
-        "updatedAt": "2026-11-25T01:30:21Z"
-      },
-      {
-        "number": 2521,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "Add hotfix image creation guide for development docs",
-        "url": "https://github.com/openshift/oadp-operator/pull/2521",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "Joeavaikath",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 20,
-        "updatedAt": "2026-11-25T01:29:43Z"
-      },
-      {
-        "number": 2523,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "fix(e2e): handle Terminating namespace in CreateNamespace",
-        "url": "https://github.com/openshift/oadp-operator/pull/2523",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "kaovilai",
-          "weshayutin"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 20,
-        "updatedAt": "2026-11-25T01:29:20Z"
-      },
-      {
         "number": 80,
         "repo": "openshift/restic",
         "org": "openshift",
@@ -17894,6 +17646,36 @@
         "reason": "awaitingReview",
         "waitingDays": 20,
         "updatedAt": "2026-11-25T14:39:45Z"
+      },
+      {
+        "number": 2379,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "Fix ENVTESTPATH arch decided at Makefile-parse time on cold bin/",
+        "url": "https://github.com/openshift/oadp-operator/pull/2379",
+        "targetBranch": "oadp-1.4",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "lifecycle/stale",
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "Joeavaikath",
+          "shubham-pampattiwar"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 15,
+        "updatedAt": "2026-12-01T01:31:51Z"
       },
       {
         "number": 193,
@@ -17923,36 +17705,6 @@
         "reason": "awaitingReview",
         "waitingDays": 15,
         "updatedAt": "2026-11-30T20:16:25Z"
-      },
-      {
-        "number": 2379,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "Fix ENVTESTPATH arch decided at Makefile-parse time on cold bin/",
-        "url": "https://github.com/openshift/oadp-operator/pull/2379",
-        "targetBranch": "oadp-1.4",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "lifecycle/stale",
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "Joeavaikath",
-          "shubham-pampattiwar"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 14,
-        "updatedAt": "2026-12-01T01:31:51Z"
       },
       {
         "number": 10918,
@@ -17995,7 +17747,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18130,6 +17882,37 @@
         "updatedAt": "2026-12-07T08:02:40Z"
       },
       {
+        "number": 121974,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "feat(browser): recognize Comet, BrowserOS neo, Vivaldi, Opera, Opera GX, and Yandex for real-profile browsing",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/121974",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/feature",
+          "comp/cli",
+          "tool/browser",
+          "P2",
+          "os/windows",
+          "os/macos"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 7,
+        "updatedAt": "2026-12-08T17:20:10Z"
+      },
+      {
         "number": 10710,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -18187,7 +17970,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-12-09T06:07:58Z"
       },
       {
@@ -18310,32 +18093,8 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 3,
+        "waitingDays": 4,
         "updatedAt": "2026-12-12T03:35:50Z"
-      },
-      {
-        "number": 2254,
-        "repo": "storytold/craft-anything",
-        "org": "storytold",
-        "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
-        "url": "https://github.com/storytold/craft-anything/pull/2254",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "CHANGES_REQUESTED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 1,
-        "updatedAt": "2026-12-14T16:06:25Z"
       },
       {
         "number": 245,
@@ -18365,6 +18124,30 @@
         "reason": "awaitingReview",
         "waitingDays": 0,
         "updatedAt": "2026-12-15T12:16:23Z"
+      },
+      {
+        "number": 2254,
+        "repo": "storytold/craft-anything",
+        "org": "storytold",
+        "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
+        "url": "https://github.com/storytold/craft-anything/pull/2254",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "CHANGES_REQUESTED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-16T06:06:54Z"
       }
     ],
     "approvedWaitingToLand": [
@@ -18792,7 +18575,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 62,
+        "waitingDays": 63,
         "updatedAt": "2026-10-14T00:43:53Z"
       },
       {
@@ -18919,7 +18702,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 29,
+        "waitingDays": 30,
         "updatedAt": "2026-11-16T01:32:03Z"
       },
       {
@@ -18952,7 +18735,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 27,
+        "waitingDays": 28,
         "updatedAt": "2026-11-18T02:52:59Z"
       },
       {
@@ -19235,7 +19018,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 14,
+        "waitingDays": 15,
         "updatedAt": "2026-12-01T01:31:36Z"
       },
       {
@@ -19325,7 +19108,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-12-09T01:31:38Z"
       },
       {
@@ -19398,8 +19181,40 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 4,
+        "waitingDays": 5,
         "updatedAt": "2026-12-11T01:31:37Z"
+      },
+      {
+        "number": 182,
+        "repo": "openshift/velero-plugin-for-microsoft-azure",
+        "org": "openshift",
+        "title": "Update auto-request-review action to v0.13.0",
+        "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182",
+        "targetBranch": "oadp-1.4",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai",
+          "redhat-chai-bot"
+        ],
+        "labels": [
+          "approved",
+          "lgtm"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": true,
+        "hasProwApproval": true,
+        "hasGithubApproval": true,
+        "reviewDecision": "APPROVED",
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "sseago"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 3,
+        "updatedAt": "2026-12-13T01:35:18Z"
       },
       {
         "number": 56,
@@ -19435,17 +19250,16 @@
         "updatedAt": "2026-12-13T09:31:11Z"
       },
       {
-        "number": 182,
-        "repo": "openshift/velero-plugin-for-microsoft-azure",
+        "number": 2520,
+        "repo": "openshift/oadp-operator",
         "org": "openshift",
-        "title": "Update auto-request-review action to v0.13.0",
-        "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182",
-        "targetBranch": "oadp-1.4",
+        "title": "tests: add Eventually guards before bare Consistently calls",
+        "url": "https://github.com/openshift/oadp-operator/pull/2520",
+        "targetBranch": "oadp-dev",
         "author": "redhat-chai-bot",
         "isCopilotAuthored": false,
         "assignees": [
-          "kaovilai",
-          "redhat-chai-bot"
+          "kaovilai"
         ],
         "labels": [
           "approved",
@@ -19454,17 +19268,18 @@
         "mergeStateStatus": "BLOCKED",
         "isApproved": true,
         "hasProwApproval": true,
-        "hasGithubApproval": true,
-        "reviewDecision": "APPROVED",
-        "approvalCount": 1,
-        "requiredApprovals": null,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
         "reviewRequests": [
-          "sseago"
+          "eemcmullan",
+          "weshayutin"
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 2,
-        "updatedAt": "2026-12-13T01:35:18Z"
+        "waitingDays": 1,
+        "updatedAt": "2026-12-15T02:33:52Z"
       },
       {
         "number": 2371,
@@ -19495,70 +19310,6 @@
         "reason": "pendingMerge",
         "waitingDays": 0,
         "updatedAt": "2026-12-15T19:38:44Z"
-      },
-      {
-        "number": 2520,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "tests: add Eventually guards before bare Consistently calls",
-        "url": "https://github.com/openshift/oadp-operator/pull/2520",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "approved",
-          "lgtm"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "eemcmullan",
-          "weshayutin"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-15T02:33:52Z"
-      },
-      {
-        "number": 619,
-        "repo": "openshift/velero",
-        "org": "openshift",
-        "title": "Merge https://github.com/velero-io/velero/tree/v1.14.0 (2fc6300) into oadp-1.4",
-        "url": "https://github.com/openshift/velero/pull/619",
-        "targetBranch": "oadp-1.4",
-        "author": "oadp-rebasebot-app[bot]",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "sseago"
-        ],
-        "labels": [
-          "approved",
-          "lgtm"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": true,
-        "reviewDecision": "APPROVED",
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "Joeavaikath",
-          "kaovilai"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-16T00:00:31Z"
       }
     ]
   }
