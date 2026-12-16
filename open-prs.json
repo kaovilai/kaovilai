@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:08:23Z",
+  "updatedAt": "2026-12-16T23:04:19Z",
   "prs": [
     {
       "number": 5,
@@ -8668,7 +8668,7 @@
       "number": 2577,
       "repo": "openshift/oadp-operator",
       "org": "openshift",
-      "title": "RFE-10188: Support hostAliases in DPA podConfig",
+      "title": "OADP-9189: Support hostAliases in DPA podConfig",
       "url": "https://github.com/openshift/oadp-operator/pull/2577",
       "targetBranch": "oadp-dev",
       "status": "ready",
@@ -8681,7 +8681,7 @@
         "approved",
         "jira/valid-reference"
       ],
-      "updatedAt": "2026-12-16T22:06:34Z",
+      "updatedAt": "2026-12-16T22:19:52Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -8827,6 +8827,46 @@
         },
         {
           "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/unit-test",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 521,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Bump the go-dependencies group with 6 updates",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/521",
+      "targetBranch": "oadp-dev",
+      "status": "ready",
+      "milestone": null,
+      "author": "dependabot[bot]",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [
+        "approved",
+        "ok-to-test",
+        "dependencies",
+        "go"
+      ],
+      "updatedAt": "2026-12-16T22:46:48Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "ci/prow/e2e-test-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeRabbit",
           "conclusion": "SUCCESS"
         },
         {
@@ -10237,47 +10277,6 @@
       ]
     },
     {
-      "number": 504,
-      "repo": "openshift/openshift-velero-plugin",
-      "org": "openshift",
-      "title": "NO-JIRA: Group Go security updates in Dependabot",
-      "url": "https://github.com/openshift/openshift-velero-plugin/pull/504",
-      "targetBranch": "oadp-dev",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "shubham-pampattiwar"
-      ],
-      "isDraft": false,
-      "labels": [
-        "approved",
-        "lgtm",
-        "jira/valid-reference"
-      ],
-      "updatedAt": "2026-12-16T19:38:08Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "ci/prow/e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/unit-test",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 509,
       "repo": "openshift/openshift-velero-plugin",
       "org": "openshift",
@@ -10314,221 +10313,33 @@
       ]
     },
     {
-      "number": 183,
-      "repo": "openshift/velero-plugin-for-gcp",
-      "org": "openshift",
-      "title": "Update auto-request-review action to v0.13.0",
-      "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/183",
-      "targetBranch": "oadp-1.4",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "redhat-chai-bot",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "kaovilai",
-        "redhat-chai-bot"
-      ],
-      "isDraft": false,
-      "labels": [
-        "approved",
-        "lgtm",
-        "lifecycle/stale"
-      ],
-      "updatedAt": "2026-12-11T01:31:37Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "add-reviews",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
-      "number": 174,
-      "repo": "openshift/velero-plugin-for-microsoft-azure",
-      "org": "openshift",
-      "title": "Remove bz-pr-action GitHub Actions workflow",
-      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/174",
-      "targetBranch": "oadp-dev",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "redhat-chai-bot",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "shubham-pampattiwar",
-        "redhat-chai-bot"
-      ],
-      "isDraft": false,
-      "labels": [
-        "lifecycle/stale",
-        "approved",
-        "lgtm"
-      ],
-      "updatedAt": "2026-11-30T09:31:22Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "add-reviews",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "bz-on-pr-create",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "bz-on-pr-create",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "get-go-version / extract",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
-      "number": 175,
-      "repo": "openshift/velero-plugin-for-microsoft-azure",
-      "org": "openshift",
-      "title": "Remove obsolete bz-on-pr-merge workflow",
-      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175",
-      "targetBranch": "oadp-dev",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "redhat-chai-bot",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "sseago",
-        "redhat-chai-bot"
-      ],
-      "isDraft": false,
-      "labels": [
-        "lifecycle/stale",
-        "approved",
-        "lgtm"
-      ],
-      "updatedAt": "2026-12-01T01:31:36Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "add-reviews",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "bz-on-pr-create",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "bz-on-pr-create",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "get-go-version / extract",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
-      "number": 182,
-      "repo": "openshift/velero-plugin-for-microsoft-azure",
-      "org": "openshift",
-      "title": "Update auto-request-review action to v0.13.0",
-      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182",
-      "targetBranch": "oadp-1.4",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "redhat-chai-bot",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "kaovilai",
-        "redhat-chai-bot"
-      ],
-      "isDraft": false,
-      "labels": [
-        "approved",
-        "lgtm"
-      ],
-      "updatedAt": "2026-12-13T01:35:18Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "add-reviews",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "bz-on-pr-create",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 623,
       "repo": "openshift/velero",
       "org": "openshift",
       "title": "Merge https://github.com/velero-io/velero/tree/v1.18.5 (54e8218) into oadp-1.6",
       "url": "https://github.com/openshift/velero/pull/623",
       "targetBranch": "oadp-1.6",
-      "status": "ci-pending",
+      "status": "waiting-merge",
       "milestone": null,
       "author": "oadp-rebasebot-app[bot]",
       "isCopilotAuthored": false,
-      "assignees": [],
+      "assignees": [
+        "sseago"
+      ],
       "isDraft": false,
       "labels": [
-        "approved"
+        "approved",
+        "lgtm"
       ],
-      "updatedAt": "2026-12-16T22:03:16Z",
+      "updatedAt": "2026-12-16T22:26:11Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
           "name": "get-go-version",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "Run Changelog Check",
           "conclusion": "SKIPPED"
         },
         {
@@ -10593,7 +10404,7 @@
         },
         {
           "name": "run-e2e-test (1.36.4, ResourceFiltering && !Restic)",
-          "conclusion": ""
+          "conclusion": "SUCCESS"
         },
         {
           "name": "run-e2e-test (1.36.4, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
@@ -10786,6 +10597,201 @@
         {
           "name": "CodeRabbit",
           "conclusion": "SKIPPED"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 183,
+      "repo": "openshift/velero-plugin-for-gcp",
+      "org": "openshift",
+      "title": "Update auto-request-review action to v0.13.0",
+      "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/183",
+      "targetBranch": "oadp-1.4",
+      "status": "waiting-merge",
+      "milestone": null,
+      "author": "redhat-chai-bot",
+      "isCopilotAuthored": false,
+      "assignees": [
+        "kaovilai",
+        "redhat-chai-bot"
+      ],
+      "isDraft": false,
+      "labels": [
+        "approved",
+        "lgtm",
+        "lifecycle/stale"
+      ],
+      "updatedAt": "2026-12-11T01:31:37Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "add-reviews",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "Run CI",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 174,
+      "repo": "openshift/velero-plugin-for-microsoft-azure",
+      "org": "openshift",
+      "title": "Remove bz-pr-action GitHub Actions workflow",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/174",
+      "targetBranch": "oadp-dev",
+      "status": "waiting-merge",
+      "milestone": null,
+      "author": "redhat-chai-bot",
+      "isCopilotAuthored": false,
+      "assignees": [
+        "shubham-pampattiwar",
+        "redhat-chai-bot"
+      ],
+      "isDraft": false,
+      "labels": [
+        "lifecycle/stale",
+        "approved",
+        "lgtm"
+      ],
+      "updatedAt": "2026-11-30T09:31:22Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "add-reviews",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "bz-on-pr-create",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "bz-on-pr-create",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "get-go-version / extract",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "Run CI",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 175,
+      "repo": "openshift/velero-plugin-for-microsoft-azure",
+      "org": "openshift",
+      "title": "Remove obsolete bz-on-pr-merge workflow",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175",
+      "targetBranch": "oadp-dev",
+      "status": "waiting-merge",
+      "milestone": null,
+      "author": "redhat-chai-bot",
+      "isCopilotAuthored": false,
+      "assignees": [
+        "sseago",
+        "redhat-chai-bot"
+      ],
+      "isDraft": false,
+      "labels": [
+        "lifecycle/stale",
+        "approved",
+        "lgtm"
+      ],
+      "updatedAt": "2026-12-01T01:31:36Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "add-reviews",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "bz-on-pr-create",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "bz-on-pr-create",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "get-go-version / extract",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "Run CI",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 182,
+      "repo": "openshift/velero-plugin-for-microsoft-azure",
+      "org": "openshift",
+      "title": "Update auto-request-review action to v0.13.0",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182",
+      "targetBranch": "oadp-1.4",
+      "status": "waiting-merge",
+      "milestone": null,
+      "author": "redhat-chai-bot",
+      "isCopilotAuthored": false,
+      "assignees": [
+        "kaovilai",
+        "redhat-chai-bot"
+      ],
+      "isDraft": false,
+      "labels": [
+        "approved",
+        "lgtm"
+      ],
+      "updatedAt": "2026-12-13T01:35:18Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "add-reviews",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "bz-on-pr-create",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "Run CI",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
         },
         {
           "name": "ci/prow/images",
@@ -13271,15 +13277,15 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "ci/prow/images",
-          "conclusion": "PENDING"
-        },
-        {
           "name": "ci/prow/virt-kdm-e2e-test-aws",
           "conclusion": "PENDING"
         },
         {
           "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
           "conclusion": "SUCCESS"
         }
       ]
@@ -15820,7 +15826,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-16T22:08:23Z",
+    "updatedAt": "2026-12-16T23:04:19Z",
     "needsReview": [
       {
         "number": 68,
@@ -16095,7 +16101,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17902,10 +17908,72 @@
         "updatedAt": "2026-12-12T03:35:50Z"
       },
       {
+        "number": 507,
+        "repo": "openshift/openshift-velero-plugin",
+        "org": "openshift",
+        "title": "Bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6",
+        "url": "https://github.com/openshift/openshift-velero-plugin/pull/507",
+        "targetBranch": "oadp-dev",
+        "author": "dependabot[bot]",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "ok-to-test",
+          "dependencies",
+          "go"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 2,
+        "updatedAt": "2026-12-14T21:21:46Z"
+      },
+      {
+        "number": 511,
+        "repo": "openshift/openshift-velero-plugin",
+        "org": "openshift",
+        "title": "Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0",
+        "url": "https://github.com/openshift/openshift-velero-plugin/pull/511",
+        "targetBranch": "oadp-dev",
+        "author": "dependabot[bot]",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "ok-to-test",
+          "dependencies",
+          "go"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "Joeavaikath"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 2,
+        "updatedAt": "2026-12-14T21:21:49Z"
+      },
+      {
         "number": 2577,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
-        "title": "RFE-10188: Support hostAliases in DPA podConfig",
+        "title": "OADP-9189: Support hostAliases in DPA podConfig",
         "url": "https://github.com/openshift/oadp-operator/pull/2577",
         "targetBranch": "oadp-dev",
         "author": "shubham-pampattiwar",
@@ -17929,7 +17997,38 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-16T22:06:34Z"
+        "updatedAt": "2026-12-16T22:19:52Z"
+      },
+      {
+        "number": 521,
+        "repo": "openshift/openshift-velero-plugin",
+        "org": "openshift",
+        "title": "Bump the go-dependencies group with 6 updates",
+        "url": "https://github.com/openshift/openshift-velero-plugin/pull/521",
+        "targetBranch": "oadp-dev",
+        "author": "dependabot[bot]",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "ok-to-test",
+          "dependencies",
+          "go"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "sseago"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-16T22:46:48Z"
       },
       {
         "number": 2254,
@@ -19008,7 +19107,7 @@
           "approved",
           "lgtm"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": true,
         "hasProwApproval": true,
         "hasGithubApproval": true,
@@ -19117,36 +19216,6 @@
         "updatedAt": "2026-12-16T09:36:41Z"
       },
       {
-        "number": 504,
-        "repo": "openshift/openshift-velero-plugin",
-        "org": "openshift",
-        "title": "NO-JIRA: Group Go security updates in Dependabot",
-        "url": "https://github.com/openshift/openshift-velero-plugin/pull/504",
-        "targetBranch": "oadp-dev",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "shubham-pampattiwar"
-        ],
-        "labels": [
-          "approved",
-          "lgtm",
-          "jira/valid-reference"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": true,
-        "reviewDecision": "APPROVED",
-        "approvalCount": 2,
-        "requiredApprovals": 2,
-        "reviewRequests": [],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-16T19:38:08Z"
-      },
-      {
         "number": 623,
         "repo": "openshift/velero",
         "org": "openshift",
@@ -19155,13 +19224,16 @@
         "targetBranch": "oadp-1.6",
         "author": "oadp-rebasebot-app[bot]",
         "isCopilotAuthored": false,
-        "assignees": [],
+        "assignees": [
+          "sseago"
+        ],
         "labels": [
-          "approved"
+          "approved",
+          "lgtm"
         ],
         "mergeStateStatus": "BLOCKED",
         "isApproved": true,
-        "hasProwApproval": false,
+        "hasProwApproval": true,
         "hasGithubApproval": true,
         "reviewDecision": "APPROVED",
         "approvalCount": 1,
@@ -19173,7 +19245,7 @@
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
         "waitingDays": 0,
-        "updatedAt": "2026-12-16T22:03:16Z"
+        "updatedAt": "2026-12-16T22:26:11Z"
       }
     ]
   }
