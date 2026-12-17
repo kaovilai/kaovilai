@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-16 23:04:19 UTC
+> Last updated: 2026-12-17 00:12:37 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -100,7 +100,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2526](https://img.shields.io/badge/PR%20%232526-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2526) **openshift/oadp-operator** → `oadp-dev` - docs: add progress reporting section to kubevirt-datamover backup-restore guide
 - [![PR #2544](https://img.shields.io/badge/PR%20%232544-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2544) **openshift/oadp-operator** → `oadp-1.6` - [oadp-1.6] OADP-8924: Add HCP guest cluster pod backup test case
 - [![PR #509](https://img.shields.io/badge/PR%20%23509-waiting--merge-blue)](https://github.com/openshift/openshift-velero-plugin/pull/509) **openshift/openshift-velero-plugin** → `oadp-1.6` - [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder
-- [![PR #623](https://img.shields.io/badge/PR%20%23623-waiting--merge-blue)](https://github.com/openshift/velero/pull/623) **openshift/velero** → `oadp-1.6` - Merge https://github.com/velero-io/velero/tree/v1.18.5 (54e8218) into oadp-1.6
 - [![PR #1800](https://img.shields.io/badge/PR%20%231800-draft-gray)](https://github.com/openshift/enhancements/pull/1800) **openshift/enhancements** → `master` - WIP: simplified-olm-token-auth
 - [![PR #2143](https://img.shields.io/badge/PR%20%232143-draft-gray)](https://github.com/openshift/oadp-operator/pull/2143) **openshift/oadp-operator** → `oadp-dev` - OADP-7660: Design for NonAdmin short-lived cloud credentials
 - [![PR #2360](https://img.shields.io/badge/PR%20%232360-draft-gray)](https://github.com/openshift/oadp-operator/pull/2360) **openshift/oadp-operator** → `oadp-dev` - docs: kubevirt-datamover design doc — 2026-08-06 implementation status
@@ -136,7 +135,6 @@ This file is automatically updated every hour by GitHub Actions.
 ## migtools
 
 - [![PR #198](https://img.shields.io/badge/PR%20%23198-ready-green)](https://github.com/migtools/udistribution/pull/198) **migtools/udistribution** → `main` - ci: fail on unformatted Go instead of pushing a format commit
-- [![PR #245](https://img.shields.io/badge/PR%20%23245-ready-green)](https://github.com/migtools/kubevirt-datamover-controller/pull/245) **migtools/kubevirt-datamover-controller** → `oadp-dev` - fix: stop gate hot loop, avoid priority-queue starvation, scope cache (part of #244)
 - [![PR #53](https://img.shields.io/badge/PR%20%2353-ready-green)](https://github.com/migtools/filebrowser/pull/53) **migtools/filebrowser** → `oadp-dev` - oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)
 - [![PR #66](https://img.shields.io/badge/PR%20%2366-ready-green)](https://github.com/migtools/kopia/pull/66) **migtools/kopia** → `oadp-dev` - oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)
 - [![PR #250](https://img.shields.io/badge/PR%20%23250-waiting--merge-blue)](https://github.com/migtools/kubevirt-datamover-controller/pull/250) **migtools/kubevirt-datamover-controller** → `oadp-dev` - Group Go security updates in Dependabot
@@ -155,6 +153,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #66](https://img.shields.io/badge/PR%20%2366-stale-yellow)](https://github.com/migtools/labs/pull/66) **migtools/labs** → `master` - reword aws plugin use for s3url
 - [![PR #202](https://img.shields.io/badge/PR%20%23202-failing--ci-red)](https://github.com/migtools/udistribution/pull/202) **migtools/udistribution** → `main` - oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)
 - [![PR #48](https://img.shields.io/badge/PR%20%2348-failing--ci-red)](https://github.com/migtools/oadp-vmdp/pull/48) **migtools/oadp-vmdp** → `oadp-dev` - oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)
+- [![PR #245](https://img.shields.io/badge/PR%20%23245-needs--attention-orange)](https://github.com/migtools/kubevirt-datamover-controller/pull/245) **migtools/kubevirt-datamover-controller** → `oadp-dev` - fix: stop gate hot loop, avoid priority-queue starvation, scope cache (part of #244)
 
 ## oadp-rebase
 
