@@ -1,7 +1,7 @@
 # Activity Log
 
-> **Period:** 2026-09-17 — 2026-12-16
-> **Generated:** 2026-12-16 23:08:06 UTC
+> **Period:** 2026-09-18 — 2026-12-17
+> **Generated:** 2026-12-17 00:24:10 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 83 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 95 |
+| Issues Closed | 93 |
 
 ---
 
@@ -300,6 +300,9 @@
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-gcp/pull/175) — openshift/velero-plugin-for-gcp
 
 **migtools** (19)
+- [#288 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/migtools/oadp-cli/pull/288) — migtools/oadp-cli
+- [#77 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-plugin/pull/77) — migtools/kubevirt-datamover-plugin
+- [#50 chore(deps-dev): bump vite from 8.0.16 to 8.1.6 in /frontend](https://github.com/migtools/filebrowser/pull/50) — migtools/filebrowser
 - [#267 Only reconcile DataUploads/DataDownloads in the OADP namespace](https://github.com/migtools/kubevirt-datamover-controller/pull/267) — migtools/kubevirt-datamover-controller
 - [#291 Bump github.com/go-openapi/swag/yamlutils from 0.25.5 to 0.27.1](https://github.com/migtools/oadp-cli/pull/291) — migtools/oadp-cli
 - [#80 Migrate to the velero-io module path](https://github.com/migtools/kubevirt-datamover-plugin/pull/80) — migtools/kubevirt-datamover-plugin
@@ -308,8 +311,6 @@
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 - [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
-- [#238 build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.40.0 to 1.45.0](https://github.com/migtools/kubevirt-datamover-controller/pull/238) — migtools/kubevirt-datamover-controller
-- [#239 build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.40.0 to 1.45.0](https://github.com/migtools/kubevirt-datamover-controller/pull/239) — migtools/kubevirt-datamover-controller
 - [#261 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-controller/pull/261) — migtools/kubevirt-datamover-controller
 - [#68 fix(deps): Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/68) — migtools/kopia
 - [#49 Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6](https://github.com/migtools/oadp-vmdp/pull/49) — migtools/oadp-vmdp
@@ -318,7 +319,6 @@
 - [#56 chore(deps): bump vue-i18n from 11.4.14 to 11.4.22 in /frontend](https://github.com/migtools/filebrowser/pull/56) — migtools/filebrowser
 - [#55 chore(deps): bump dompurify from 3.4.12 to 3.5.0 in /frontend](https://github.com/migtools/filebrowser/pull/55) — migtools/filebrowser
 - [#51 chore(deps): bump dompurify from 3.4.12 to 3.4.17 in /frontend](https://github.com/migtools/filebrowser/pull/51) — migtools/filebrowser
-- [#289 Merge https://github.com/migtools/oadp-cli:oadp-1.5 (5e73459) into oadp-1.5](https://github.com/migtools/oadp-cli/pull/289) — migtools/oadp-cli
 
 **Other** (2)
 - [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay
@@ -432,9 +432,9 @@
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
 - [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
-## Issues Closed (95)
+## Issues Closed (93)
 
-**velero-io** (24)
+**velero-io** (22)
 - [#10738 Deleting a backup marked Failed after a Velero restart doesn't clean up its CSI VolumeSnapshots in workload namespaces](https://github.com/velero-io/velero/issues/10738) — velero-io/velero
 - [#10299 Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag](https://github.com/velero-io/velero/issues/10299) — velero-io/velero
 - [#10544 CRD schema check: self-resolution for `strict` mode failures (`/readyz` instead of crash-loop)](https://github.com/velero-io/velero/issues/10544) — velero-io/velero
@@ -457,10 +457,9 @@
 - [#9645 backup-finalizer: do not set backup phase to Completed in-memory before PutBackupMetadata succeeds](https://github.com/velero-io/velero/issues/9645) — velero-io/velero
 - [#7492 ResourcePolicy-based namespace selection by label](https://github.com/velero-io/velero/issues/7492) — velero-io/velero
 - [#10545 CRD schema check: make `warn` mode non-blocking and bound `strict` mode with a shared timeout](https://github.com/velero-io/velero/issues/10545) — velero-io/velero
-- [#8363 VolumePolicies filter volumes to snapshot by volume name](https://github.com/velero-io/velero/issues/8363) — velero-io/velero
-- [#9771 Design: ResourcePolicy-based namespace selection by label](https://github.com/velero-io/velero/issues/9771) — velero-io/velero
 
 **openshift** (9)
+- [#445 Add backup/restore support for Shipwright Build resources (S2I successor)](https://github.com/openshift/openshift-velero-plugin/issues/445) — openshift/openshift-velero-plugin
 - [#10590 GCP CAPI: bootstrap in master instance group causes worker ignition failure via ILB pinning](https://github.com/openshift/installer/issues/10590) — openshift/installer
 - [#2249 Makefile container tool check only verifies binary exists, not runtime readiness](https://github.com/openshift/oadp-operator/issues/2249) — openshift/oadp-operator
 - [#2481 KubeVirt datamover controller: hardcoded 128Mi/500m resources and 1s probes too small at scale; not configurable via DPA](https://github.com/openshift/oadp-operator/issues/2481) — openshift/oadp-operator
@@ -469,7 +468,6 @@
 - [#259 Cherrypicks missing for https://github.com/openshift/enhancements/pull/1945 related PRs to oadp-1.6](https://github.com/openshift/hypershift-oadp-plugin/issues/259) — openshift/hypershift-oadp-plugin
 - [#258 No HostedControlPlane found: unexpected behavior during HostedControlPlane backup](https://github.com/openshift/hypershift-oadp-plugin/issues/258) — openshift/hypershift-oadp-plugin
 - [#597 Testing Operators Built With The Operator SDK and Deployed Through OLM](https://github.com/openshift/ci-docs/issues/597) — openshift/ci-docs
-- [#448 Feature request: detect/reconcile SCC UID/GID-range mismatch on Namespace restore](https://github.com/openshift/openshift-velero-plugin/issues/448) — openshift/openshift-velero-plugin
 
 **Other** (62)
 - [#90071 Model reimplements ad-hoc polling scripts instead of using an available, more specific installed skill](https://github.com/anthropics/claude-code/issues/90071) — anthropics/claude-code

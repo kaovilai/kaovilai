@@ -1,15 +1,15 @@
 {
   "period": {
-    "start": "2026-09-17",
-    "end": "2026-12-16"
+    "start": "2026-09-18",
+    "end": "2026-12-17"
   },
-  "generatedAt": "2026-12-16T23:08:06Z",
+  "generatedAt": "2026-12-17T00:24:10Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 83,
     "issuesCommented": 100,
-    "issuesClosed": 95
+    "issuesClosed": 93
   },
   "prsMerged": [
     {
@@ -1817,6 +1817,33 @@
   ],
   "prsReviewed": [
     {
+      "number": 288,
+      "repo": "migtools/oadp-cli",
+      "org": "migtools",
+      "title": "Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder",
+      "url": "https://github.com/migtools/oadp-cli/pull/288",
+      "date": "2026-12-16T23:57:59Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 77,
+      "repo": "migtools/kubevirt-datamover-plugin",
+      "org": "migtools",
+      "title": "build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0",
+      "url": "https://github.com/migtools/kubevirt-datamover-plugin/pull/77",
+      "date": "2026-12-16T23:57:50Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
+      "number": 50,
+      "repo": "migtools/filebrowser",
+      "org": "migtools",
+      "title": "chore(deps-dev): bump vite from 8.0.16 to 8.1.6 in /frontend",
+      "url": "https://github.com/migtools/filebrowser/pull/50",
+      "date": "2026-12-16T23:22:40Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 521,
       "repo": "openshift/openshift-velero-plugin",
       "org": "openshift",
@@ -2204,24 +2231,6 @@
       "workstream": "Velero"
     },
     {
-      "number": 238,
-      "repo": "migtools/kubevirt-datamover-controller",
-      "org": "migtools",
-      "title": "build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.40.0 to 1.45.0",
-      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/238",
-      "date": "2026-12-08T23:38:21Z",
-      "workstream": "KubeVirt Data Mover"
-    },
-    {
-      "number": 239,
-      "repo": "migtools/kubevirt-datamover-controller",
-      "org": "migtools",
-      "title": "build(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.40.0 to 1.45.0",
-      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/239",
-      "date": "2026-12-08T23:38:19Z",
-      "workstream": "KubeVirt Data Mover"
-    },
-    {
       "number": 261,
       "repo": "migtools/kubevirt-datamover-controller",
       "org": "migtools",
@@ -2553,15 +2562,6 @@
       "url": "https://github.com/velero-io/velero/pull/10817",
       "date": "2026-11-25T20:59:29Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 289,
-      "repo": "migtools/oadp-cli",
-      "org": "migtools",
-      "title": "Merge https://github.com/migtools/oadp-cli:oadp-1.5 (5e73459) into oadp-1.5",
-      "url": "https://github.com/migtools/oadp-cli/pull/289",
-      "date": "2026-11-25T20:04:42Z",
-      "workstream": "OADP"
     }
   ],
   "issuesCommented": [
@@ -3468,6 +3468,15 @@
   ],
   "issuesClosed": [
     {
+      "number": 445,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Add backup/restore support for Shipwright Build resources (S2I successor)",
+      "url": "https://github.com/openshift/openshift-velero-plugin/issues/445",
+      "date": "2026-12-17T00:03:49Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 90071,
       "repo": "anthropics/claude-code",
       "org": "anthropics",
@@ -4293,33 +4302,6 @@
       "title": "CRD schema check: make `warn` mode non-blocking and bound `strict` mode with a shared timeout",
       "url": "https://github.com/velero-io/velero/issues/10545",
       "date": "2026-09-21T22:20:07Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 448,
-      "repo": "openshift/openshift-velero-plugin",
-      "org": "openshift",
-      "title": "Feature request: detect/reconcile SCC UID/GID-range mismatch on Namespace restore",
-      "url": "https://github.com/openshift/openshift-velero-plugin/issues/448",
-      "date": "2026-09-17T19:49:16Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 8363,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "VolumePolicies filter volumes to snapshot by volume name",
-      "url": "https://github.com/velero-io/velero/issues/8363",
-      "date": "2026-09-17T08:51:52Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 9771,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Design: ResourcePolicy-based namespace selection by label",
-      "url": "https://github.com/velero-io/velero/issues/9771",
-      "date": "2026-09-17T02:44:48Z",
       "workstream": "Velero"
     }
   ]
