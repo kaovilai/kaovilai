@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:08:00Z",
+  "updatedAt": "2026-12-17T22:07:33Z",
   "prs": [
     {
       "number": 5,
@@ -10478,10 +10478,11 @@
       ],
       "isDraft": false,
       "labels": [
+        "ok-to-test",
         "approved",
         "lgtm"
       ],
-      "updatedAt": "2026-12-17T09:16:01Z",
+      "updatedAt": "2026-12-17T21:41:53Z",
       "workstream": "Velero",
       "ciChecks": [
         {
@@ -13890,7 +13891,7 @@
       "assignees": [],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-12-17T06:39:42Z",
+      "updatedAt": "2026-12-17T22:05:26Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -15405,7 +15406,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-17T21:08:00Z",
+    "updatedAt": "2026-12-17T22:07:33Z",
     "needsReview": [
       {
         "number": 68,
@@ -15753,37 +15754,6 @@
         "updatedAt": "2026-08-03T14:39:22Z"
       },
       {
-        "number": 80150,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
-        "url": "https://github.com/openshift/release/pull/80150",
-        "targetBranch": "main",
-        "author": "Prucek",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved",
-          "rehearsals-ack"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "pruan-rht",
-          "smg247"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 128,
-        "updatedAt": "2026-08-11T20:28:19Z"
-      },
-      {
         "number": 35,
         "repo": "HASHCUT69/Blend-n-Run",
         "org": "HASHCUT69",
@@ -15973,7 +15943,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16271,7 +16241,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 41,
+        "waitingDays": 42,
         "updatedAt": "2026-11-05T21:23:40Z"
       },
       {
@@ -18606,6 +18576,39 @@
         "updatedAt": "2026-12-15T02:33:52Z"
       },
       {
+        "number": 175,
+        "repo": "openshift/oadp-must-gather",
+        "org": "openshift",
+        "title": "Add AGENTS.md and AI tool configs for agentic development readiness",
+        "url": "https://github.com/openshift/oadp-must-gather/pull/175",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "approved",
+          "lifecycle/stale",
+          "lgtm"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": true,
+        "hasProwApproval": true,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "mpryc",
+          "PrasadJoshi12"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 1,
+        "updatedAt": "2026-12-16T21:33:17Z"
+      },
+      {
         "number": 2502,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -18638,39 +18641,6 @@
         "updatedAt": "2026-12-16T09:36:41Z"
       },
       {
-        "number": 175,
-        "repo": "openshift/oadp-must-gather",
-        "org": "openshift",
-        "title": "Add AGENTS.md and AI tool configs for agentic development readiness",
-        "url": "https://github.com/openshift/oadp-must-gather/pull/175",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "approved",
-          "lifecycle/stale",
-          "lgtm"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "mpryc",
-          "PrasadJoshi12"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-16T21:33:17Z"
-      },
-      {
         "number": 201,
         "repo": "openshift/velero-plugin-for-microsoft-azure",
         "org": "openshift",
@@ -18683,6 +18653,7 @@
           "akarol"
         ],
         "labels": [
+          "ok-to-test",
           "approved",
           "lgtm"
         ],
@@ -18691,15 +18662,13 @@
         "hasProwApproval": true,
         "hasGithubApproval": true,
         "reviewDecision": "APPROVED",
-        "approvalCount": 1,
+        "approvalCount": 2,
         "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai"
-        ],
+        "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
         "waitingDays": 0,
-        "updatedAt": "2026-12-17T09:16:01Z"
+        "updatedAt": "2026-12-17T21:41:53Z"
       }
     ]
   }
