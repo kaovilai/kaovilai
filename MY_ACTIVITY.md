@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-18 — 2026-12-17
-> **Generated:** 2026-12-17 19:07:19 UTC
+> **Generated:** 2026-12-17 20:08:27 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 83 |
+| PRs Reviewed | 84 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 94 |
 
@@ -231,7 +231,7 @@
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 - [#60 feat(build): sizeable builder VMs — RAM/CPU knobs for big + multi-arch builds](https://github.com/kaovilai/podm/pull/60) — kaovilai/podm
 - [#16 [fork-sync] reconciled rebase onto upstream/main](https://github.com/kaovilai/context-mode/pull/16) — kaovilai/context-mode
-## PRs Reviewed (83)
+## PRs Reviewed (84)
 
 **velero-io** (40)
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
@@ -299,7 +299,8 @@
 - [#69 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/restic/pull/69) — openshift/restic
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-gcp/pull/175) — openshift/velero-plugin-for-gcp
 
-**migtools** (19)
+**migtools** (20)
+- [#54 fix(deps): bump otel to v1.47.0 for GO-2026-6974](https://github.com/migtools/oadp-vmdp/pull/54) — migtools/oadp-vmdp
 - [#288 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/migtools/oadp-cli/pull/288) — migtools/oadp-cli
 - [#77 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-plugin/pull/77) — migtools/kubevirt-datamover-plugin
 - [#50 chore(deps-dev): bump vite from 8.0.16 to 8.1.6 in /frontend](https://github.com/migtools/filebrowser/pull/50) — migtools/filebrowser
