@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:07:33Z",
+  "updatedAt": "2026-12-17T23:04:15Z",
   "prs": [
     {
       "number": 5,
@@ -10232,6 +10232,82 @@
       ]
     },
     {
+      "number": 2579,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "Add volumeattributesclasses to restore resource priorities",
+      "url": "https://github.com/openshift/oadp-operator/pull/2579",
+      "targetBranch": "oadp-dev",
+      "status": "waiting-merge",
+      "milestone": null,
+      "author": "redhat-chai-bot",
+      "isCopilotAuthored": false,
+      "assignees": [
+        "kaovilai"
+      ],
+      "isDraft": false,
+      "labels": [
+        "approved",
+        "lgtm"
+      ],
+      "updatedAt": "2026-12-17T22:44:15Z",
+      "workstream": "OADP",
+      "ciChecks": [
+        {
+          "name": "ci/prow/5.1-e2e-test-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/5.1-e2e-test-cli-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/5.2-e2e-test-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/5.2-e2e-test-cli-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/pipeline-gate",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.1-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.1-images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/ci-bundle-oadp-operator-bundle",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/unit-test",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
       "number": 509,
       "repo": "openshift/openshift-velero-plugin",
       "org": "openshift",
@@ -11747,14 +11823,17 @@
       "milestone": null,
       "author": "Joeavaikath",
       "isCopilotAuthored": false,
-      "assignees": [],
+      "assignees": [
+        "kaovilai"
+      ],
       "isDraft": false,
       "labels": [
         "do-not-merge/hold",
         "needs-rebase",
-        "approved"
+        "approved",
+        "lgtm"
       ],
-      "updatedAt": "2026-12-17T19:03:52Z",
+      "updatedAt": "2026-12-17T22:52:52Z",
       "workstream": "OADP",
       "ciChecks": [
         {
@@ -11803,6 +11882,10 @@
         },
         {
           "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/pipeline-gate",
           "conclusion": "SUCCESS"
         }
       ]
@@ -13891,11 +13974,94 @@
       "assignees": [],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-12-17T22:05:26Z",
+      "updatedAt": "2026-12-17T22:24:47Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
           "name": "GitGuardian Security Checks",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 672,
+      "repo": "kaovilai/dotfiles",
+      "org": "kaovilai",
+      "title": "499 for client disconnects; claude-tier alias defaults",
+      "url": "https://github.com/kaovilai/dotfiles/pull/672",
+      "targetBranch": "main",
+      "status": "ci-pending",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [],
+      "updatedAt": "2026-12-17T23:01:22Z",
+      "workstream": "Uncategorized",
+      "ciChecks": [
+        {
+          "name": "validate-shell-files",
+          "conclusion": "CANCELLED"
+        },
+        {
+          "name": "review",
+          "conclusion": ""
+        },
+        {
+          "name": "Analyze (go)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "test (stable, scripts/hosted-only-go)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "validate-shell-files",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "Analyze (python)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "test (stable, scripts/claude-provider-go)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "Analyze (javascript)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "test (1.21, scripts/hosted-only-go)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "test (1.21, scripts/claude-provider-go)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "verify (fedora)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "verify (fedora)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "verify (macos)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "verify (macos)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeQL",
           "conclusion": "SUCCESS"
         }
       ]
@@ -15406,7 +15572,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-17T22:07:33Z",
+    "updatedAt": "2026-12-17T23:04:15Z",
     "needsReview": [
       {
         "number": 68,
@@ -15754,6 +15920,37 @@
         "updatedAt": "2026-08-03T14:39:22Z"
       },
       {
+        "number": 80150,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
+        "url": "https://github.com/openshift/release/pull/80150",
+        "targetBranch": "main",
+        "author": "Prucek",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "do-not-merge/hold",
+          "approved",
+          "rehearsals-ack"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "pruan-rht",
+          "smg247"
+        ],
+        "group": "needsReview",
+        "reason": "hold",
+        "waitingDays": 128,
+        "updatedAt": "2026-08-11T20:28:19Z"
+      },
+      {
         "number": 35,
         "repo": "HASHCUT69/Blend-n-Run",
         "org": "HASHCUT69",
@@ -15943,7 +16140,7 @@
         "labels": [
           "approved"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17427,6 +17624,36 @@
         "updatedAt": "2026-12-12T03:35:50Z"
       },
       {
+        "number": 2577,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "OADP-9189: Support hostAliases in DPA podConfig",
+        "url": "https://github.com/openshift/oadp-operator/pull/2577",
+        "targetBranch": "oadp-dev",
+        "author": "shubham-pampattiwar",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "jira/valid-reference"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 1,
+        "updatedAt": "2026-12-16T22:19:52Z"
+      },
+      {
         "number": 468,
         "repo": "kubevirt/kubevirt-velero-plugin",
         "org": "kubevirt",
@@ -17483,36 +17710,6 @@
         "reason": "awaitingReview",
         "waitingDays": 0,
         "updatedAt": "2026-12-17T17:12:01Z"
-      },
-      {
-        "number": 2577,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "OADP-9189: Support hostAliases in DPA podConfig",
-        "url": "https://github.com/openshift/oadp-operator/pull/2577",
-        "targetBranch": "oadp-dev",
-        "author": "shubham-pampattiwar",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved",
-          "jira/valid-reference"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-16T22:19:52Z"
       },
       {
         "number": 2254,
@@ -18639,6 +18836,38 @@
         "reason": "pendingMerge",
         "waitingDays": 1,
         "updatedAt": "2026-12-16T09:36:41Z"
+      },
+      {
+        "number": 2579,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "Add volumeattributesclasses to restore resource priorities",
+        "url": "https://github.com/openshift/oadp-operator/pull/2579",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "approved",
+          "lgtm"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": true,
+        "hasProwApproval": true,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "Joeavaikath",
+          "shubham-pampattiwar"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-17T22:44:15Z"
       },
       {
         "number": 201,
