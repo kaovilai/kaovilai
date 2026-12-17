@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:21:34Z",
+  "generatedAt": "2026-12-17T03:20:37Z",
   "items": [
     {
       "number": 978,
@@ -30578,6 +30578,19 @@
       "workstream": "OADP"
     },
     {
+      "number": 445,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Add backup/restore support for Shipwright Build resources (S2I successor)",
+      "url": "https://github.com/openshift/openshift-velero-plugin/issues/445",
+      "type": "issue",
+      "state": "closed",
+      "createdAt": "2026-07-17T17:03:03Z",
+      "closedAt": "2026-12-17T00:03:49Z",
+      "updatedAt": "2026-12-17T00:03:58Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10034,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -33850,7 +33863,7 @@
       "state": "closed",
       "createdAt": "2026-08-27T10:55:33Z",
       "closedAt": "2026-10-29T10:13:03Z",
-      "updatedAt": "2026-10-29T10:13:03Z",
+      "updatedAt": "2026-12-16T14:15:16Z",
       "workstream": "Uncategorized"
     },
     {
@@ -34047,6 +34060,19 @@
       "closedAt": "2026-09-17T22:04:12Z",
       "updatedAt": "2026-09-17T22:04:12Z",
       "workstream": "Uncategorized"
+    },
+    {
+      "number": 10445,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Discuss: criteria for what gets backported into a patch release",
+      "url": "https://github.com/velero-io/velero/issues/10445",
+      "type": "issue",
+      "state": "closed",
+      "createdAt": "2026-08-29T17:06:45Z",
+      "closedAt": "2026-12-17T01:35:37Z",
+      "updatedAt": "2026-12-17T01:35:37Z",
+      "workstream": "Velero"
     },
     {
       "number": 4552,
@@ -36298,6 +36324,45 @@
       "workstream": "Uncategorized"
     },
     {
+      "number": 504,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "NO-JIRA: Group Go security updates in Dependabot",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/504",
+      "type": "pr",
+      "state": "merged",
+      "createdAt": "2026-10-23T22:23:24Z",
+      "closedAt": "2026-12-16T22:41:33Z",
+      "updatedAt": "2026-12-16T22:41:33Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 250,
+      "repo": "migtools/kubevirt-datamover-controller",
+      "org": "migtools",
+      "title": "Group Go security updates in Dependabot",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/250",
+      "type": "pr",
+      "state": "merged",
+      "createdAt": "2026-10-23T22:23:29Z",
+      "closedAt": "2026-12-17T01:19:35Z",
+      "updatedAt": "2026-12-17T01:19:35Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
+      "number": 287,
+      "repo": "migtools/oadp-cli",
+      "org": "migtools",
+      "title": "Group Go security updates in Dependabot",
+      "url": "https://github.com/migtools/oadp-cli/pull/287",
+      "type": "pr",
+      "state": "merged",
+      "createdAt": "2026-10-23T22:23:35Z",
+      "closedAt": "2026-12-16T19:48:15Z",
+      "updatedAt": "2026-12-16T19:48:15Z",
+      "workstream": "OADP"
+    },
+    {
       "number": 10689,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -36532,6 +36597,19 @@
       "workstream": "Velero"
     },
     {
+      "number": 10710,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Clean up CSI VolumeSnapshots of failed backups outside the Velero namespace",
+      "url": "https://github.com/velero-io/velero/pull/10710",
+      "type": "pr",
+      "state": "merged",
+      "createdAt": "2026-10-25T00:46:44Z",
+      "closedAt": "2026-12-16T09:50:16Z",
+      "updatedAt": "2026-12-16T20:00:48Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10711,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -36711,6 +36789,19 @@
       "createdAt": "2026-10-25T07:37:27Z",
       "closedAt": "2026-10-28T01:17:46Z",
       "updatedAt": "2026-10-28T01:17:46Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10738,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Deleting a backup marked Failed after a Velero restart doesn't clean up its CSI VolumeSnapshots in workload namespaces",
+      "url": "https://github.com/velero-io/velero/issues/10738",
+      "type": "issue",
+      "state": "closed",
+      "createdAt": "2026-10-26T14:57:36Z",
+      "closedAt": "2026-12-16T09:50:17Z",
+      "updatedAt": "2026-12-16T09:50:17Z",
       "workstream": "Velero"
     },
     {
@@ -40923,6 +41014,19 @@
       "createdAt": "2026-12-14T22:14:40Z",
       "closedAt": "2026-12-14T22:40:50Z",
       "updatedAt": "2026-12-14T22:40:50Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 671,
+      "repo": "kaovilai/dotfiles",
+      "org": "kaovilai",
+      "title": "Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot",
+      "url": "https://github.com/kaovilai/dotfiles/pull/671",
+      "type": "pr",
+      "state": "merged",
+      "createdAt": "2026-12-14T23:45:25Z",
+      "closedAt": "2026-12-16T16:19:02Z",
+      "updatedAt": "2026-12-16T16:19:02Z",
       "workstream": "Uncategorized"
     }
   ]
