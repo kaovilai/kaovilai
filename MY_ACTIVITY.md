@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-18 — 2026-12-17
-> **Generated:** 2026-12-17 18:08:41 UTC
+> **Generated:** 2026-12-17 19:07:19 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -276,6 +276,7 @@
 - [#10817 Treat omitted backup hook on-error as Fail](https://github.com/velero-io/velero/pull/10817) — velero-io/velero
 
 **openshift** (22)
+- [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
 - [#521 Bump the go-dependencies group with 6 updates](https://github.com/openshift/openshift-velero-plugin/pull/521) — openshift/openshift-velero-plugin
 - [#187 Migrate to the velero-io module path](https://github.com/openshift/oadp-must-gather/pull/187) — openshift/oadp-must-gather
 - [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
@@ -293,7 +294,6 @@
 - [#183 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-gcp/pull/183) — openshift/velero-plugin-for-gcp
 - [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
-- [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
 - [#96 Skip Auto Request Review on openshift fork](https://github.com/openshift/velero-plugin-for-csi/pull/96) — openshift/velero-plugin-for-csi
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175) — openshift/velero-plugin-for-microsoft-azure
 - [#69 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/restic/pull/69) — openshift/restic
