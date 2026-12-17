@@ -3,11 +3,11 @@
     "start": "2026-09-18",
     "end": "2026-12-17"
   },
-  "generatedAt": "2026-12-17T21:07:03Z",
+  "generatedAt": "2026-12-17T22:06:52Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 84,
+    "prsReviewed": 86,
     "issuesCommented": 100,
     "issuesClosed": 94
   },
@@ -1817,13 +1817,31 @@
   ],
   "prsReviewed": [
     {
-      "number": 274,
-      "repo": "migtools/kubevirt-datamover-controller",
+      "number": 120,
+      "repo": "migtools/kubevirt-velero-plugin",
       "org": "migtools",
-      "title": "[oadp-1.7] Only reconcile DataUploads/DataDownloads in the OADP namespace",
-      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/274",
-      "date": "2026-12-17T21:03:46Z",
-      "workstream": "KubeVirt Data Mover"
+      "title": "Merge https://github.com/kubevirt/kubevirt-velero-plugin/tree/v0.9.1 (6d1f840) into oadp-1.6",
+      "url": "https://github.com/migtools/kubevirt-velero-plugin/pull/120",
+      "date": "2026-12-17T21:46:34Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 201,
+      "repo": "openshift/velero-plugin-for-microsoft-azure",
+      "org": "openshift",
+      "title": "Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201",
+      "date": "2026-12-17T21:41:53Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 52,
+      "repo": "migtools/oadp-vmdp",
+      "org": "migtools",
+      "title": "fix(deps): Fix 5 CVEs",
+      "url": "https://github.com/migtools/oadp-vmdp/pull/52",
+      "date": "2026-12-17T21:35:19Z",
+      "workstream": "OADP"
     },
     {
       "number": 54,
@@ -1831,8 +1849,17 @@
       "org": "migtools",
       "title": "fix(deps): bump otel to v1.47.0 for GO-2026-6974",
       "url": "https://github.com/migtools/oadp-vmdp/pull/54",
-      "date": "2026-12-17T19:39:03Z",
+      "date": "2026-12-17T21:32:20Z",
       "workstream": "OADP"
+    },
+    {
+      "number": 274,
+      "repo": "migtools/kubevirt-datamover-controller",
+      "org": "migtools",
+      "title": "[oadp-1.7] Only reconcile DataUploads/DataDownloads in the OADP namespace",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/274",
+      "date": "2026-12-17T21:03:46Z",
+      "workstream": "KubeVirt Data Mover"
     },
     {
       "number": 2488,
@@ -2561,15 +2588,6 @@
       "title": "[release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.160 to 0.0.162",
       "url": "https://github.com/velero-io/velero/pull/10906",
       "date": "2026-11-28T19:13:09Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10917,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[1.19] Issue 10912: retry of retrieving data mover CR before it reaches to InProgress- #10914",
-      "url": "https://github.com/velero-io/velero/pull/10917",
-      "date": "2026-11-26T14:03:38Z",
       "workstream": "Velero"
     }
   ],
