@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-18 — 2026-12-17
-> **Generated:** 2026-12-17 06:16:41 UTC
+> **Generated:** 2026-12-17 12:10:47 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,9 +234,9 @@
 ## PRs Reviewed (83)
 
 **velero-io** (40)
+- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#10994 [Backport release-1.19] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10994) — velero-io/velero
-- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10992 Fix NewBackupDeletionReconciler call in backup deletion test](https://github.com/velero-io/velero/pull/10992) — velero-io/velero
 - [#346 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346) — velero-io/velero-plugin-for-microsoft-azure
 - [#10667 Issue #10648: Retry transient errors when starting a backup or restore](https://github.com/velero-io/velero/pull/10667) — velero-io/velero
