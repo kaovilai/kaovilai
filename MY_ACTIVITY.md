@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-19 — 2026-12-18
-> **Generated:** 2026-12-18 21:06:47 UTC
+> **Generated:** 2026-12-18 22:06:49 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,7 @@
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 ## PRs Reviewed (86)
 
-**velero-io** (33)
+**velero-io** (32)
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
@@ -266,7 +266,6 @@
 - [#10923 Add OpenContainer source label to Dockerfiles](https://github.com/velero-io/velero/pull/10923) — velero-io/velero
 - [#10900 [Backport release-1.19] Fix VGS backup failure when backup name exceeds 63 characters](https://github.com/velero-io/velero/pull/10900) — velero-io/velero
 - [#10898 Fix schedule overlap checks for queued backups](https://github.com/velero-io/velero/pull/10898) — velero-io/velero
-- [#10911 docs: fix two section links in the restore reference](https://github.com/velero-io/velero/pull/10911) — velero-io/velero
 
 **openshift** (25)
 - [#2580 add konflux.Dockerfile to oadp-dev for future branch cuts](https://github.com/openshift/oadp-operator/pull/2580) — openshift/oadp-operator
@@ -295,7 +294,8 @@
 - [#96 Skip Auto Request Review on openshift fork](https://github.com/openshift/velero-plugin-for-csi/pull/96) — openshift/velero-plugin-for-csi
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175) — openshift/velero-plugin-for-microsoft-azure
 
-**migtools** (26)
+**migtools** (27)
+- [#405 Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/405) — migtools/oadp-non-admin
 - [#123 add konflux.Dockerfile for ART builds](https://github.com/migtools/kubevirt-velero-plugin/pull/123) — migtools/kubevirt-velero-plugin
 - [#122 add konflux.Dockerfile to main for future branch cuts](https://github.com/migtools/kubevirt-velero-plugin/pull/122) — migtools/kubevirt-velero-plugin
 - [#52 fix(deps): Fix 5 CVEs](https://github.com/migtools/oadp-vmdp/pull/52) — migtools/oadp-vmdp
