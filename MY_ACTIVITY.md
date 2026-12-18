@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-19 — 2026-12-18
-> **Generated:** 2026-12-18 00:25:09 UTC
+> **Generated:** 2026-12-18 06:16:37 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -272,8 +272,8 @@
 - [#10907 build(deps): bump the github-actions group across 1 directory with 4 updates](https://github.com/velero-io/velero/pull/10907) — velero-io/velero
 
 **openshift** (24)
-- [#2579 Add volumeattributesclasses to restore resource priorities](https://github.com/openshift/oadp-operator/pull/2579) — openshift/oadp-operator
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
+- [#2579 Add volumeattributesclasses to restore resource priorities](https://github.com/openshift/oadp-operator/pull/2579) — openshift/oadp-operator
 - [#201 Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201) — openshift/velero-plugin-for-microsoft-azure
 - [#521 Bump the go-dependencies group with 6 updates](https://github.com/openshift/openshift-velero-plugin/pull/521) — openshift/openshift-velero-plugin
 - [#187 Migrate to the velero-io module path](https://github.com/openshift/oadp-must-gather/pull/187) — openshift/oadp-must-gather
@@ -298,6 +298,7 @@
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-gcp/pull/175) — openshift/velero-plugin-for-gcp
 
 **migtools** (23)
+- [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
 - [#261 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-controller/pull/261) — migtools/kubevirt-datamover-controller
 - [#52 fix(deps): Fix 5 CVEs](https://github.com/migtools/oadp-vmdp/pull/52) — migtools/oadp-vmdp
 - [#120 Merge https://github.com/kubevirt/kubevirt-velero-plugin/tree/v0.9.1 (6d1f840) into oadp-1.6](https://github.com/migtools/kubevirt-velero-plugin/pull/120) — migtools/kubevirt-velero-plugin
@@ -313,7 +314,6 @@
 - [#266 OADP-9072 Updated the go version to 1.27](https://github.com/migtools/kubevirt-datamover-controller/pull/266) — migtools/kubevirt-datamover-controller
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 - [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
-- [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
 - [#68 fix(deps): Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/68) — migtools/kopia
 - [#49 Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6](https://github.com/migtools/oadp-vmdp/pull/49) — migtools/oadp-vmdp
 - [#69 Merge https://github.com/project-velero/kopia:v0.22.3-velero-patch (d946b1e) into oadp-1.6](https://github.com/migtools/kopia/pull/69) — migtools/kopia
@@ -328,6 +328,7 @@
 ## Issues/PRs Commented On (100)
 
 **velero-io** (47)
+- [#9260 Add CRD version compatibility validation during server startup](https://github.com/velero-io/velero/issues/9260) — velero-io/velero
 - [#10646 Consider enrolling Velero in Anthropic OSS Scanner](https://github.com/velero-io/velero/issues/10646) — velero-io/velero
 - [#8686 Avoid overwriting during backup to support object lock enabled buckets](https://github.com/velero-io/velero/issues/8686) — velero-io/velero
 - [#10483 [CSI][Async Backup] Progress() treats retryable VolumeSnapshotContent errors as terminal, failing backups the snapshot controller was about to retry](https://github.com/velero-io/velero/issues/10483) — velero-io/velero
@@ -338,7 +339,6 @@
 - [#8654 Velero backups failing due to blob missing from the repository](https://github.com/velero-io/velero/issues/8654) — velero-io/velero
 - [#10544 CRD schema check: self-resolution for `strict` mode failures (`/readyz` instead of crash-loop)](https://github.com/velero-io/velero/issues/10544) — velero-io/velero
 - [#10726 Repo maintenance reruns every 5 minutes after failures and runs against an Unavailable BSL](https://github.com/velero-io/velero/issues/10726) — velero-io/velero
-- [#9260 Add CRD version compatibility validation during server startup](https://github.com/velero-io/velero/issues/9260) — velero-io/velero
 - [#8434 Backups stuck Deleting because of "filename too long"](https://github.com/velero-io/velero/issues/8434) — velero-io/velero
 - [#9603 Backport/Cherry-pick GitHub action](https://github.com/velero-io/velero/issues/9603) — velero-io/velero
 - [#10871 Revisit default values for concurrent-backups and item-block-worker-count](https://github.com/velero-io/velero/issues/10871) — velero-io/velero
