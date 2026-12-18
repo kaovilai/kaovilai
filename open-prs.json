@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:07:55Z",
+  "updatedAt": "2026-12-18T21:07:37Z",
   "prs": [
     {
       "number": 5,
@@ -14744,96 +14744,7 @@
       "labels": [],
       "updatedAt": "2026-03-12T15:09:43Z",
       "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "check_docs_only",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "check_docs_only",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "check_docs_only",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "check_docs_only",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "check_docs_only",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "check_docs_only",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "docs",
-          "conclusion": "FAILURE"
-        },
-        {
-          "name": "goreleaser",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "e2e",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "e2e",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "integration",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "e2e",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "sanity",
-          "conclusion": "FAILURE"
-        },
-        {
-          "name": "images (operator-sdk)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "unit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "images (helm-operator)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "images (scorecard-test)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "image-scorecard-test-kuttl",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Header rules - operator-sdk",
-          "conclusion": "NEUTRAL"
-        },
-        {
-          "name": "Pages changed - operator-sdk",
-          "conclusion": "NEUTRAL"
-        },
-        {
-          "name": "Redirect rules - operator-sdk",
-          "conclusion": "NEUTRAL"
-        },
-        {
-          "name": "DCO",
-          "conclusion": "SUCCESS"
-        }
-      ]
+      "ciChecks": []
     },
     {
       "number": 68,
@@ -15523,7 +15434,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-18T19:07:55Z",
+    "updatedAt": "2026-12-18T21:07:37Z",
     "needsReview": [
       {
         "number": 68,
@@ -15728,7 +15639,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 191,
+        "waitingDays": 192,
         "updatedAt": "2026-06-09T20:45:40Z"
       },
       {
@@ -15798,7 +15709,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -15893,37 +15804,6 @@
         "reason": "awaitingReview",
         "waitingDays": 128,
         "updatedAt": "2026-08-12T04:09:10Z"
-      },
-      {
-        "number": 80150,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
-        "url": "https://github.com/openshift/release/pull/80150",
-        "targetBranch": "main",
-        "author": "Prucek",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved",
-          "rehearsals-ack"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "pruan-rht",
-          "smg247"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 128,
-        "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
         "number": 7941,
@@ -16075,7 +15955,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 108,
+        "waitingDays": 109,
         "updatedAt": "2026-08-31T20:24:39Z"
       },
       {
@@ -16104,7 +15984,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 98,
+        "waitingDays": 99,
         "updatedAt": "2026-09-10T20:07:54Z"
       },
       {
@@ -16282,7 +16162,7 @@
           "size/XL",
           "area/tide"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17189,6 +17069,35 @@
         "updatedAt": "2026-11-25T14:39:45Z"
       },
       {
+        "number": 193,
+        "repo": "openshift/velero-plugin-for-aws",
+        "org": "openshift",
+        "title": "Bump konflux.Dockerfile Go builder to 1.27",
+        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "redhat-chai-bot"
+        ],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 18,
+        "updatedAt": "2026-11-30T20:16:25Z"
+      },
+      {
         "number": 2379,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17217,35 +17126,6 @@
         "reason": "awaitingReview",
         "waitingDays": 17,
         "updatedAt": "2026-12-01T01:31:51Z"
-      },
-      {
-        "number": 193,
-        "repo": "openshift/velero-plugin-for-aws",
-        "org": "openshift",
-        "title": "Bump konflux.Dockerfile Go builder to 1.27",
-        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "redhat-chai-bot"
-        ],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 17,
-        "updatedAt": "2026-11-30T20:16:25Z"
       },
       {
         "number": 10918,
@@ -17542,7 +17422,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
@@ -17864,7 +17744,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 115,
+        "waitingDays": 116,
         "updatedAt": "2026-08-24T20:54:41Z"
       },
       {
@@ -17890,7 +17770,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 115,
+        "waitingDays": 116,
         "updatedAt": "2026-08-24T20:54:27Z"
       },
       {
@@ -17916,7 +17796,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 115,
+        "waitingDays": 116,
         "updatedAt": "2026-08-24T20:54:48Z"
       },
       {
@@ -17942,7 +17822,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 115,
+        "waitingDays": 116,
         "updatedAt": "2026-08-24T20:55:14Z"
       },
       {
