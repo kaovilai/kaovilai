@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-19 — 2026-12-18
-> **Generated:** 2026-12-18 13:08:04 UTC
+> **Generated:** 2026-12-18 14:08:16 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 85 |
+| PRs Reviewed | 86 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 94 |
 
@@ -231,7 +231,7 @@
 - [#214 ci(locks): let auto-fix push lock files; stop dependabot bumping generated locks](https://github.com/kaovilai/github-bot-command-palette/pull/214) — kaovilai/github-bot-command-palette
 - [#213 fix(picker): rehearse dropdown double-window race + collapsible sections w/ dynamic plugin relevance](https://github.com/kaovilai/github-bot-command-palette/pull/213) — kaovilai/github-bot-command-palette
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
-## PRs Reviewed (85)
+## PRs Reviewed (86)
 
 **velero-io** (35)
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
@@ -270,7 +270,8 @@
 - [#10844 Design: volume backup content exclusions](https://github.com/velero-io/velero/pull/10844) — velero-io/velero
 - [#10629 Fix ReadyToStart backup recovery after restart](https://github.com/velero-io/velero/pull/10629) — velero-io/velero
 
-**openshift** (25)
+**openshift** (26)
+- [#522 Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4](https://github.com/openshift/openshift-velero-plugin/pull/522) — openshift/openshift-velero-plugin
 - [#145 Fix 2 CVEs (CVE-2026-97044, CVE-2026-97047): bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/145) — openshift/velero-plugin-for-legacy-aws
 - [#201 Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201) — openshift/velero-plugin-for-microsoft-azure
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
