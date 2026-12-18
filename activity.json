@@ -3,7 +3,7 @@
     "start": "2026-09-19",
     "end": "2026-12-18"
   },
-  "generatedAt": "2026-12-18T15:07:46Z",
+  "generatedAt": "2026-12-18T16:09:30Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,12 +1817,39 @@
   ],
   "prsReviewed": [
     {
+      "number": 2580,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "add konflux.Dockerfile to oadp-dev for future branch cuts",
+      "url": "https://github.com/openshift/oadp-operator/pull/2580",
+      "date": "2026-12-18T15:58:09Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 122,
+      "repo": "migtools/kubevirt-velero-plugin",
+      "org": "migtools",
+      "title": "add konflux.Dockerfile to main for future branch cuts",
+      "url": "https://github.com/migtools/kubevirt-velero-plugin/pull/122",
+      "date": "2026-12-18T15:55:32Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 60,
+      "repo": "migtools/filebrowser",
+      "org": "migtools",
+      "title": "add konflux.Dockerfile for ART builds",
+      "url": "https://github.com/migtools/filebrowser/pull/60",
+      "date": "2026-12-18T15:53:19Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 522,
       "repo": "openshift/openshift-velero-plugin",
       "org": "openshift",
       "title": "Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4",
       "url": "https://github.com/openshift/openshift-velero-plugin/pull/522",
-      "date": "2026-12-18T13:40:57Z",
+      "date": "2026-12-18T15:29:08Z",
       "workstream": "Velero"
     },
     {
@@ -2562,33 +2589,6 @@
       "url": "https://github.com/openshift/restic/pull/69",
       "date": "2026-11-30T12:02:36Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 175,
-      "repo": "openshift/velero-plugin-for-gcp",
-      "org": "openshift",
-      "title": "Remove obsolete bz-on-pr-merge workflow",
-      "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/175",
-      "date": "2026-11-30T09:32:12Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10844,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Design: volume backup content exclusions",
-      "url": "https://github.com/velero-io/velero/pull/10844",
-      "date": "2026-11-30T05:44:27Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10629,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Fix ReadyToStart backup recovery after restart",
-      "url": "https://github.com/velero-io/velero/pull/10629",
-      "date": "2026-11-30T03:16:05Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
