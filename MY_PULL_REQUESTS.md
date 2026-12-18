@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-18 15:09:03 UTC
+> Last updated: 2026-12-18 17:08:10 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -75,6 +75,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2523](https://img.shields.io/badge/PR%20%232523-ready-green)](https://github.com/openshift/oadp-operator/pull/2523) **openshift/oadp-operator** → `oadp-dev` - fix(e2e): handle Terminating namespace in CreateNamespace
 - [![PR #2555](https://img.shields.io/badge/PR%20%232555-ready-green)](https://github.com/openshift/oadp-operator/pull/2555) **openshift/oadp-operator** → `oadp-1.5` - [oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test
 - [![PR #2577](https://img.shields.io/badge/PR%20%232577-ready-green)](https://github.com/openshift/oadp-operator/pull/2577) **openshift/oadp-operator** → `oadp-dev` - OADP-9189: Support hostAliases in DPA podConfig
+- [![PR #2580](https://img.shields.io/badge/PR%20%232580-ready-green)](https://github.com/openshift/oadp-operator/pull/2580) **openshift/oadp-operator** → `oadp-dev` - add konflux.Dockerfile to oadp-dev for future branch cuts
 - [![PR #2980](https://img.shields.io/badge/PR%20%232980-ready-green)](https://github.com/openshift/cluster-kube-descheduler-operator/pull/2980) **openshift/cluster-kube-descheduler-operator** → `main` - fix(operator): recompute protected namespaces on every sync
 - [![PR #507](https://img.shields.io/badge/PR%20%23507-ready-green)](https://github.com/openshift/openshift-velero-plugin/pull/507) **openshift/openshift-velero-plugin** → `oadp-dev` - Bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6
 - [![PR #511](https://img.shields.io/badge/PR%20%23511-ready-green)](https://github.com/openshift/openshift-velero-plugin/pull/511) **openshift/openshift-velero-plugin** → `oadp-dev` - Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0
@@ -99,7 +100,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2526](https://img.shields.io/badge/PR%20%232526-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2526) **openshift/oadp-operator** → `oadp-dev` - docs: add progress reporting section to kubevirt-datamover backup-restore guide
 - [![PR #2544](https://img.shields.io/badge/PR%20%232544-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2544) **openshift/oadp-operator** → `oadp-1.6` - [oadp-1.6] OADP-8924: Add HCP guest cluster pod backup test case
 - [![PR #509](https://img.shields.io/badge/PR%20%23509-waiting--merge-blue)](https://github.com/openshift/openshift-velero-plugin/pull/509) **openshift/openshift-velero-plugin** → `oadp-1.6` - [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder
-- [![PR #522](https://img.shields.io/badge/PR%20%23522-waiting--merge-blue)](https://github.com/openshift/openshift-velero-plugin/pull/522) **openshift/openshift-velero-plugin** → `oadp-1.4` - Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4
 - [![PR #1800](https://img.shields.io/badge/PR%20%231800-draft-gray)](https://github.com/openshift/enhancements/pull/1800) **openshift/enhancements** → `master` - WIP: simplified-olm-token-auth
 - [![PR #2143](https://img.shields.io/badge/PR%20%232143-draft-gray)](https://github.com/openshift/oadp-operator/pull/2143) **openshift/oadp-operator** → `oadp-dev` - OADP-7660: Design for NonAdmin short-lived cloud credentials
 - [![PR #2360](https://img.shields.io/badge/PR%20%232360-draft-gray)](https://github.com/openshift/oadp-operator/pull/2360) **openshift/oadp-operator** → `oadp-dev` - docs: kubevirt-datamover design doc — 2026-08-06 implementation status
