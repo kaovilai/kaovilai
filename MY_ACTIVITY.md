@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-19 — 2026-12-18
-> **Generated:** 2026-12-18 16:09:30 UTC
+> **Generated:** 2026-12-18 17:07:07 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -269,8 +269,8 @@
 - [#10911 docs: fix two section links in the restore reference](https://github.com/velero-io/velero/pull/10911) — velero-io/velero
 
 **openshift** (26)
-- [#2580 add konflux.Dockerfile to oadp-dev for future branch cuts](https://github.com/openshift/oadp-operator/pull/2580) — openshift/oadp-operator
 - [#522 Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4](https://github.com/openshift/openshift-velero-plugin/pull/522) — openshift/openshift-velero-plugin
+- [#2580 add konflux.Dockerfile to oadp-dev for future branch cuts](https://github.com/openshift/oadp-operator/pull/2580) — openshift/oadp-operator
 - [#145 Fix 2 CVEs (CVE-2026-97044, CVE-2026-97047): bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/145) — openshift/velero-plugin-for-legacy-aws
 - [#201 Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201) — openshift/velero-plugin-for-microsoft-azure
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
@@ -298,10 +298,10 @@
 
 **migtools** (25)
 - [#122 add konflux.Dockerfile to main for future branch cuts](https://github.com/migtools/kubevirt-velero-plugin/pull/122) — migtools/kubevirt-velero-plugin
+- [#52 fix(deps): Fix 5 CVEs](https://github.com/migtools/oadp-vmdp/pull/52) — migtools/oadp-vmdp
 - [#60 add konflux.Dockerfile for ART builds](https://github.com/migtools/filebrowser/pull/60) — migtools/filebrowser
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
 - [#261 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-controller/pull/261) — migtools/kubevirt-datamover-controller
-- [#52 fix(deps): Fix 5 CVEs](https://github.com/migtools/oadp-vmdp/pull/52) — migtools/oadp-vmdp
 - [#120 Merge https://github.com/kubevirt/kubevirt-velero-plugin/tree/v0.9.1 (6d1f840) into oadp-1.6](https://github.com/migtools/kubevirt-velero-plugin/pull/120) — migtools/kubevirt-velero-plugin
 - [#54 fix(deps): bump otel to v1.47.0 for GO-2026-6974](https://github.com/migtools/oadp-vmdp/pull/54) — migtools/oadp-vmdp
 - [#274 [oadp-1.7] Only reconcile DataUploads/DataDownloads in the OADP namespace](https://github.com/migtools/kubevirt-datamover-controller/pull/274) — migtools/kubevirt-datamover-controller
