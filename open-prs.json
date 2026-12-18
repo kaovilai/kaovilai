@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:08:28Z",
+  "updatedAt": "2026-12-18T14:09:23Z",
   "prs": [
     {
       "number": 5,
@@ -10268,6 +10268,47 @@
       ]
     },
     {
+      "number": 522,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/522",
+      "targetBranch": "oadp-1.4",
+      "status": "waiting-merge",
+      "milestone": null,
+      "author": "oadp-rebasebot-app[bot]",
+      "isCopilotAuthored": false,
+      "assignees": [
+        "akarol"
+      ],
+      "isDraft": false,
+      "labels": [
+        "approved",
+        "lgtm",
+        "ok-to-test"
+      ],
+      "updatedAt": "2026-12-18T13:40:57Z",
+      "workstream": "Velero",
+      "ciChecks": [
+        {
+          "name": "ci/prow/e2e-test-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "ci/prow/images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/unit-test",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
       "number": 183,
       "repo": "openshift/velero-plugin-for-gcp",
       "org": "openshift",
@@ -15453,7 +15494,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-18T13:08:28Z",
+    "updatedAt": "2026-12-18T14:09:23Z",
     "needsReview": [
       {
         "number": 68,
@@ -16633,6 +16674,36 @@
         "updatedAt": "2026-11-17T01:31:33Z"
       },
       {
+        "number": 198,
+        "repo": "migtools/udistribution",
+        "org": "migtools",
+        "title": "ci: fail on unformatted Go instead of pushing a format commit",
+        "url": "https://github.com/migtools/udistribution/pull/198",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "/ok-to-test",
+          "approved",
+          "ok-to-test"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 29,
+        "updatedAt": "2026-11-19T13:53:12Z"
+      },
+      {
         "number": 1187,
         "repo": "n8n-io/nod",
         "org": "n8n-io",
@@ -16686,36 +16757,6 @@
         "reason": "awaitingReview",
         "waitingDays": 29,
         "updatedAt": "2026-11-18T16:57:33Z"
-      },
-      {
-        "number": 198,
-        "repo": "migtools/udistribution",
-        "org": "migtools",
-        "title": "ci: fail on unformatted Go instead of pushing a format commit",
-        "url": "https://github.com/migtools/udistribution/pull/198",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "/ok-to-test",
-          "approved",
-          "ok-to-test"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 28,
-        "updatedAt": "2026-11-19T13:53:12Z"
       },
       {
         "number": 10032,
@@ -17173,7 +17214,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 16,
+        "waitingDays": 17,
         "updatedAt": "2026-12-01T13:12:27Z"
       },
       {
@@ -17415,7 +17456,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-12-11T13:21:55Z"
       },
       {
@@ -17474,6 +17515,35 @@
         "updatedAt": "2026-12-12T03:35:50Z"
       },
       {
+        "number": 468,
+        "repo": "kubevirt/kubevirt-velero-plugin",
+        "org": "kubevirt",
+        "title": "Select the live virt-launcher pod after live migration",
+        "url": "https://github.com/kubevirt/kubevirt-velero-plugin/pull/468",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "dco-signoff: yes",
+          "size/L"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "shubham-pampattiwar"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 1,
+        "updatedAt": "2026-12-17T14:10:10Z"
+      },
+      {
         "number": 2577,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17526,35 +17596,6 @@
         "reason": "awaitingReview",
         "waitingDays": 1,
         "updatedAt": "2026-12-17T09:15:17Z"
-      },
-      {
-        "number": 468,
-        "repo": "kubevirt/kubevirt-velero-plugin",
-        "org": "kubevirt",
-        "title": "Select the live virt-launcher pod after live migration",
-        "url": "https://github.com/kubevirt/kubevirt-velero-plugin/pull/468",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "dco-signoff: yes",
-          "size/L"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "shubham-pampattiwar"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-17T14:10:10Z"
       },
       {
         "number": 2371,
@@ -17706,7 +17747,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 118,
+        "waitingDays": 119,
         "updatedAt": "2026-08-21T13:48:45Z"
       },
       {
@@ -18689,6 +18730,38 @@
         "reason": "pendingMerge",
         "waitingDays": 1,
         "updatedAt": "2026-12-16T21:33:17Z"
+      },
+      {
+        "number": 522,
+        "repo": "openshift/openshift-velero-plugin",
+        "org": "openshift",
+        "title": "Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4",
+        "url": "https://github.com/openshift/openshift-velero-plugin/pull/522",
+        "targetBranch": "oadp-1.4",
+        "author": "oadp-rebasebot-app[bot]",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "akarol"
+        ],
+        "labels": [
+          "approved",
+          "lgtm",
+          "ok-to-test"
+        ],
+        "mergeStateStatus": "UNSTABLE",
+        "isApproved": true,
+        "hasProwApproval": true,
+        "hasGithubApproval": true,
+        "reviewDecision": "APPROVED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "Joeavaikath"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-18T13:40:57Z"
       }
     ]
   }
