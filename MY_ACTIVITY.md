@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-19 — 2026-12-18
-> **Generated:** 2026-12-18 06:16:37 UTC
+> **Generated:** 2026-12-18 12:12:12 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,11 +233,11 @@
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 ## PRs Reviewed (85)
 
-**velero-io** (36)
+**velero-io** (35)
+- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
-- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10994 [Backport release-1.19] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10994) — velero-io/velero
 - [#10992 Fix NewBackupDeletionReconciler call in backup deletion test](https://github.com/velero-io/velero/pull/10992) — velero-io/velero
 - [#346 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346) — velero-io/velero-plugin-for-microsoft-azure
@@ -269,12 +269,12 @@
 - [#10911 docs: fix two section links in the restore reference](https://github.com/velero-io/velero/pull/10911) — velero-io/velero
 - [#10844 Design: volume backup content exclusions](https://github.com/velero-io/velero/pull/10844) — velero-io/velero
 - [#10629 Fix ReadyToStart backup recovery after restart](https://github.com/velero-io/velero/pull/10629) — velero-io/velero
-- [#10907 build(deps): bump the github-actions group across 1 directory with 4 updates](https://github.com/velero-io/velero/pull/10907) — velero-io/velero
 
-**openshift** (24)
+**openshift** (25)
+- [#145 Fix 2 CVEs (CVE-2026-97044, CVE-2026-97047): bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/145) — openshift/velero-plugin-for-legacy-aws
+- [#201 Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201) — openshift/velero-plugin-for-microsoft-azure
 - [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
 - [#2579 Add volumeattributesclasses to restore resource priorities](https://github.com/openshift/oadp-operator/pull/2579) — openshift/oadp-operator
-- [#201 Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201) — openshift/velero-plugin-for-microsoft-azure
 - [#521 Bump the go-dependencies group with 6 updates](https://github.com/openshift/openshift-velero-plugin/pull/521) — openshift/openshift-velero-plugin
 - [#187 Migrate to the velero-io module path](https://github.com/openshift/oadp-must-gather/pull/187) — openshift/oadp-must-gather
 - [#2535 fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0](https://github.com/openshift/oadp-operator/pull/2535) — openshift/oadp-operator
