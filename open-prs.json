@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:08:10Z",
+  "updatedAt": "2026-12-18T18:12:02Z",
   "prs": [
     {
       "number": 5,
@@ -8811,19 +8811,7 @@
       "workstream": "OADP",
       "ciChecks": [
         {
-          "name": "ci/prow/5.1-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.1-e2e-test-cli-aws",
-          "conclusion": "PENDING"
-        },
-        {
           "name": "ci/prow/5.2-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.2-e2e-test-cli-aws",
           "conclusion": "PENDING"
         },
         {
@@ -8835,11 +8823,23 @@
           "conclusion": "SUCCESS"
         },
         {
+          "name": "ci/prow/5.1-e2e-test-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.1-e2e-test-cli-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
           "name": "ci/prow/5.1-images",
           "conclusion": "SUCCESS"
         },
         {
           "name": "ci/prow/5.2-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.2-e2e-test-cli-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -15523,7 +15523,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-18T17:08:10Z",
+    "updatedAt": "2026-12-18T18:12:02Z",
     "needsReview": [
       {
         "number": 68,
@@ -15784,7 +15784,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 161,
+        "waitingDays": 162,
         "updatedAt": "2026-07-09T18:02:34Z"
       },
       {
@@ -15895,35 +15895,35 @@
         "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
-        "number": 8793,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Make daemonset running error describe pod status",
-        "url": "https://github.com/velero-io/velero/pull/8793",
+        "number": 80150,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
+        "url": "https://github.com/openshift/release/pull/80150",
         "targetBranch": "main",
-        "author": "kaovilai",
+        "author": "Prucek",
         "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
+        "assignees": [],
         "labels": [
-          "has-unit-tests",
-          "has-changelog"
+          "do-not-merge/hold",
+          "approved",
+          "rehearsals-ack"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
         "requiredApprovals": null,
         "reviewRequests": [
-          "Lyndon-Li"
+          "pruan-rht",
+          "smg247"
         ],
         "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 113,
-        "updatedAt": "2026-08-27T17:10:02Z"
+        "reason": "hold",
+        "waitingDays": 128,
+        "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
         "number": 7941,
@@ -15953,8 +15953,39 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 112,
+        "waitingDays": 113,
         "updatedAt": "2026-08-27T17:10:31Z"
+      },
+      {
+        "number": 8793,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Make daemonset running error describe pod status",
+        "url": "https://github.com/velero-io/velero/pull/8793",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "has-unit-tests",
+          "has-changelog"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "Lyndon-Li"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 113,
+        "updatedAt": "2026-08-27T17:10:02Z"
       },
       {
         "number": 8862,
@@ -16138,7 +16169,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 86,
+        "waitingDays": 87,
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
@@ -17257,7 +17288,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17419,7 +17450,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 9,
+        "waitingDays": 10,
         "updatedAt": "2026-12-08T17:20:10Z"
       },
       {
@@ -18142,7 +18173,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 43,
+        "waitingDays": 44,
         "updatedAt": "2026-11-04T17:27:37Z"
       },
       {
@@ -18273,7 +18304,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-11-25T17:13:36Z"
       },
       {
@@ -18304,7 +18335,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-11-25T17:21:07Z"
       },
       {
@@ -18335,7 +18366,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-11-25T17:18:18Z"
       },
       {
@@ -18366,7 +18397,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-11-25T17:15:13Z"
       },
       {
@@ -18520,7 +18551,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-12-02T18:12:03Z"
       },
       {
