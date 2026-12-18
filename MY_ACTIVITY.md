@@ -1,7 +1,7 @@
 # Activity Log
 
-> **Period:** 2026-09-18 — 2026-12-17
-> **Generated:** 2026-12-17 23:08:47 UTC
+> **Period:** 2026-09-19 — 2026-12-18
+> **Generated:** 2026-12-18 00:25:09 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -43,6 +43,7 @@
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
 **Other** (79)
+- [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
 - [#671 Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot](https://github.com/kaovilai/dotfiles/pull/671) — kaovilai/dotfiles
 - [#229 fix(ui): track the latest Primer drawer + Files view DOM](https://github.com/kaovilai/github-bot-command-palette/pull/229) — kaovilai/github-bot-command-palette
 - [#670 Answer auto-mode safeguards server-side in hosted-only-go (survive the classifier retirement)](https://github.com/kaovilai/dotfiles/pull/670) — kaovilai/dotfiles
@@ -121,7 +122,6 @@
 - [#70 Track CI tool image pins with Dependabot via compose](https://github.com/konveyor/builder/pull/70) — konveyor/builder
 - [#58 ci(wire-contract): record real podman + docker CLI requests against a mock socket — upstream drift detection](https://github.com/kaovilai/podm/pull/58) — kaovilai/podm
 - [#211 fix(checks): prevent duplicate Test/Override buttons from overlapping injects](https://github.com/kaovilai/github-bot-command-palette/pull/211) — kaovilai/github-bot-command-palette
-- [#57 fix(containers): wedge recovery follow-up — admission deadline, bootout/reuse coordination, expiry, late-success finalization](https://github.com/kaovilai/podm/pull/57) — kaovilai/podm
 ## PRs Opened (100)
 
 **velero-io** (9)
@@ -150,6 +150,7 @@
 - [#66 oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)](https://github.com/migtools/kopia/pull/66) — migtools/kopia
 
 **Other** (81)
+- [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
 - [#672 499 for client disconnects; claude-tier alias defaults](https://github.com/kaovilai/dotfiles/pull/672) — kaovilai/dotfiles
 - [#1244 Onboarding and Settings: point a provider at your own endpoint](https://github.com/walidboulanouar/freefall/pull/1244) — walidboulanouar/freefall
 - [#671 Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot](https://github.com/kaovilai/dotfiles/pull/671) — kaovilai/dotfiles
@@ -230,7 +231,6 @@
 - [#214 ci(locks): let auto-fix push lock files; stop dependabot bumping generated locks](https://github.com/kaovilai/github-bot-command-palette/pull/214) — kaovilai/github-bot-command-palette
 - [#213 fix(picker): rehearse dropdown double-window race + collapsible sections w/ dynamic plugin relevance](https://github.com/kaovilai/github-bot-command-palette/pull/213) — kaovilai/github-bot-command-palette
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
-- [#60 feat(build): sizeable builder VMs — RAM/CPU knobs for big + multi-arch builds](https://github.com/kaovilai/podm/pull/60) — kaovilai/podm
 ## PRs Reviewed (85)
 
 **velero-io** (36)
@@ -272,8 +272,8 @@
 - [#10907 build(deps): bump the github-actions group across 1 directory with 4 updates](https://github.com/velero-io/velero/pull/10907) — velero-io/velero
 
 **openshift** (24)
-- [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
 - [#2579 Add volumeattributesclasses to restore resource priorities](https://github.com/openshift/oadp-operator/pull/2579) — openshift/oadp-operator
+- [#2488 Enable AllNamespaces install mode with multi-tenant DPA support](https://github.com/openshift/oadp-operator/pull/2488) — openshift/oadp-operator
 - [#201 Merge https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.10.1 (c66d196) into oadp-1.4](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/201) — openshift/velero-plugin-for-microsoft-azure
 - [#521 Bump the go-dependencies group with 6 updates](https://github.com/openshift/openshift-velero-plugin/pull/521) — openshift/openshift-velero-plugin
 - [#187 Migrate to the velero-io module path](https://github.com/openshift/oadp-must-gather/pull/187) — openshift/oadp-must-gather
@@ -298,6 +298,7 @@
 - [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-gcp/pull/175) — openshift/velero-plugin-for-gcp
 
 **migtools** (23)
+- [#261 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-controller/pull/261) — migtools/kubevirt-datamover-controller
 - [#52 fix(deps): Fix 5 CVEs](https://github.com/migtools/oadp-vmdp/pull/52) — migtools/oadp-vmdp
 - [#120 Merge https://github.com/kubevirt/kubevirt-velero-plugin/tree/v0.9.1 (6d1f840) into oadp-1.6](https://github.com/migtools/kubevirt-velero-plugin/pull/120) — migtools/kubevirt-velero-plugin
 - [#54 fix(deps): bump otel to v1.47.0 for GO-2026-6974](https://github.com/migtools/oadp-vmdp/pull/54) — migtools/oadp-vmdp
@@ -313,7 +314,6 @@
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 - [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
-- [#261 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-controller/pull/261) — migtools/kubevirt-datamover-controller
 - [#68 fix(deps): Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/68) — migtools/kopia
 - [#49 Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6](https://github.com/migtools/oadp-vmdp/pull/49) — migtools/oadp-vmdp
 - [#69 Merge https://github.com/project-velero/kopia:v0.22.3-velero-patch (d946b1e) into oadp-1.6](https://github.com/migtools/kopia/pull/69) — migtools/kopia
