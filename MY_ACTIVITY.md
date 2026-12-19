@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-20 — 2026-12-19
-> **Generated:** 2026-12-19 12:13:34 UTC
+> **Generated:** 2026-12-19 18:11:32 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 86 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 94 |
+| Issues Closed | 96 |
 
 ---
 
@@ -435,7 +435,7 @@
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
 - [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
-## Issues Closed (94)
+## Issues Closed (96)
 
 **velero-io** (23)
 - [#10445 Discuss: criteria for what gets backported into a patch release](https://github.com/velero-io/velero/issues/10445) — velero-io/velero
@@ -473,7 +473,9 @@
 - [#258 No HostedControlPlane found: unexpected behavior during HostedControlPlane backup](https://github.com/openshift/hypershift-oadp-plugin/issues/258) — openshift/hypershift-oadp-plugin
 - [#597 Testing Operators Built With The Operator SDK and Deployed Through OLM](https://github.com/openshift/ci-docs/issues/597) — openshift/ci-docs
 
-**Other** (62)
+**Other** (64)
+- [#19 Browser leaks (never closed) when page.goto/operation throws — no try/finally around browser.close()](https://github.com/toema/n8n-playwright/issues/19) — toema/n8n-playwright
+- [#17716 [Bug]: Mobile has no way to open a thread's linked PR from the header menu or Git menu](https://github.com/pingdotgg/t3code/issues/17716) — pingdotgg/t3code
 - [#90071 Model reimplements ad-hoc polling scripts instead of using an available, more specific installed skill](https://github.com/anthropics/claude-code/issues/90071) — anthropics/claude-code
 - [#184 brew's own `brew tap dantraynor/tailchrome` hint fails: tap repo is nonstandard (dantraynor/tailchrome, not homebrew-tailchrome)](https://github.com/dantraynor/tailchrome/issues/184) — dantraynor/tailchrome
 - [#669 Keep auto mode working after the built-in classifier retires: answer the safeguards protocol in hosted-only-go](https://github.com/kaovilai/dotfiles/issues/669) — kaovilai/dotfiles
