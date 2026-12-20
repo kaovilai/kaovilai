@@ -1,7 +1,7 @@
 # Activity Log
 
-> **Period:** 2026-09-20 — 2026-12-19
-> **Generated:** 2026-12-19 18:11:32 UTC
+> **Period:** 2026-09-21 — 2026-12-20
+> **Generated:** 2026-12-20 00:28:39 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,10 @@
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 ## PRs Reviewed (86)
 
-**velero-io** (32)
+**velero-io** (33)
+- [#11015 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.210 to 0.2.219](https://github.com/velero-io/velero/pull/11015) — velero-io/velero
+- [#11017 build(deps): bump the github-actions group with 4 updates](https://github.com/velero-io/velero/pull/11017) — velero-io/velero
+- [#11016 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.168 to 0.0.176](https://github.com/velero-io/velero/pull/11016) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
@@ -264,10 +267,8 @@
 - [#10899 [Backport release-1.18] Fix VGS backup failure when backup name exceeds 63 characters](https://github.com/velero-io/velero/pull/10899) — velero-io/velero
 - [#10901 [Backport release-1.18] Fix ReadyToStart backup recovery after restart](https://github.com/velero-io/velero/pull/10901) — velero-io/velero
 - [#10923 Add OpenContainer source label to Dockerfiles](https://github.com/velero-io/velero/pull/10923) — velero-io/velero
-- [#10900 [Backport release-1.19] Fix VGS backup failure when backup name exceeds 63 characters](https://github.com/velero-io/velero/pull/10900) — velero-io/velero
-- [#10898 Fix schedule overlap checks for queued backups](https://github.com/velero-io/velero/pull/10898) — velero-io/velero
 
-**openshift** (25)
+**openshift** (24)
 - [#2580 add konflux.Dockerfile to oadp-dev for future branch cuts](https://github.com/openshift/oadp-operator/pull/2580) — openshift/oadp-operator
 - [#522 Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4](https://github.com/openshift/openshift-velero-plugin/pull/522) — openshift/openshift-velero-plugin
 - [#145 Fix 2 CVEs (CVE-2026-97044, CVE-2026-97047): bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/145) — openshift/velero-plugin-for-legacy-aws
@@ -292,7 +293,6 @@
 - [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
 - [#96 Skip Auto Request Review on openshift fork](https://github.com/openshift/velero-plugin-for-csi/pull/96) — openshift/velero-plugin-for-csi
-- [#175 Remove obsolete bz-on-pr-merge workflow](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175) — openshift/velero-plugin-for-microsoft-azure
 
 **migtools** (27)
 - [#405 Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/405) — migtools/oadp-non-admin
