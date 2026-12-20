@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-21 — 2026-12-20
-> **Generated:** 2026-12-20 06:16:36 UTC
+> **Generated:** 2026-12-20 12:13:32 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,7 @@
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 ## PRs Reviewed (86)
 
-**velero-io** (33)
+**velero-io** (32)
 - [#11015 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.210 to 0.2.219](https://github.com/velero-io/velero/pull/11015) — velero-io/velero
 - [#11017 build(deps): bump the github-actions group with 4 updates](https://github.com/velero-io/velero/pull/11017) — velero-io/velero
 - [#11016 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.168 to 0.0.176](https://github.com/velero-io/velero/pull/11016) — velero-io/velero
@@ -266,9 +266,9 @@
 - [#10936 [1.19] Bump up CSI snapshot metadata](https://github.com/velero-io/velero/pull/10936) — velero-io/velero
 - [#10899 [Backport release-1.18] Fix VGS backup failure when backup name exceeds 63 characters](https://github.com/velero-io/velero/pull/10899) — velero-io/velero
 - [#10901 [Backport release-1.18] Fix ReadyToStart backup recovery after restart](https://github.com/velero-io/velero/pull/10901) — velero-io/velero
-- [#10923 Add OpenContainer source label to Dockerfiles](https://github.com/velero-io/velero/pull/10923) — velero-io/velero
 
-**openshift** (24)
+**openshift** (25)
+- [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
 - [#2580 add konflux.Dockerfile to oadp-dev for future branch cuts](https://github.com/openshift/oadp-operator/pull/2580) — openshift/oadp-operator
 - [#522 Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4](https://github.com/openshift/openshift-velero-plugin/pull/522) — openshift/openshift-velero-plugin
 - [#145 Fix 2 CVEs (CVE-2026-97044, CVE-2026-97047): bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/145) — openshift/velero-plugin-for-legacy-aws
@@ -385,8 +385,8 @@
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
 **Other** (50)
-- [#18963 VEP #25: Infer backup target StorageClass from source VM volumes](https://github.com/kubevirt/kubevirt/issues/18963) — kubevirt/kubevirt
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
+- [#18963 VEP #25: Infer backup target StorageClass from source VM volumes](https://github.com/kubevirt/kubevirt/issues/18963) — kubevirt/kubevirt
 - [#1013 Support mDNS for name and service resolution](https://github.com/tailscale/tailscale/issues/1013) — tailscale/tailscale
 - [#481 Support using a later patch release than what's in go.mod](https://github.com/actions/setup-go/issues/481) — actions/setup-go
 - [#438 Add regex support for branch matching in Tide status controller](https://github.com/kubernetes-sigs/prow/issues/438) — kubernetes-sigs/prow
