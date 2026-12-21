@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-22 — 2026-12-21
-> **Generated:** 2026-12-21 06:23:36 UTC
+> **Generated:** 2026-12-21 12:12:19 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 86 |
+| PRs Reviewed | 87 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 95 |
 
@@ -231,16 +231,16 @@
 - [#214 ci(locks): let auto-fix push lock files; stop dependabot bumping generated locks](https://github.com/kaovilai/github-bot-command-palette/pull/214) — kaovilai/github-bot-command-palette
 - [#213 fix(picker): rehearse dropdown double-window race + collapsible sections w/ dynamic plugin relevance](https://github.com/kaovilai/github-bot-command-palette/pull/213) — kaovilai/github-bot-command-palette
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
-## PRs Reviewed (86)
+## PRs Reviewed (87)
 
-**velero-io** (32)
-- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
+**velero-io** (31)
+- [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#11015 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.210 to 0.2.219](https://github.com/velero-io/velero/pull/11015) — velero-io/velero
-- [#11017 build(deps): bump the github-actions group with 4 updates](https://github.com/velero-io/velero/pull/11017) — velero-io/velero
 - [#11016 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.168 to 0.0.176](https://github.com/velero-io/velero/pull/11016) — velero-io/velero
+- [#11017 build(deps): bump the github-actions group with 4 updates](https://github.com/velero-io/velero/pull/11017) — velero-io/velero
+- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
-- [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#10994 [Backport release-1.19] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10994) — velero-io/velero
 - [#10992 Fix NewBackupDeletionReconciler call in backup deletion test](https://github.com/velero-io/velero/pull/10992) — velero-io/velero
 - [#346 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346) — velero-io/velero-plugin-for-microsoft-azure
@@ -265,9 +265,10 @@
 - [#10780 site: add a blog post on the CSI snapshot tests on kind](https://github.com/velero-io/velero/pull/10780) — velero-io/velero
 - [#10936 [1.19] Bump up CSI snapshot metadata](https://github.com/velero-io/velero/pull/10936) — velero-io/velero
 - [#10899 [Backport release-1.18] Fix VGS backup failure when backup name exceeds 63 characters](https://github.com/velero-io/velero/pull/10899) — velero-io/velero
-- [#10901 [Backport release-1.18] Fix ReadyToStart backup recovery after restart](https://github.com/velero-io/velero/pull/10901) — velero-io/velero
 
-**openshift** (25)
+**openshift** (27)
+- [#507 Bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6](https://github.com/openshift/openshift-velero-plugin/pull/507) — openshift/openshift-velero-plugin
+- [#191 Merge https://github.com/openshift/oadp-must-gather/tree/oadp-1.4 (4174aa1) into oadp-1.4](https://github.com/openshift/oadp-must-gather/pull/191) — openshift/oadp-must-gather
 - [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
 - [#2580 add konflux.Dockerfile to oadp-dev for future branch cuts](https://github.com/openshift/oadp-operator/pull/2580) — openshift/oadp-operator
 - [#522 Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4](https://github.com/openshift/openshift-velero-plugin/pull/522) — openshift/openshift-velero-plugin
