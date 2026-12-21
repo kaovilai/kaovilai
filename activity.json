@@ -1,15 +1,15 @@
 {
   "period": {
-    "start": "2026-09-21",
-    "end": "2026-12-20"
+    "start": "2026-09-22",
+    "end": "2026-12-21"
   },
-  "generatedAt": "2026-12-20T18:12:53Z",
+  "generatedAt": "2026-12-21T00:30:29Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 86,
     "issuesCommented": 100,
-    "issuesClosed": 96
+    "issuesClosed": 95
   },
   "prsMerged": [
     {
@@ -2593,6 +2593,15 @@
   ],
   "issuesCommented": [
     {
+      "number": 10026,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)",
+      "url": "https://github.com/velero-io/velero/issues/10026",
+      "date": "2026-12-20T23:18:06Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
       "org": "redhat-best-practices-for-k8s",
@@ -3229,15 +3238,6 @@
       "title": "Kopia maintenance fails with 'ciphertext too short: 0' after S3 quota-related write failures leave 0-byte blobs",
       "url": "https://github.com/velero-io/velero/issues/9656",
       "date": "2026-11-14T01:35:44Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10026,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)",
-      "url": "https://github.com/velero-io/velero/issues/10026",
-      "date": "2026-11-14T01:35:40Z",
       "workstream": "Velero"
     },
     {
@@ -4347,15 +4347,6 @@
       "title": "ResourcePolicy-based namespace selection by label",
       "url": "https://github.com/velero-io/velero/issues/7492",
       "date": "2026-09-22T01:22:40Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10545,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "CRD schema check: make `warn` mode non-blocking and bound `strict` mode with a shared timeout",
-      "url": "https://github.com/velero-io/velero/issues/10545",
-      "date": "2026-09-21T22:20:07Z",
       "workstream": "Velero"
     }
   ]
