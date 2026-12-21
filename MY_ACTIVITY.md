@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-22 — 2026-12-21
-> **Generated:** 2026-12-21 15:08:11 UTC
+> **Generated:** 2026-12-21 16:09:12 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -295,8 +295,8 @@
 - [#96 Skip Auto Request Review on openshift fork](https://github.com/openshift/velero-plugin-for-csi/pull/96) — openshift/velero-plugin-for-csi
 
 **migtools** (28)
-- [#297 Merge https://github.com/migtools/oadp-cli/tree/oadp-1.4 (7d2f515) into oadp-1.4](https://github.com/migtools/oadp-cli/pull/297) — migtools/oadp-cli
 - [#405 Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/405) — migtools/oadp-non-admin
+- [#297 Merge https://github.com/migtools/oadp-cli/tree/oadp-1.4 (7d2f515) into oadp-1.4](https://github.com/migtools/oadp-cli/pull/297) — migtools/oadp-cli
 - [#123 add konflux.Dockerfile for ART builds](https://github.com/migtools/kubevirt-velero-plugin/pull/123) — migtools/kubevirt-velero-plugin
 - [#122 add konflux.Dockerfile to main for future branch cuts](https://github.com/migtools/kubevirt-velero-plugin/pull/122) — migtools/kubevirt-velero-plugin
 - [#52 fix(deps): Fix 5 CVEs](https://github.com/migtools/oadp-vmdp/pull/52) — migtools/oadp-vmdp
