@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-22 — 2026-12-21
-> **Generated:** 2026-12-21 13:08:51 UTC
+> **Generated:** 2026-12-21 14:08:56 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,13 +9,14 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 87 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 95 |
+| Issues Closed | 96 |
 
 ---
 
 ## PRs Merged (100)
 
-**velero-io** (8)
+**velero-io** (9)
+- [#9384 Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/9384) — velero-io/velero
 - [#10710 Clean up CSI VolumeSnapshots of failed backups outside the Velero namespace](https://github.com/velero-io/velero/pull/10710) — velero-io/velero
 - [#10956 fix(test): update GetCACertFromBSL call to new BSL-object signature](https://github.com/velero-io/velero/pull/10956) — velero-io/velero
 - [#344 Raise default block blob upload block size from 1 MiB to 4 MiB](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/344) — velero-io/velero-plugin-for-microsoft-azure
@@ -42,7 +43,7 @@
 - [#108 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/108) — migtools/kubevirt-velero-plugin
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
-**Other** (79)
+**Other** (78)
 - [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
 - [#671 Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot](https://github.com/kaovilai/dotfiles/pull/671) — kaovilai/dotfiles
 - [#229 fix(ui): track the latest Primer drawer + Files view DOM](https://github.com/kaovilai/github-bot-command-palette/pull/229) — kaovilai/github-bot-command-palette
@@ -121,7 +122,6 @@
 - [#214 ci(locks): let auto-fix push lock files; stop dependabot bumping generated locks](https://github.com/kaovilai/github-bot-command-palette/pull/214) — kaovilai/github-bot-command-palette
 - [#70 Track CI tool image pins with Dependabot via compose](https://github.com/konveyor/builder/pull/70) — konveyor/builder
 - [#58 ci(wire-contract): record real podman + docker CLI requests against a mock socket — upstream drift detection](https://github.com/kaovilai/podm/pull/58) — kaovilai/podm
-- [#211 fix(checks): prevent duplicate Test/Override buttons from overlapping injects](https://github.com/kaovilai/github-bot-command-palette/pull/211) — kaovilai/github-bot-command-palette
 ## PRs Opened (100)
 
 **velero-io** (9)
@@ -233,7 +233,7 @@
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 ## PRs Reviewed (87)
 
-**velero-io** (31)
+**velero-io** (30)
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#11015 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.210 to 0.2.219](https://github.com/velero-io/velero/pull/11015) — velero-io/velero
 - [#11016 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.168 to 0.0.176](https://github.com/velero-io/velero/pull/11016) — velero-io/velero
@@ -264,7 +264,6 @@
 - [#10940 [Backport release-1.19] fix(kopia): fix block restore write loop slice bounds](https://github.com/velero-io/velero/pull/10940) — velero-io/velero
 - [#10780 site: add a blog post on the CSI snapshot tests on kind](https://github.com/velero-io/velero/pull/10780) — velero-io/velero
 - [#10936 [1.19] Bump up CSI snapshot metadata](https://github.com/velero-io/velero/pull/10936) — velero-io/velero
-- [#10899 [Backport release-1.18] Fix VGS backup failure when backup name exceeds 63 characters](https://github.com/velero-io/velero/pull/10899) — velero-io/velero
 
 **openshift** (27)
 - [#507 Bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6](https://github.com/openshift/openshift-velero-plugin/pull/507) — openshift/openshift-velero-plugin
@@ -295,7 +294,8 @@
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
 - [#96 Skip Auto Request Review on openshift fork](https://github.com/openshift/velero-plugin-for-csi/pull/96) — openshift/velero-plugin-for-csi
 
-**migtools** (27)
+**migtools** (28)
+- [#297 Merge https://github.com/migtools/oadp-cli/tree/oadp-1.4 (7d2f515) into oadp-1.4](https://github.com/migtools/oadp-cli/pull/297) — migtools/oadp-cli
 - [#405 Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/405) — migtools/oadp-non-admin
 - [#123 add konflux.Dockerfile for ART builds](https://github.com/migtools/kubevirt-velero-plugin/pull/123) — migtools/kubevirt-velero-plugin
 - [#122 add konflux.Dockerfile to main for future branch cuts](https://github.com/migtools/kubevirt-velero-plugin/pull/122) — migtools/kubevirt-velero-plugin
@@ -436,9 +436,10 @@
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
 - [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
-## Issues Closed (95)
+## Issues Closed (96)
 
-**velero-io** (22)
+**velero-io** (23)
+- [#10026 Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)](https://github.com/velero-io/velero/issues/10026) — velero-io/velero
 - [#10445 Discuss: criteria for what gets backported into a patch release](https://github.com/velero-io/velero/issues/10445) — velero-io/velero
 - [#10738 Deleting a backup marked Failed after a Velero restart doesn't clean up its CSI VolumeSnapshots in workload namespaces](https://github.com/velero-io/velero/issues/10738) — velero-io/velero
 - [#10299 Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag](https://github.com/velero-io/velero/issues/10299) — velero-io/velero

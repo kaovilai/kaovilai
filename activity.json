@@ -3,15 +3,24 @@
     "start": "2026-09-22",
     "end": "2026-12-21"
   },
-  "generatedAt": "2026-12-21T13:08:51Z",
+  "generatedAt": "2026-12-21T14:08:56Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 87,
     "issuesCommented": 100,
-    "issuesClosed": 95
+    "issuesClosed": 96
   },
   "prsMerged": [
+    {
+      "number": 9384,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Skip restore informer cache for resources without watch support",
+      "url": "https://github.com/velero-io/velero/pull/9384",
+      "date": "2026-12-21T14:08:46Z",
+      "workstream": "Velero"
+    },
     {
       "number": 231,
       "repo": "kaovilai/github-bot-command-palette",
@@ -901,15 +910,6 @@
       "title": "ci(wire-contract): record real podman + docker CLI requests against a mock socket — upstream drift detection",
       "url": "https://github.com/kaovilai/podm/pull/58",
       "date": "2026-11-12T08:08:02Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 211,
-      "repo": "kaovilai/github-bot-command-palette",
-      "org": "kaovilai",
-      "title": "fix(checks): prevent duplicate Test/Override buttons from overlapping injects",
-      "url": "https://github.com/kaovilai/github-bot-command-palette/pull/211",
-      "date": "2026-11-12T07:07:32Z",
       "workstream": "Uncategorized"
     }
   ],
@@ -1817,6 +1817,24 @@
   ],
   "prsReviewed": [
     {
+      "number": 10993,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources",
+      "url": "https://github.com/velero-io/velero/pull/10993",
+      "date": "2026-12-21T14:08:35Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 297,
+      "repo": "migtools/oadp-cli",
+      "org": "migtools",
+      "title": "Merge https://github.com/migtools/oadp-cli/tree/oadp-1.4 (7d2f515) into oadp-1.4",
+      "url": "https://github.com/migtools/oadp-cli/pull/297",
+      "date": "2026-12-21T13:48:08Z",
+      "workstream": "OADP"
+    },
+    {
       "number": 507,
       "repo": "openshift/openshift-velero-plugin",
       "org": "openshift",
@@ -1833,15 +1851,6 @@
       "url": "https://github.com/openshift/oadp-must-gather/pull/191",
       "date": "2026-12-21T09:24:18Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10993,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources",
-      "url": "https://github.com/velero-io/velero/pull/10993",
-      "date": "2026-12-21T08:48:17Z",
-      "workstream": "Velero"
     },
     {
       "number": 11015,
@@ -2589,15 +2598,6 @@
       "url": "https://github.com/velero-io/velero/pull/10936",
       "date": "2026-12-02T06:58:28Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 10899,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[Backport release-1.18] Fix VGS backup failure when backup name exceeds 63 characters",
-      "url": "https://github.com/velero-io/velero/pull/10899",
-      "date": "2026-12-01T16:05:50Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
@@ -2607,7 +2607,7 @@
       "org": "velero-io",
       "title": "Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)",
       "url": "https://github.com/velero-io/velero/issues/10026",
-      "date": "2026-12-20T23:18:06Z",
+      "date": "2026-12-21T14:08:47Z",
       "workstream": "Velero"
     },
     {
@@ -3503,6 +3503,15 @@
     }
   ],
   "issuesClosed": [
+    {
+      "number": 10026,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)",
+      "url": "https://github.com/velero-io/velero/issues/10026",
+      "date": "2026-12-21T14:08:47Z",
+      "workstream": "Velero"
+    },
     {
       "number": 19,
       "repo": "toema/n8n-playwright",
