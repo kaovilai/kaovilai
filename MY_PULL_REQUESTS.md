@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-21 21:08:23 UTC
+> Last updated: 2026-12-21 23:04:44 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -14,6 +14,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #10904](https://img.shields.io/badge/PR%20%2310904-ready-green)](https://github.com/velero-io/velero/pull/10904) **velero-io/velero** → `main` - backport: hint Copilot conflict resolution on conflicted backport PRs
 - [![PR #10918](https://img.shields.io/badge/PR%20%2310918-ready-green)](https://github.com/velero-io/velero/pull/10918) **velero-io/velero** → `main` - Show data mover activities in backup and restore describe
 - [![PR #11021](https://img.shields.io/badge/PR%20%2311021-ready-green)](https://github.com/velero-io/velero/pull/11021) **velero-io/velero** → `main` - Add DCO sign-off guidance to Copilot instructions
+- [![PR #11023](https://img.shields.io/badge/PR%20%2311023-ready-green)](https://github.com/velero-io/velero/pull/11023) **velero-io/velero** → `main` - Block data mover: retain the base snapshot on storage that requires it for delta
 - [![PR #266](https://img.shields.io/badge/PR%20%23266-ready-green)](https://github.com/velero-io/velero-plugin-for-gcp/pull/266) **velero-io/velero-plugin-for-gcp** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #319](https://img.shields.io/badge/PR%20%23319-ready-green)](https://github.com/velero-io/velero-plugin-for-aws/pull/319) **velero-io/velero-plugin-for-aws** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #320](https://img.shields.io/badge/PR%20%23320-ready-green)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/320) **velero-io/velero-plugin-for-microsoft-azure** → `release-1.14` - [release-1.14] Fix volume snapshotter usage of AAD URI (backport of #256)
