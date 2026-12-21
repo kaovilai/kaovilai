@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-21 14:09:56 UTC
+> Last updated: 2026-12-21 15:09:02 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -14,6 +14,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #10850](https://img.shields.io/badge/PR%20%2310850-ready-green)](https://github.com/velero-io/velero/pull/10850) **velero-io/velero** → `main` - Design: incremental block backups on storage that requires the base snapshot for delta
 - [![PR #10904](https://img.shields.io/badge/PR%20%2310904-ready-green)](https://github.com/velero-io/velero/pull/10904) **velero-io/velero** → `main` - backport: hint Copilot conflict resolution on conflicted backport PRs
 - [![PR #10918](https://img.shields.io/badge/PR%20%2310918-ready-green)](https://github.com/velero-io/velero/pull/10918) **velero-io/velero** → `main` - Show data mover activities in backup and restore describe
+- [![PR #11021](https://img.shields.io/badge/PR%20%2311021-ready-green)](https://github.com/velero-io/velero/pull/11021) **velero-io/velero** → `main` - Add DCO sign-off guidance to Copilot instructions
 - [![PR #266](https://img.shields.io/badge/PR%20%23266-ready-green)](https://github.com/velero-io/velero-plugin-for-gcp/pull/266) **velero-io/velero-plugin-for-gcp** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #319](https://img.shields.io/badge/PR%20%23319-ready-green)](https://github.com/velero-io/velero-plugin-for-aws/pull/319) **velero-io/velero-plugin-for-aws** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #320](https://img.shields.io/badge/PR%20%23320-ready-green)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/320) **velero-io/velero-plugin-for-microsoft-azure** → `release-1.14` - [release-1.14] Fix volume snapshotter usage of AAD URI (backport of #256)
@@ -66,7 +67,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #193](https://img.shields.io/badge/PR%20%23193-ready-green)](https://github.com/openshift/velero-plugin-for-aws/pull/193) **openshift/velero-plugin-for-aws** → `oadp-dev` - Bump konflux.Dockerfile Go builder to 1.27
 - [![PR #2198](https://img.shields.io/badge/PR%20%232198-ready-green)](https://github.com/openshift/oadp-operator/pull/2198) **openshift/oadp-operator** → `oadp-dev` - fix: handle not-found error in nodeagent DaemonSet deletion
 - [![PR #2272](https://img.shields.io/badge/PR%20%232272-ready-green)](https://github.com/openshift/oadp-operator/pull/2272) **openshift/oadp-operator** → `oadp-dev` - validate container runtime availability before container operations
-- [![PR #2371](https://img.shields.io/badge/PR%20%232371-ready-green)](https://github.com/openshift/oadp-operator/pull/2371) **openshift/oadp-operator** → `oadp-dev` - design: AllNamespaces install mode
 - [![PR #2379](https://img.shields.io/badge/PR%20%232379-ready-green)](https://github.com/openshift/oadp-operator/pull/2379) **openshift/oadp-operator** → `oadp-1.4` - Fix ENVTESTPATH arch decided at Makefile-parse time on cold bin/
 - [![PR #2473](https://img.shields.io/badge/PR%20%232473-ready-green)](https://github.com/openshift/oadp-operator/pull/2473) **openshift/oadp-operator** → `oadp-dev` - fix(e2e): route/proxy 503 fallback and empty checksum exec flakes
 - [![PR #2519](https://img.shields.io/badge/PR%20%232519-ready-green)](https://github.com/openshift/oadp-operator/pull/2519) **openshift/oadp-operator** → `oadp-dev` - docs: note that nodeAgent.loadAffinity also limits File System Backup
@@ -77,6 +77,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2580](https://img.shields.io/badge/PR%20%232580-ready-green)](https://github.com/openshift/oadp-operator/pull/2580) **openshift/oadp-operator** → `oadp-dev` - add konflux.Dockerfile to oadp-dev for future branch cuts
 - [![PR #2980](https://img.shields.io/badge/PR%20%232980-ready-green)](https://github.com/openshift/cluster-kube-descheduler-operator/pull/2980) **openshift/cluster-kube-descheduler-operator** → `main` - fix(operator): recompute protected namespaces on every sync
 - [![PR #511](https://img.shields.io/badge/PR%20%23511-ready-green)](https://github.com/openshift/openshift-velero-plugin/pull/511) **openshift/openshift-velero-plugin** → `oadp-dev` - Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0
+- [![PR #524](https://img.shields.io/badge/PR%20%23524-ready-green)](https://github.com/openshift/openshift-velero-plugin/pull/524) **openshift/openshift-velero-plugin** → `oadp-dev` - Bump the go-dependencies group with 4 updates
 - [![PR #56](https://img.shields.io/badge/PR%20%2356-ready-green)](https://github.com/openshift/agentic-skills/pull/56) **openshift/agentic-skills** → `main` - OADP-7954: Add Phase 1 OADP Agent Skills
 - [![PR #598](https://img.shields.io/badge/PR%20%23598-ready-green)](https://github.com/openshift/ci-docs/pull/598) **openshift/ci-docs** → `main` - Document FBC catalog builds and OLM v1 testing workflows
 - [![PR #606](https://img.shields.io/badge/PR%20%23606-ready-green)](https://github.com/openshift/velero/pull/606) **openshift/velero** → `oadp-1.6` - Implement namespace selection by label in resource policy
