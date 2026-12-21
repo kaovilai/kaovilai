@@ -3,15 +3,24 @@
     "start": "2026-09-22",
     "end": "2026-12-21"
   },
-  "generatedAt": "2026-12-21T20:08:33Z",
+  "generatedAt": "2026-12-21T21:07:21Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 87,
     "issuesCommented": 100,
-    "issuesClosed": 96
+    "issuesClosed": 97
   },
   "prsMerged": [
+    {
+      "number": 10850,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Design: incremental block backups on storage that requires the base snapshot for delta",
+      "url": "https://github.com/velero-io/velero/pull/10850",
+      "date": "2026-12-21T20:35:32Z",
+      "workstream": "Velero"
+    },
     {
       "number": 9384,
       "repo": "velero-io/velero",
@@ -901,15 +910,6 @@
       "title": "Track CI tool image pins with Dependabot via compose",
       "url": "https://github.com/konveyor/builder/pull/70",
       "date": "2026-11-12T09:19:48Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 58,
-      "repo": "kaovilai/podm",
-      "org": "kaovilai",
-      "title": "ci(wire-contract): record real podman + docker CLI requests against a mock socket — upstream drift detection",
-      "url": "https://github.com/kaovilai/podm/pull/58",
-      "date": "2026-11-12T08:08:02Z",
       "workstream": "Uncategorized"
     }
   ],
@@ -1817,6 +1817,15 @@
   ],
   "prsReviewed": [
     {
+      "number": 278,
+      "repo": "migtools/kubevirt-datamover-controller",
+      "org": "migtools",
+      "title": "[oadp-1.7] perf: event-driven concurrency slot notification with safety-net poll",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/278",
+      "date": "2026-12-21T20:53:23Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
       "number": 405,
       "repo": "migtools/oadp-non-admin",
       "org": "migtools",
@@ -2589,15 +2598,6 @@
       "url": "https://github.com/openshift/velero-plugin-for-csi/pull/96",
       "date": "2026-12-02T18:12:03Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 228,
-      "repo": "oadp-rebasebot/oadp-rebase",
-      "org": "oadp-rebasebot",
-      "title": "chai-trigger: exponential backoff on rate-limited API calls",
-      "url": "https://github.com/oadp-rebasebot/oadp-rebase/pull/228",
-      "date": "2026-12-02T18:07:33Z",
-      "workstream": "Uncategorized"
     }
   ],
   "issuesCommented": [
@@ -3503,6 +3503,15 @@
     }
   ],
   "issuesClosed": [
+    {
+      "number": 10744,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Design: Block Data Mover: Support for storage requiring Base Snapshot for Delta",
+      "url": "https://github.com/velero-io/velero/issues/10744",
+      "date": "2026-12-21T20:35:33Z",
+      "workstream": "Velero"
+    },
     {
       "number": 10026,
       "repo": "velero-io/velero",
