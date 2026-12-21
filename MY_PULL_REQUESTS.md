@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-21 20:09:20 UTC
+> Last updated: 2026-12-21 21:08:23 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -11,7 +11,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #10555](https://img.shields.io/badge/PR%20%2310555-ready-green)](https://github.com/velero-io/velero/pull/10555) **velero-io/velero** → `main` - Fix e2e-test-kind and changelog-check CI flakes
 - [![PR #10699](https://img.shields.io/badge/PR%20%2310699-ready-green)](https://github.com/velero-io/velero/pull/10699) **velero-io/velero** → `main` - Delete the in-place restore baseline snapshot under a Retain class
 - [![PR #10798](https://img.shields.io/badge/PR%20%2310798-ready-green)](https://github.com/velero-io/velero/pull/10798) **velero-io/velero** → `main` - test: add Go fuzz targets for the backup archive extractor
-- [![PR #10850](https://img.shields.io/badge/PR%20%2310850-ready-green)](https://github.com/velero-io/velero/pull/10850) **velero-io/velero** → `main` - Design: incremental block backups on storage that requires the base snapshot for delta
 - [![PR #10904](https://img.shields.io/badge/PR%20%2310904-ready-green)](https://github.com/velero-io/velero/pull/10904) **velero-io/velero** → `main` - backport: hint Copilot conflict resolution on conflicted backport PRs
 - [![PR #10918](https://img.shields.io/badge/PR%20%2310918-ready-green)](https://github.com/velero-io/velero/pull/10918) **velero-io/velero** → `main` - Show data mover activities in backup and restore describe
 - [![PR #11021](https://img.shields.io/badge/PR%20%2311021-ready-green)](https://github.com/velero-io/velero/pull/11021) **velero-io/velero** → `main` - Add DCO sign-off guidance to Copilot instructions
