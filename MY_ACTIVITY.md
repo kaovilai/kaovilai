@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-22 — 2026-12-21
-> **Generated:** 2026-12-21 00:30:29 UTC
+> **Generated:** 2026-12-21 06:23:36 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,10 +234,10 @@
 ## PRs Reviewed (86)
 
 **velero-io** (32)
+- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#11015 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.210 to 0.2.219](https://github.com/velero-io/velero/pull/11015) — velero-io/velero
 - [#11017 build(deps): bump the github-actions group with 4 updates](https://github.com/velero-io/velero/pull/11017) — velero-io/velero
 - [#11016 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.168 to 0.0.176](https://github.com/velero-io/velero/pull/11016) — velero-io/velero
-- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
