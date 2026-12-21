@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-22 — 2026-12-21
-> **Generated:** 2026-12-21 21:07:21 UTC
+> **Generated:** 2026-12-21 22:08:17 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 87 |
+| PRs Reviewed | 86 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 97 |
 
@@ -124,7 +124,8 @@
 - [#70 Track CI tool image pins with Dependabot via compose](https://github.com/konveyor/builder/pull/70) — konveyor/builder
 ## PRs Opened (100)
 
-**velero-io** (10)
+**velero-io** (11)
+- [#11023 Block data mover: retain the base snapshot on storage that requires it for delta](https://github.com/velero-io/velero/pull/11023) — velero-io/velero
 - [#11021 Add DCO sign-off guidance to Copilot instructions](https://github.com/velero-io/velero/pull/11021) — velero-io/velero
 - [#10956 fix(test): update GetCACertFromBSL call to new BSL-object signature](https://github.com/velero-io/velero/pull/10956) — velero-io/velero
 - [#10955 backport: reapply source PR's release-scoped labels on backport PRs](https://github.com/velero-io/velero/pull/10955) — velero-io/velero
@@ -150,7 +151,7 @@
 - [#67 oadp-bot: auto-approve rebasebot-app PRs (oadp-1.5)](https://github.com/migtools/kopia/pull/67) — migtools/kopia
 - [#66 oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)](https://github.com/migtools/kopia/pull/66) — migtools/kopia
 
-**Other** (80)
+**Other** (79)
 - [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
 - [#672 499 for client disconnects; claude-tier alias defaults](https://github.com/kaovilai/dotfiles/pull/672) — kaovilai/dotfiles
 - [#1244 Onboarding and Settings: point a provider at your own endpoint](https://github.com/walidboulanouar/freefall/pull/1244) — walidboulanouar/freefall
@@ -230,8 +231,7 @@
 - [#18 [auto-sync] Merge upstream/dev (176 commits, v2.9.22) into dev](https://github.com/kaovilai/copilot-api/pull/18) — kaovilai/copilot-api
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
 - [#214 ci(locks): let auto-fix push lock files; stop dependabot bumping generated locks](https://github.com/kaovilai/github-bot-command-palette/pull/214) — kaovilai/github-bot-command-palette
-- [#213 fix(picker): rehearse dropdown double-window race + collapsible sections w/ dynamic plugin relevance](https://github.com/kaovilai/github-bot-command-palette/pull/213) — kaovilai/github-bot-command-palette
-## PRs Reviewed (87)
+## PRs Reviewed (86)
 
 **velero-io** (29)
 - [#11020 [Backport release-1.19] Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/11020) — velero-io/velero
@@ -264,7 +264,7 @@
 - [#10944 docs: add Oreon IT to ADOPTERS.md](https://github.com/velero-io/velero/pull/10944) — velero-io/velero
 - [#10940 [Backport release-1.19] fix(kopia): fix block restore write loop slice bounds](https://github.com/velero-io/velero/pull/10940) — velero-io/velero
 
-**openshift** (28)
+**openshift** (27)
 - [#524 Bump the go-dependencies group with 4 updates](https://github.com/openshift/openshift-velero-plugin/pull/524) — openshift/openshift-velero-plugin
 - [#507 Bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6](https://github.com/openshift/openshift-velero-plugin/pull/507) — openshift/openshift-velero-plugin
 - [#191 Merge https://github.com/openshift/oadp-must-gather/tree/oadp-1.4 (4174aa1) into oadp-1.4](https://github.com/openshift/oadp-must-gather/pull/191) — openshift/oadp-must-gather
@@ -292,7 +292,6 @@
 - [#183 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-gcp/pull/183) — openshift/velero-plugin-for-gcp
 - [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
-- [#96 Skip Auto Request Review on openshift fork](https://github.com/openshift/velero-plugin-for-csi/pull/96) — openshift/velero-plugin-for-csi
 
 **migtools** (29)
 - [#278 [oadp-1.7] perf: event-driven concurrency slot notification with safety-net poll](https://github.com/migtools/kubevirt-datamover-controller/pull/278) — migtools/kubevirt-datamover-controller
