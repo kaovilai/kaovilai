@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:07:37Z",
+  "updatedAt": "2026-12-22T21:07:45Z",
   "prs": [
     {
       "number": 5,
@@ -2217,7 +2217,7 @@
         "Area/Design",
         "has-changelog"
       ],
-      "updatedAt": "2026-12-22T06:56:33Z",
+      "updatedAt": "2026-12-22T20:01:03Z",
       "workstream": "Velero",
       "ciChecks": [
         {
@@ -9354,48 +9354,12 @@
         "ok-to-test",
         "oadp-bot"
       ],
-      "updatedAt": "2026-12-22T17:57:24Z",
+      "updatedAt": "2026-12-22T21:02:54Z",
       "workstream": "OADP",
       "ciChecks": [
         {
           "name": "ci/prow/4.22-e2e-test-cli-aws",
           "conclusion": "FAILURE"
-        },
-        {
-          "name": "ci/prow/4.22-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/4.22-virt-kdm-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/4.22-virt-nokdm-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/4.23-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/4.23-virt-kdm-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/4.23-virt-nokdm-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.0-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.0-virt-kdm-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.0-virt-nokdm-e2e-test-aws",
-          "conclusion": "PENDING"
         },
         {
           "name": "CodeRabbit",
@@ -9414,6 +9378,10 @@
           "conclusion": "SUCCESS"
         },
         {
+          "name": "ci/prow/4.22-e2e-test-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
           "name": "ci/prow/4.22-e2e-test-hcp-aws",
           "conclusion": "SUCCESS"
         },
@@ -9422,7 +9390,19 @@
           "conclusion": "SUCCESS"
         },
         {
+          "name": "ci/prow/4.22-virt-kdm-e2e-test-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/4.22-virt-nokdm-e2e-test-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
           "name": "ci/prow/4.23-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/4.23-e2e-test-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -9438,7 +9418,19 @@
           "conclusion": "SUCCESS"
         },
         {
+          "name": "ci/prow/4.23-virt-kdm-e2e-test-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/4.23-virt-nokdm-e2e-test-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
           "name": "ci/prow/5.0-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.0-e2e-test-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -9451,6 +9443,14 @@
         },
         {
           "name": "ci/prow/5.0-images",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.0-virt-kdm-e2e-test-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.0-virt-nokdm-e2e-test-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -10354,6 +10354,30 @@
           "conclusion": "FAILURE"
         },
         {
+          "name": "ci/prow/4.20-e2e-test-aws",
+          "conclusion": "FAILURE"
+        },
+        {
+          "name": "ci/prow/4.19-e2e-test-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/4.19-e2e-test-hcp-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/4.19-e2e-test-kubevirt-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/4.20-e2e-test-hcp-aws",
+          "conclusion": "PENDING"
+        },
+        {
+          "name": "ci/prow/4.20-e2e-test-kubevirt-aws",
+          "conclusion": "PENDING"
+        },
+        {
           "name": "CodeRabbit",
           "conclusion": "SUCCESS"
         },
@@ -10366,18 +10390,6 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "ci/prow/4.19-e2e-test-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/4.19-e2e-test-hcp-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/4.19-e2e-test-kubevirt-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
           "name": "ci/prow/4.19-images",
           "conclusion": "SUCCESS"
         },
@@ -10386,19 +10398,7 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "ci/prow/4.20-e2e-test-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
           "name": "ci/prow/4.20-e2e-test-cli-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/4.20-e2e-test-hcp-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/4.20-e2e-test-kubevirt-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -10918,52 +10918,6 @@
       ]
     },
     {
-      "number": 202,
-      "repo": "openshift/velero-plugin-for-aws",
-      "org": "openshift",
-      "title": "fix(deps): Fix CVE-2026-97044",
-      "url": "https://github.com/openshift/velero-plugin-for-aws/pull/202",
-      "targetBranch": "oadp-1.6",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "oadp-rebasebot-app[bot]",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "sseago"
-      ],
-      "isDraft": false,
-      "labels": [
-        "approved",
-        "lgtm",
-        "ok-to-test",
-        "oadp-bot"
-      ],
-      "updatedAt": "2026-12-22T17:58:09Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "get-go-version / extract",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 183,
       "repo": "openshift/velero-plugin-for-gcp",
       "org": "openshift",
@@ -11001,55 +10955,6 @@
         },
         {
           "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
-      "number": 146,
-      "repo": "openshift/velero-plugin-for-legacy-aws",
-      "org": "openshift",
-      "title": "Bump golang.org/x/net to v0.64.0",
-      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146",
-      "targetBranch": "oadp-1.6",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "redhat-chai-bot",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "weshayutin"
-      ],
-      "isDraft": false,
-      "labels": [
-        "ok-to-test",
-        "lgtm",
-        "approved"
-      ],
-      "updatedAt": "2026-12-22T17:35:54Z",
-      "workstream": "Velero",
-      "ciChecks": [
-        {
-          "name": "get-go-version / extract",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/unit-test",
           "conclusion": "SUCCESS"
         }
       ]
@@ -14617,36 +14522,13 @@
       ]
     },
     {
-      "number": 1244,
-      "repo": "walidboulanouar/freefall",
-      "org": "walidboulanouar",
-      "title": "Onboarding and Settings: point a provider at your own endpoint",
-      "url": "https://github.com/walidboulanouar/freefall/pull/1244",
-      "targetBranch": "main",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-12-17T22:24:47Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "GitGuardian Security Checks",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 2255,
       "repo": "storytold/craft-anything",
       "org": "storytold",
       "title": "Show a model change as pending in Settings while its save waits",
       "url": "https://github.com/storytold/craft-anything/pull/2255",
       "targetBranch": "main",
-      "status": "ci-pending",
+      "status": "ready",
       "milestone": null,
       "author": "kaovilai",
       "isCopilotAuthored": false,
@@ -14694,7 +14576,7 @@
         },
         {
           "name": "gate / gate (ubuntu-24.04)",
-          "conclusion": ""
+          "conclusion": "SUCCESS"
         },
         {
           "name": "gate / cache warm (${{ matrix.os }})",
@@ -14706,6 +14588,14 @@
         },
         {
           "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache replace (gate)",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / gate (${{ matrix.os }})",
           "conclusion": "SKIPPED"
         },
         {
@@ -14715,6 +14605,29 @@
         {
           "name": "CodeRabbit",
           "conclusion": "SKIPPED"
+        }
+      ]
+    },
+    {
+      "number": 1244,
+      "repo": "walidboulanouar/freefall",
+      "org": "walidboulanouar",
+      "title": "Onboarding and Settings: point a provider at your own endpoint",
+      "url": "https://github.com/walidboulanouar/freefall/pull/1244",
+      "targetBranch": "main",
+      "status": "ready",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [],
+      "updatedAt": "2026-12-17T22:24:47Z",
+      "workstream": "Uncategorized",
+      "ciChecks": [
+        {
+          "name": "GitGuardian Security Checks",
+          "conclusion": "SUCCESS"
         }
       ]
     },
@@ -15898,11 +15811,11 @@
       "isDraft": false,
       "labels": [
         "vouch:unvouched",
-        "size:M",
+        "size:L",
         "takeover:blocked",
         "needs-rebase"
       ],
-      "updatedAt": "2026-12-22T19:04:47Z",
+      "updatedAt": "2026-12-22T19:27:19Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -15967,7 +15880,7 @@
         },
         {
           "name": "Test Server 3",
-          "conclusion": ""
+          "conclusion": "SUCCESS"
         },
         {
           "name": "Test Server 4",
@@ -16022,8 +15935,12 @@
           "conclusion": "SUCCESS"
         },
         {
+          "name": "Check",
+          "conclusion": "SUCCESS"
+        },
+        {
           "name": "CodeRabbit",
-          "conclusion": ""
+          "conclusion": "SKIPPED"
         },
         {
           "name": "Proof",
@@ -16033,7 +15950,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-22T19:07:37Z",
+    "updatedAt": "2026-12-22T21:07:45Z",
     "needsReview": [
       {
         "number": 68,
@@ -16212,36 +16129,6 @@
         "updatedAt": "2026-04-08T15:23:08Z"
       },
       {
-        "number": 79327,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "OADP: migrate CI to FBC catalog image (no operator-sdk) + TechPreview",
-        "url": "https://github.com/openshift/release/pull/79327",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "mpryc",
-          "mrnold"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 195,
-        "updatedAt": "2026-06-09T20:45:40Z"
-      },
-      {
         "number": 216,
         "repo": "migtools/oadp-cli",
         "org": "migtools",
@@ -16405,37 +16292,6 @@
         "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
-        "number": 80150,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
-        "url": "https://github.com/openshift/release/pull/80150",
-        "targetBranch": "main",
-        "author": "Prucek",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved",
-          "rehearsals-ack"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "pruan-rht",
-          "smg247"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 132,
-        "updatedAt": "2026-08-11T20:28:19Z"
-      },
-      {
         "number": 7941,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16585,7 +16441,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 112,
+        "waitingDays": 113,
         "updatedAt": "2026-08-31T20:24:39Z"
       },
       {
@@ -16614,7 +16470,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 102,
+        "waitingDays": 103,
         "updatedAt": "2026-09-10T20:07:54Z"
       },
       {
@@ -17641,6 +17497,35 @@
         "updatedAt": "2026-11-25T14:39:45Z"
       },
       {
+        "number": 193,
+        "repo": "openshift/velero-plugin-for-aws",
+        "org": "openshift",
+        "title": "Bump konflux.Dockerfile Go builder to 1.27",
+        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "redhat-chai-bot"
+        ],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 22,
+        "updatedAt": "2026-11-30T20:16:25Z"
+      },
+      {
         "number": 2379,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17669,35 +17554,6 @@
         "reason": "awaitingReview",
         "waitingDays": 21,
         "updatedAt": "2026-12-01T01:31:51Z"
-      },
-      {
-        "number": 193,
-        "repo": "openshift/velero-plugin-for-aws",
-        "org": "openshift",
-        "title": "Bump konflux.Dockerfile Go builder to 1.27",
-        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "redhat-chai-bot"
-        ],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 21,
-        "updatedAt": "2026-11-30T20:16:25Z"
       },
       {
         "number": 10918,
@@ -17740,7 +17596,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17994,7 +17850,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 10,
+        "waitingDays": 11,
         "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
@@ -18086,6 +17942,64 @@
         "updatedAt": "2026-12-18T18:14:18Z"
       },
       {
+        "number": 245,
+        "repo": "migtools/kubevirt-datamover-controller",
+        "org": "migtools",
+        "title": "fix: stop gate hot loop, avoid priority-queue starvation, scope cache (part of #244)",
+        "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/245",
+        "targetBranch": "oadp-dev",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "mpryc",
+          "weshayutin"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 1,
+        "updatedAt": "2026-12-21T19:26:00Z"
+      },
+      {
+        "number": 525,
+        "repo": "openshift/openshift-velero-plugin",
+        "org": "openshift",
+        "title": "Honor BSL s3ForcePathStyle when copying imagestream images",
+        "url": "https://github.com/openshift/openshift-velero-plugin/pull/525",
+        "targetBranch": "oadp-dev",
+        "author": "maprea",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "needs-ok-to-test"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "Joeavaikath",
+          "kaovilai"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 1,
+        "updatedAt": "2026-12-21T20:10:05Z"
+      },
+      {
         "number": 11021,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -18113,35 +18027,6 @@
         "reason": "awaitingReview",
         "waitingDays": 1,
         "updatedAt": "2026-12-21T15:11:45Z"
-      },
-      {
-        "number": 245,
-        "repo": "migtools/kubevirt-datamover-controller",
-        "org": "migtools",
-        "title": "fix: stop gate hot loop, avoid priority-queue starvation, scope cache (part of #244)",
-        "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/245",
-        "targetBranch": "oadp-dev",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "mpryc",
-          "weshayutin"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-21T19:26:00Z"
       },
       {
         "number": 2272,
@@ -18172,35 +18057,6 @@
         "reason": "awaitingReview",
         "waitingDays": 0,
         "updatedAt": "2026-12-22T09:32:19Z"
-      },
-      {
-        "number": 525,
-        "repo": "openshift/openshift-velero-plugin",
-        "org": "openshift",
-        "title": "Honor BSL s3ForcePathStyle when copying imagestream images",
-        "url": "https://github.com/openshift/openshift-velero-plugin/pull/525",
-        "targetBranch": "oadp-dev",
-        "author": "maprea",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "needs-ok-to-test"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "Joeavaikath",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-21T20:10:05Z"
       },
       {
         "number": 2254,
@@ -18279,7 +18135,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-22T06:56:33Z"
+        "updatedAt": "2026-12-22T20:01:03Z"
       }
     ],
     "approvedWaitingToLand": [
@@ -18427,7 +18283,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 119,
+        "waitingDays": 120,
         "updatedAt": "2026-08-24T20:54:41Z"
       },
       {
@@ -18453,7 +18309,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 119,
+        "waitingDays": 120,
         "updatedAt": "2026-08-24T20:54:27Z"
       },
       {
@@ -18479,7 +18335,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 119,
+        "waitingDays": 120,
         "updatedAt": "2026-08-24T20:54:48Z"
       },
       {
@@ -18505,7 +18361,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 119,
+        "waitingDays": 120,
         "updatedAt": "2026-08-24T20:55:14Z"
       },
       {
@@ -19381,70 +19237,7 @@
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
         "waitingDays": 0,
-        "updatedAt": "2026-12-22T17:57:24Z"
-      },
-      {
-        "number": 202,
-        "repo": "openshift/velero-plugin-for-aws",
-        "org": "openshift",
-        "title": "fix(deps): Fix CVE-2026-97044",
-        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/202",
-        "targetBranch": "oadp-1.6",
-        "author": "oadp-rebasebot-app[bot]",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "sseago"
-        ],
-        "labels": [
-          "approved",
-          "lgtm",
-          "ok-to-test",
-          "oadp-bot"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": true,
-        "reviewDecision": "APPROVED",
-        "approvalCount": 2,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "PrasadJoshi12"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-22T17:58:09Z"
-      },
-      {
-        "number": 146,
-        "repo": "openshift/velero-plugin-for-legacy-aws",
-        "org": "openshift",
-        "title": "Bump golang.org/x/net to v0.64.0",
-        "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146",
-        "targetBranch": "oadp-1.6",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "weshayutin"
-        ],
-        "labels": [
-          "ok-to-test",
-          "lgtm",
-          "approved"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": true,
-        "reviewDecision": "APPROVED",
-        "approvalCount": 3,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-22T17:35:54Z"
+        "updatedAt": "2026-12-22T21:02:54Z"
       }
     ]
   }
