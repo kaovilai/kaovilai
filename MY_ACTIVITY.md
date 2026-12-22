@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-23 — 2026-12-22
-> **Generated:** 2026-12-22 22:07:39 UTC
+> **Generated:** 2026-12-22 23:08:49 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,7 @@
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
 ## PRs Reviewed (85)
 
-**velero-io** (22)
+**velero-io** (21)
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
@@ -255,9 +255,9 @@
 - [#10863 Create the VolumeGroupSnapshot restore stub with every member's snapshot handle](https://github.com/velero-io/velero/pull/10863) — velero-io/velero
 - [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
 - [#10939 Reject negative parallel upload flags in backup create](https://github.com/velero-io/velero/pull/10939) — velero-io/velero
-- [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
 
-**openshift** (32)
+**openshift** (33)
+- [#2586 Merge https://github.com/openshift/oadp-operator/tree/oadp-1.6 (564712d) into oadp-1.6](https://github.com/openshift/oadp-operator/pull/2586) — openshift/oadp-operator
 - [#2585 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/oadp-operator/pull/2585) — openshift/oadp-operator
 - [#146 Bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146) — openshift/velero-plugin-for-legacy-aws
 - [#202 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero-plugin-for-aws/pull/202) — openshift/velero-plugin-for-aws
