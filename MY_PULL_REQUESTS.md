@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-22 16:10:19 UTC
+> Last updated: 2026-12-22 17:08:09 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -75,6 +75,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2555](https://img.shields.io/badge/PR%20%232555-ready-green)](https://github.com/openshift/oadp-operator/pull/2555) **openshift/oadp-operator** → `oadp-1.5` - [oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test
 - [![PR #2577](https://img.shields.io/badge/PR%20%232577-ready-green)](https://github.com/openshift/oadp-operator/pull/2577) **openshift/oadp-operator** → `oadp-dev` - OADP-9189: Support hostAliases in DPA podConfig
 - [![PR #2580](https://img.shields.io/badge/PR%20%232580-ready-green)](https://github.com/openshift/oadp-operator/pull/2580) **openshift/oadp-operator** → `oadp-dev` - add konflux.Dockerfile to oadp-dev for future branch cuts
+- [![PR #2583](https://img.shields.io/badge/PR%20%232583-ready-green)](https://github.com/openshift/oadp-operator/pull/2583) **openshift/oadp-operator** → `oadp-1.7` - Only reconcile OADP DPT CRs in the operator namespace
 - [![PR #2980](https://img.shields.io/badge/PR%20%232980-ready-green)](https://github.com/openshift/cluster-kube-descheduler-operator/pull/2980) **openshift/cluster-kube-descheduler-operator** → `main` - fix(operator): recompute protected namespaces on every sync
 - [![PR #511](https://img.shields.io/badge/PR%20%23511-ready-green)](https://github.com/openshift/openshift-velero-plugin/pull/511) **openshift/openshift-velero-plugin** → `oadp-dev` - Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0
 - [![PR #525](https://img.shields.io/badge/PR%20%23525-ready-green)](https://github.com/openshift/openshift-velero-plugin/pull/525) **openshift/openshift-velero-plugin** → `oadp-dev` - Honor BSL s3ForcePathStyle when copying imagestream images
