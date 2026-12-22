@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-22 17:08:09 UTC
+> Last updated: 2026-12-22 18:11:01 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -75,7 +75,7 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2555](https://img.shields.io/badge/PR%20%232555-ready-green)](https://github.com/openshift/oadp-operator/pull/2555) **openshift/oadp-operator** → `oadp-1.5` - [oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test
 - [![PR #2577](https://img.shields.io/badge/PR%20%232577-ready-green)](https://github.com/openshift/oadp-operator/pull/2577) **openshift/oadp-operator** → `oadp-dev` - OADP-9189: Support hostAliases in DPA podConfig
 - [![PR #2580](https://img.shields.io/badge/PR%20%232580-ready-green)](https://github.com/openshift/oadp-operator/pull/2580) **openshift/oadp-operator** → `oadp-dev` - add konflux.Dockerfile to oadp-dev for future branch cuts
-- [![PR #2583](https://img.shields.io/badge/PR%20%232583-ready-green)](https://github.com/openshift/oadp-operator/pull/2583) **openshift/oadp-operator** → `oadp-1.7` - Only reconcile OADP DPT CRs in the operator namespace
+- [![PR #2585](https://img.shields.io/badge/PR%20%232585-ready-green)](https://github.com/openshift/oadp-operator/pull/2585) **openshift/oadp-operator** → `oadp-1.6` - fix(deps): Fix CVE-2026-97044
 - [![PR #2980](https://img.shields.io/badge/PR%20%232980-ready-green)](https://github.com/openshift/cluster-kube-descheduler-operator/pull/2980) **openshift/cluster-kube-descheduler-operator** → `main` - fix(operator): recompute protected namespaces on every sync
 - [![PR #511](https://img.shields.io/badge/PR%20%23511-ready-green)](https://github.com/openshift/openshift-velero-plugin/pull/511) **openshift/openshift-velero-plugin** → `oadp-dev` - Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0
 - [![PR #525](https://img.shields.io/badge/PR%20%23525-ready-green)](https://github.com/openshift/openshift-velero-plugin/pull/525) **openshift/openshift-velero-plugin** → `oadp-dev` - Honor BSL s3ForcePathStyle when copying imagestream images
@@ -85,11 +85,13 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #80](https://img.shields.io/badge/PR%20%2380-ready-green)](https://github.com/openshift/restic/pull/80) **openshift/restic** → `oadp-dev` - oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)
 - [![PR #82734](https://img.shields.io/badge/PR%20%2382734-ready-green)](https://github.com/openshift/release/pull/82734) **openshift/release** → `main` - ci-operator/config: switch OADP build_root from image_stream_tag to project_image
 - [![PR #89](https://img.shields.io/badge/PR%20%2389-ready-green)](https://github.com/openshift/oadp-must-gather/pull/89) **openshift/oadp-must-gather** → `oadp-dev` - update the golang version
+- [![PR #146](https://img.shields.io/badge/PR%20%23146-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146) **openshift/velero-plugin-for-legacy-aws** → `oadp-1.6` - Bump golang.org/x/net to v0.64.0
 - [![PR #174](https://img.shields.io/badge/PR%20%23174-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/174) **openshift/velero-plugin-for-microsoft-azure** → `oadp-dev` - Remove bz-pr-action GitHub Actions workflow
 - [![PR #175](https://img.shields.io/badge/PR%20%23175-waiting--merge-blue)](https://github.com/openshift/oadp-must-gather/pull/175) **openshift/oadp-must-gather** → `oadp-dev` - Add AGENTS.md and AI tool configs for agentic development readiness
 - [![PR #175](https://img.shields.io/badge/PR%20%23175-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/175) **openshift/velero-plugin-for-microsoft-azure** → `oadp-dev` - Remove obsolete bz-on-pr-merge workflow
 - [![PR #182](https://img.shields.io/badge/PR%20%23182-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182) **openshift/velero-plugin-for-microsoft-azure** → `oadp-1.4` - Update auto-request-review action to v0.13.0
 - [![PR #183](https://img.shields.io/badge/PR%20%23183-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-gcp/pull/183) **openshift/velero-plugin-for-gcp** → `oadp-1.4` - Update auto-request-review action to v0.13.0
+- [![PR #202](https://img.shields.io/badge/PR%20%23202-waiting--merge-blue)](https://github.com/openshift/velero-plugin-for-aws/pull/202) **openshift/velero-plugin-for-aws** → `oadp-1.6` - fix(deps): Fix CVE-2026-97044
 - [![PR #225](https://img.shields.io/badge/PR%20%23225-waiting--merge-blue)](https://github.com/openshift/hypershift-oadp-plugin/pull/225) **openshift/hypershift-oadp-plugin** → `main` - fix: add velero to renovate ignoreDeps
 - [![PR #233](https://img.shields.io/badge/PR%20%23233-waiting--merge-blue)](https://github.com/openshift/hypershift-oadp-plugin/pull/233) **openshift/hypershift-oadp-plugin** → `oadp-1.5` - Add CODEOWNERS file based on OWNERS approvers
 - [![PR #2477](https://img.shields.io/badge/PR%20%232477-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2477) **openshift/oadp-operator** → `oadp-dev` - Add AGENTS.md and AI tool configs for agentic development readiness
