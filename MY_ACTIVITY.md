@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-23 — 2026-12-22
-> **Generated:** 2026-12-22 20:15:26 UTC
+> **Generated:** 2026-12-22 21:07:04 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -258,9 +258,9 @@
 - [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
 
 **openshift** (32)
+- [#2585 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/oadp-operator/pull/2585) — openshift/oadp-operator
 - [#146 Bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146) — openshift/velero-plugin-for-legacy-aws
 - [#202 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero-plugin-for-aws/pull/202) — openshift/velero-plugin-for-aws
-- [#2585 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/oadp-operator/pull/2585) — openshift/oadp-operator
 - [#147 fix(deps): Fix 1 CVEs](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/147) — openshift/velero-plugin-for-legacy-aws
 - [#204 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero-plugin-for-gcp/pull/204) — openshift/velero-plugin-for-gcp
 - [#626 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero/pull/626) — openshift/velero
