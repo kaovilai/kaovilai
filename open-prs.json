@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:09:08Z",
+  "updatedAt": "2026-12-22T16:10:19Z",
   "prs": [
     {
       "number": 5,
@@ -10787,288 +10787,6 @@
       ]
     },
     {
-      "number": 625,
-      "repo": "openshift/velero",
-      "org": "openshift",
-      "title": "fix(deps): Fix CVE-2026-97044",
-      "url": "https://github.com/openshift/velero/pull/625",
-      "targetBranch": "oadp-1.4",
-      "status": "waiting-merge",
-      "milestone": null,
-      "author": "oadp-rebasebot-app[bot]",
-      "isCopilotAuthored": false,
-      "assignees": [
-        "akarol",
-        "kaovilai"
-      ],
-      "isDraft": false,
-      "labels": [
-        "approved",
-        "lgtm",
-        "oadp-bot"
-      ],
-      "updatedAt": "2026-12-22T12:50:11Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "Run Codespell",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Run CI",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Run Linter Check",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "build",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "build-cli",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.23.17)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.24.17)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.25.16)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.26.13)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.27.10)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.28.6)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.23.17, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "crd-check (1.29.1)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.24.17, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.25.16, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.26.13, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.27.10, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.28.6, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, Basic\\]\\[ClusterResource)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, ResourceFiltering)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, Schedule\\]\\[OrderedResources)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, Basic\\]\\[Nodeport)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "run-e2e-test (1.29.1, Basic\\]\\[StorageClass)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 183,
       "repo": "openshift/velero-plugin-for-gcp",
       "org": "openshift",
@@ -14682,7 +14400,7 @@
       "assignees": [],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-12-22T12:32:30Z",
+      "updatedAt": "2026-12-22T15:32:13Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -16208,7 +15926,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-22T15:09:08Z",
+    "updatedAt": "2026-12-22T16:10:19Z",
     "needsReview": [
       {
         "number": 68,
@@ -16383,7 +16101,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 257,
+        "waitingDays": 258,
         "updatedAt": "2026-04-08T15:23:08Z"
       },
       {
@@ -16445,7 +16163,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 173,
+        "waitingDays": 174,
         "updatedAt": "2026-07-01T15:33:31Z"
       },
       {
@@ -16578,37 +16296,6 @@
         "reason": "awaitingReview",
         "waitingDays": 132,
         "updatedAt": "2026-08-12T04:09:10Z"
-      },
-      {
-        "number": 80150,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
-        "url": "https://github.com/openshift/release/pull/80150",
-        "targetBranch": "main",
-        "author": "Prucek",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved",
-          "rehearsals-ack"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "pruan-rht",
-          "smg247"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 132,
-        "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
         "number": 7941,
@@ -16858,6 +16545,37 @@
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 83,
+        "updatedAt": "2026-09-30T15:17:14Z"
+      },
+      {
         "number": 10010,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16889,37 +16607,6 @@
         "reason": "awaitingReview",
         "waitingDays": 83,
         "updatedAt": "2026-09-29T18:16:07Z"
-      },
-      {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 82,
-        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 10699,
@@ -17679,6 +17366,36 @@
         "updatedAt": "2026-11-25T01:39:31Z"
       },
       {
+        "number": 2473,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "fix(e2e): route/proxy 503 fallback and empty checksum exec flakes",
+        "url": "https://github.com/openshift/oadp-operator/pull/2473",
+        "targetBranch": "oadp-dev",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "hhpatel14",
+          "weshayutin",
+          "Joeavaikath"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 27,
+        "updatedAt": "2026-11-25T15:59:51Z"
+      },
+      {
         "number": 2519,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17784,62 +17501,6 @@
         "reason": "awaitingReview",
         "waitingDays": 27,
         "updatedAt": "2026-11-25T14:39:45Z"
-      },
-      {
-        "number": 2255,
-        "repo": "storytold/craft-anything",
-        "org": "storytold",
-        "title": "Show a model change as pending in Settings while its save waits",
-        "url": "https://github.com/storytold/craft-anything/pull/2255",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "CHANGES_REQUESTED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "tanish2k09"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 27,
-        "updatedAt": "2026-11-25T04:28:38Z"
-      },
-      {
-        "number": 2473,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "fix(e2e): route/proxy 503 fallback and empty checksum exec flakes",
-        "url": "https://github.com/openshift/oadp-operator/pull/2473",
-        "targetBranch": "oadp-dev",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "hhpatel14",
-          "weshayutin",
-          "Joeavaikath"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 26,
-        "updatedAt": "2026-11-25T15:59:51Z"
       },
       {
         "number": 2379,
@@ -18287,6 +17948,35 @@
         "updatedAt": "2026-12-18T18:14:18Z"
       },
       {
+        "number": 11021,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Add DCO sign-off guidance to Copilot instructions",
+        "url": "https://github.com/velero-io/velero/pull/11021",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai",
+          "Copilot"
+        ],
+        "labels": [
+          "kind/changelog-not-required"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 1,
+        "updatedAt": "2026-12-21T15:11:45Z"
+      },
+      {
         "number": 245,
         "repo": "migtools/kubevirt-datamover-controller",
         "org": "migtools",
@@ -18385,7 +18075,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18396,36 +18086,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-22T12:32:30Z"
-      },
-      {
-        "number": 11021,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Add DCO sign-off guidance to Copilot instructions",
-        "url": "https://github.com/velero-io/velero/pull/11021",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai",
-          "Copilot"
-        ],
-        "labels": [
-          "kind/changelog-not-required"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-21T15:11:45Z"
+        "updatedAt": "2026-12-22T15:32:13Z"
       },
       {
         "number": 11024,
@@ -18483,7 +18144,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 257,
+        "waitingDays": 258,
         "updatedAt": "2026-04-08T15:22:30Z"
       },
       {
@@ -19255,7 +18916,7 @@
           "needs-approver-review",
           "approved-vep"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -19527,40 +19188,6 @@
         "reason": "pendingMerge",
         "waitingDays": 2,
         "updatedAt": "2026-12-20T09:34:16Z"
-      },
-      {
-        "number": 625,
-        "repo": "openshift/velero",
-        "org": "openshift",
-        "title": "fix(deps): Fix CVE-2026-97044",
-        "url": "https://github.com/openshift/velero/pull/625",
-        "targetBranch": "oadp-1.4",
-        "author": "oadp-rebasebot-app[bot]",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "akarol",
-          "kaovilai"
-        ],
-        "labels": [
-          "approved",
-          "lgtm",
-          "oadp-bot"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": true,
-        "hasProwApproval": true,
-        "hasGithubApproval": true,
-        "reviewDecision": "APPROVED",
-        "approvalCount": 2,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "shubham-pampattiwar",
-          "sseago"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-22T12:50:11Z"
       }
     ]
   }
