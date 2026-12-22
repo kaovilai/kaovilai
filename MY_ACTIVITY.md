@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-23 — 2026-12-22
-> **Generated:** 2026-12-22 06:44:43 UTC
+> **Generated:** 2026-12-22 12:11:53 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,13 +233,13 @@
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
 ## PRs Reviewed (86)
 
-**velero-io** (29)
-- [#11020 [Backport release-1.19] Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/11020) — velero-io/velero
+**velero-io** (24)
+- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
+- [#11020 [Backport release-1.19] Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/11020) — velero-io/velero
 - [#11015 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.210 to 0.2.219](https://github.com/velero-io/velero/pull/11015) — velero-io/velero
 - [#11016 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.168 to 0.0.176](https://github.com/velero-io/velero/pull/11016) — velero-io/velero
 - [#11017 build(deps): bump the github-actions group with 4 updates](https://github.com/velero-io/velero/pull/11017) — velero-io/velero
-- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#10994 [Backport release-1.19] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10994) — velero-io/velero
@@ -258,13 +258,9 @@
 - [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
 - [#10960 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208](https://github.com/velero-io/velero/pull/10960) — velero-io/velero
 - [#10961 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167](https://github.com/velero-io/velero/pull/10961) — velero-io/velero
-- [#10957 [Backport release-1.19] Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10957) — velero-io/velero
-- [#10942 Fix restore finalization for restore names longer than 63 characters](https://github.com/velero-io/velero/pull/10942) — velero-io/velero
-- [#10654 Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10654) — velero-io/velero
-- [#10944 docs: add Oreon IT to ADOPTERS.md](https://github.com/velero-io/velero/pull/10944) — velero-io/velero
-- [#10940 [Backport release-1.19] fix(kopia): fix block restore write loop slice bounds](https://github.com/velero-io/velero/pull/10940) — velero-io/velero
 
-**openshift** (27)
+**openshift** (28)
+- [#626 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero/pull/626) — openshift/velero
 - [#524 Bump the go-dependencies group with 4 updates](https://github.com/openshift/openshift-velero-plugin/pull/524) — openshift/openshift-velero-plugin
 - [#507 Bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6](https://github.com/openshift/openshift-velero-plugin/pull/507) — openshift/openshift-velero-plugin
 - [#191 Merge https://github.com/openshift/oadp-must-gather/tree/oadp-1.4 (4174aa1) into oadp-1.4](https://github.com/openshift/oadp-must-gather/pull/191) — openshift/oadp-must-gather
@@ -293,7 +289,11 @@
 - [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
 
-**migtools** (29)
+**migtools** (33)
+- [#55 fix(deps): bump golang.org/x/net to v0.64.0 (CVE-2026-97044)](https://github.com/migtools/oadp-vmdp/pull/55) — migtools/oadp-vmdp
+- [#72 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/filebrowser/pull/72) — migtools/filebrowser
+- [#79 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/kopia/pull/79) — migtools/kopia
+- [#78 fix(deps): Fix CVE-2026-37236, CVE-2026-97044](https://github.com/migtools/kopia/pull/78) — migtools/kopia
 - [#278 [oadp-1.7] perf: event-driven concurrency slot notification with safety-net poll](https://github.com/migtools/kubevirt-datamover-controller/pull/278) — migtools/kubevirt-datamover-controller
 - [#405 Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/405) — migtools/oadp-non-admin
 - [#297 Merge https://github.com/migtools/oadp-cli/tree/oadp-1.4 (7d2f515) into oadp-1.4](https://github.com/migtools/oadp-cli/pull/297) — migtools/oadp-cli

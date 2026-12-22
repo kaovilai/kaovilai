@@ -3,7 +3,7 @@
     "start": "2026-09-23",
     "end": "2026-12-22"
   },
-  "generatedAt": "2026-12-22T06:44:43Z",
+  "generatedAt": "2026-12-22T12:11:53Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,6 +1817,69 @@
   ],
   "prsReviewed": [
     {
+      "number": 10677,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Modern backup format design",
+      "url": "https://github.com/velero-io/velero/pull/10677",
+      "date": "2026-12-22T11:29:08Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 626,
+      "repo": "openshift/velero",
+      "org": "openshift",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/openshift/velero/pull/626",
+      "date": "2026-12-22T10:11:17Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 10993,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources",
+      "url": "https://github.com/velero-io/velero/pull/10993",
+      "date": "2026-12-22T08:37:00Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 55,
+      "repo": "migtools/oadp-vmdp",
+      "org": "migtools",
+      "title": "fix(deps): bump golang.org/x/net to v0.64.0 (CVE-2026-97044)",
+      "url": "https://github.com/migtools/oadp-vmdp/pull/55",
+      "date": "2026-12-22T08:21:52Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 72,
+      "repo": "migtools/filebrowser",
+      "org": "migtools",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/migtools/filebrowser/pull/72",
+      "date": "2026-12-22T08:13:28Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 79,
+      "repo": "migtools/kopia",
+      "org": "migtools",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/migtools/kopia/pull/79",
+      "date": "2026-12-22T08:09:11Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 78,
+      "repo": "migtools/kopia",
+      "org": "migtools",
+      "title": "fix(deps): Fix CVE-2026-37236, CVE-2026-97044",
+      "url": "https://github.com/migtools/kopia/pull/78",
+      "date": "2026-12-22T06:53:35Z",
+      "workstream": "Uncategorized"
+    },
+    {
       "number": 278,
       "repo": "migtools/kubevirt-datamover-controller",
       "org": "migtools",
@@ -1850,15 +1913,6 @@
       "title": "[Backport release-1.19] Skip restore informer cache for resources without watch support",
       "url": "https://github.com/velero-io/velero/pull/11020",
       "date": "2026-12-21T15:12:18Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10993,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources",
-      "url": "https://github.com/velero-io/velero/pull/10993",
-      "date": "2026-12-21T14:12:48Z",
       "workstream": "Velero"
     },
     {
@@ -1913,15 +1967,6 @@
       "title": "build(deps): bump the github-actions group with 4 updates",
       "url": "https://github.com/velero-io/velero/pull/11017",
       "date": "2026-12-21T08:27:41Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10677,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Modern backup format design",
-      "url": "https://github.com/velero-io/velero/pull/10677",
-      "date": "2026-12-21T06:44:35Z",
       "workstream": "Velero"
     },
     {
@@ -2544,51 +2589,6 @@
       "url": "https://github.com/migtools/filebrowser/pull/51",
       "date": "2026-12-06T00:20:42Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10957,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[Backport release-1.19] Fix restore finalization for restore names longer than 63 characters",
-      "url": "https://github.com/velero-io/velero/pull/10957",
-      "date": "2026-12-05T00:22:24Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10942,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Fix restore finalization for restore names longer than 63 characters",
-      "url": "https://github.com/velero-io/velero/pull/10942",
-      "date": "2026-12-04T20:49:15Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10654,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Add S3 SSE-C headers to download requests",
-      "url": "https://github.com/velero-io/velero/pull/10654",
-      "date": "2026-12-04T20:02:22Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10944,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "docs: add Oreon IT to ADOPTERS.md",
-      "url": "https://github.com/velero-io/velero/pull/10944",
-      "date": "2026-12-04T04:23:09Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10940,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[Backport release-1.19] fix(kopia): fix block restore write loop slice bounds",
-      "url": "https://github.com/velero-io/velero/pull/10940",
-      "date": "2026-12-03T17:58:53Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
