@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:11:01Z",
+  "updatedAt": "2026-12-22T19:07:37Z",
   "prs": [
     {
       "number": 5,
@@ -9358,15 +9358,11 @@
       "workstream": "OADP",
       "ciChecks": [
         {
-          "name": "ci/prow/4.22-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
           "name": "ci/prow/4.22-e2e-test-cli-aws",
-          "conclusion": "PENDING"
+          "conclusion": "FAILURE"
         },
         {
-          "name": "ci/prow/4.22-e2e-test-hcp-aws",
+          "name": "ci/prow/4.22-e2e-test-aws",
           "conclusion": "PENDING"
         },
         {
@@ -9382,14 +9378,6 @@
           "conclusion": "PENDING"
         },
         {
-          "name": "ci/prow/4.23-e2e-test-cli-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/4.23-e2e-test-hcp-aws",
-          "conclusion": "PENDING"
-        },
-        {
           "name": "ci/prow/4.23-virt-kdm-e2e-test-aws",
           "conclusion": "PENDING"
         },
@@ -9399,14 +9387,6 @@
         },
         {
           "name": "ci/prow/5.0-e2e-test-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.0-e2e-test-cli-aws",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "ci/prow/5.0-e2e-test-hcp-aws",
           "conclusion": "PENDING"
         },
         {
@@ -9434,6 +9414,10 @@
           "conclusion": "SUCCESS"
         },
         {
+          "name": "ci/prow/4.22-e2e-test-hcp-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
           "name": "ci/prow/4.22-images",
           "conclusion": "SUCCESS"
         },
@@ -9442,11 +9426,27 @@
           "conclusion": "SUCCESS"
         },
         {
+          "name": "ci/prow/4.23-e2e-test-cli-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/4.23-e2e-test-hcp-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
           "name": "ci/prow/4.23-images",
           "conclusion": "SUCCESS"
         },
         {
           "name": "ci/prow/5.0-ci-index",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.0-e2e-test-cli-aws",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "ci/prow/5.0-e2e-test-hcp-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -14247,89 +14247,6 @@
       ]
     },
     {
-      "number": 672,
-      "repo": "kaovilai/dotfiles",
-      "org": "kaovilai",
-      "title": "499 for client disconnects; claude-tier alias defaults",
-      "url": "https://github.com/kaovilai/dotfiles/pull/672",
-      "targetBranch": "main",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-12-18T01:01:20Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "validate-shell-files",
-          "conclusion": "CANCELLED"
-        },
-        {
-          "name": "Analyze (go)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "test (stable, scripts/hosted-only-go)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "validate-shell-files",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "review",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Analyze (python)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "test (stable, scripts/claude-provider-go)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Analyze (javascript)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "test (1.21, scripts/hosted-only-go)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "test (1.21, scripts/claude-provider-go)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "verify (fedora)",
-          "conclusion": "CANCELLED"
-        },
-        {
-          "name": "verify (fedora)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "verify (macos)",
-          "conclusion": "CANCELLED"
-        },
-        {
-          "name": "verify (macos)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeQL",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 2,
       "repo": "kaovilai/sill",
       "org": "kaovilai",
@@ -14700,29 +14617,6 @@
       ]
     },
     {
-      "number": 2255,
-      "repo": "storytold/craft-anything",
-      "org": "storytold",
-      "title": "Show a model change as pending in Settings while its save waits",
-      "url": "https://github.com/storytold/craft-anything/pull/2255",
-      "targetBranch": "main",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-11-25T04:28:38Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        }
-      ]
-    },
-    {
       "number": 1244,
       "repo": "walidboulanouar/freefall",
       "org": "walidboulanouar",
@@ -14742,6 +14636,85 @@
         {
           "name": "GitGuardian Security Checks",
           "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 2255,
+      "repo": "storytold/craft-anything",
+      "org": "storytold",
+      "title": "Show a model change as pending in Settings while its save waits",
+      "url": "https://github.com/storytold/craft-anything/pull/2255",
+      "targetBranch": "main",
+      "status": "ci-pending",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [],
+      "updatedAt": "2026-12-22T18:56:51Z",
+      "workstream": "Uncategorized",
+      "ciChecks": [
+        {
+          "name": "gate / main CI turn",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Plan coverage shards",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / select legs",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Build instrumented test archive",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / build (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Tests ${{ matrix.shard }}/${{ inputs.shards }}",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / lint (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / SonarCloud Scan",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / cache warm ${{ matrix.shard }}/${{ inputs.test-shards }} (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / gate (ubuntu-24.04)",
+          "conclusion": ""
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache replace",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
         }
       ]
     },
@@ -15929,35 +15902,11 @@
         "takeover:blocked",
         "needs-rebase"
       ],
-      "updatedAt": "2026-12-22T09:17:14Z",
+      "updatedAt": "2026-12-22T19:04:47Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
-          "name": "Tear down relay preview",
-          "conclusion": "SKIPPED"
-        },
-        {
           "name": "Deploy relay preview",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Deploy relay preview",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Build preview JS bundle",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Verify preview eligibility",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "EAS Preview",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "EAS Preview (iOS)",
           "conclusion": "SKIPPED"
         },
         {
@@ -15967,18 +15916,6 @@
         {
           "name": "Deploy web preview",
           "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Deploy web preview",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Agent context budget",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Agent context budget",
-          "conclusion": "SUCCESS"
         },
         {
           "name": "Agent context budget",
@@ -15989,11 +15926,11 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "Native fingerprint diff",
+          "name": "Detect native fingerprint inputs",
           "conclusion": "SUCCESS"
         },
         {
-          "name": "Prepare PR size config",
+          "name": "Label PR size",
           "conclusion": "SUCCESS"
         },
         {
@@ -16001,27 +15938,11 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "List closed relay previews",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Remove preview download",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Android preview client",
-          "conclusion": "SKIPPED"
-        },
-        {
           "name": "EAS Preview (Android)",
           "conclusion": "SKIPPED"
         },
         {
-          "name": "EAS Preview (Android)",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Sync PR size label definitions",
+          "name": "Native fingerprint diff",
           "conclusion": "SKIPPED"
         },
         {
@@ -16033,22 +15954,6 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "Retry teardown for PR ${{ matrix.number }}",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Package and sign macOS arm64 preview",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "iOS preview client",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "iOS preview client",
-          "conclusion": "SKIPPED"
-        },
-        {
           "name": "iOS preview client",
           "conclusion": "SKIPPED"
         },
@@ -16057,16 +15962,12 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "Label PR size",
-          "conclusion": "SUCCESS"
-        },
-        {
           "name": "Test Server 2",
           "conclusion": "SUCCESS"
         },
         {
           "name": "Test Server 3",
-          "conclusion": "SUCCESS"
+          "conclusion": ""
         },
         {
           "name": "Test Server 4",
@@ -16089,32 +15990,8 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "Mobile preview comment",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Android preview client",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Android preview client",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Build and Typecheck",
+          "name": "Build",
           "conclusion": "SUCCESS"
-        },
-        {
-          "name": "Publish anonymous download",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Mobile preview comment",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "Mobile preview comment",
-          "conclusion": "SKIPPED"
         },
         {
           "name": "Test",
@@ -16122,6 +15999,10 @@
         },
         {
           "name": "Test Web ${{ matrix.shard }}",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "Android preview client",
           "conclusion": "SKIPPED"
         },
         {
@@ -16133,26 +16014,26 @@
           "conclusion": "SKIPPED"
         },
         {
+          "name": "Mobile preview comment",
+          "conclusion": "SKIPPED"
+        },
+        {
           "name": "Release Smoke",
           "conclusion": "SUCCESS"
         },
         {
-          "name": "Check",
-          "conclusion": "SUCCESS"
+          "name": "CodeRabbit",
+          "conclusion": ""
         },
         {
           "name": "Proof",
           "conclusion": "SKIPPED"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
         }
       ]
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-22T18:11:01Z",
+    "updatedAt": "2026-12-22T19:07:37Z",
     "needsReview": [
       {
         "number": 68,
@@ -16427,7 +16308,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "CLEAN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16524,6 +16405,37 @@
         "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
+        "number": 80150,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
+        "url": "https://github.com/openshift/release/pull/80150",
+        "targetBranch": "main",
+        "author": "Prucek",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "do-not-merge/hold",
+          "approved",
+          "rehearsals-ack"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "pruan-rht",
+          "smg247"
+        ],
+        "group": "needsReview",
+        "reason": "hold",
+        "waitingDays": 132,
+        "updatedAt": "2026-08-11T20:28:19Z"
+      },
+      {
         "number": 7941,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16614,7 +16526,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 116,
+        "waitingDays": 117,
         "updatedAt": "2026-08-27T18:24:55Z"
       },
       {
@@ -16644,7 +16556,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 116,
+        "waitingDays": 117,
         "updatedAt": "2026-08-27T18:24:07Z"
       },
       {
@@ -16771,37 +16683,6 @@
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 83,
-        "updatedAt": "2026-09-30T15:17:14Z"
-      },
-      {
         "number": 10010,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16831,8 +16712,39 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 83,
+        "waitingDays": 84,
         "updatedAt": "2026-09-29T18:16:07Z"
+      },
+      {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 83,
+        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 10699,
@@ -17828,7 +17740,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17961,6 +17873,37 @@
         "reason": "awaitingReview",
         "waitingDays": 15,
         "updatedAt": "2026-12-07T08:02:40Z"
+      },
+      {
+        "number": 121974,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "feat(browser): recognize Comet, BrowserOS neo, Vivaldi, Opera, Opera GX, and Yandex for real-profile browsing",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/121974",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/feature",
+          "comp/cli",
+          "tool/browser",
+          "P2",
+          "os/windows",
+          "os/macos"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 14,
+        "updatedAt": "2026-12-08T17:20:10Z"
       },
       {
         "number": 10955,
@@ -18139,7 +18082,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 3,
+        "waitingDays": 4,
         "updatedAt": "2026-12-18T18:14:18Z"
       },
       {
@@ -18282,6 +18225,32 @@
         "reason": "awaitingReview",
         "waitingDays": 0,
         "updatedAt": "2026-12-22T15:32:13Z"
+      },
+      {
+        "number": 2255,
+        "repo": "storytold/craft-anything",
+        "org": "storytold",
+        "title": "Show a model change as pending in Settings while its save waits",
+        "url": "https://github.com/storytold/craft-anything/pull/2255",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "CHANGES_REQUESTED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "tanish2k09"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-22T18:56:51Z"
       },
       {
         "number": 11024,
