@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-23 — 2026-12-22
-> **Generated:** 2026-12-22 00:25:43 UTC
+> **Generated:** 2026-12-22 06:44:43 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -124,7 +124,8 @@
 - [#70 Track CI tool image pins with Dependabot via compose](https://github.com/konveyor/builder/pull/70) — konveyor/builder
 ## PRs Opened (100)
 
-**velero-io** (11)
+**velero-io** (12)
+- [#11024 Design update: base snapshot retention decided and done in the exposer](https://github.com/velero-io/velero/pull/11024) — velero-io/velero
 - [#11023 Block data mover: retain the base snapshot on storage that requires it for delta](https://github.com/velero-io/velero/pull/11023) — velero-io/velero
 - [#11021 Add DCO sign-off guidance to Copilot instructions](https://github.com/velero-io/velero/pull/11021) — velero-io/velero
 - [#10956 fix(test): update GetCACertFromBSL call to new BSL-object signature](https://github.com/velero-io/velero/pull/10956) — velero-io/velero
@@ -151,7 +152,7 @@
 - [#67 oadp-bot: auto-approve rebasebot-app PRs (oadp-1.5)](https://github.com/migtools/kopia/pull/67) — migtools/kopia
 - [#66 oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)](https://github.com/migtools/kopia/pull/66) — migtools/kopia
 
-**Other** (79)
+**Other** (78)
 - [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
 - [#672 499 for client disconnects; claude-tier alias defaults](https://github.com/kaovilai/dotfiles/pull/672) — kaovilai/dotfiles
 - [#1244 Onboarding and Settings: point a provider at your own endpoint](https://github.com/walidboulanouar/freefall/pull/1244) — walidboulanouar/freefall
@@ -230,7 +231,6 @@
 - [#647 feat(zsh): add multiarchwibm alias, drop dockerplatforms/colima-multiplat aliases](https://github.com/kaovilai/dotfiles/pull/647) — kaovilai/dotfiles
 - [#18 [auto-sync] Merge upstream/dev (176 commits, v2.9.22) into dev](https://github.com/kaovilai/copilot-api/pull/18) — kaovilai/copilot-api
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
-- [#214 ci(locks): let auto-fix push lock files; stop dependabot bumping generated locks](https://github.com/kaovilai/github-bot-command-palette/pull/214) — kaovilai/github-bot-command-palette
 ## PRs Reviewed (86)
 
 **velero-io** (29)
