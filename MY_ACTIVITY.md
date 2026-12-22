@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-23 — 2026-12-22
-> **Generated:** 2026-12-22 15:08:26 UTC
+> **Generated:** 2026-12-22 16:09:13 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,8 +234,8 @@
 ## PRs Reviewed (86)
 
 **velero-io** (24)
-- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
+- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#11020 [Backport release-1.19] Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/11020) — velero-io/velero
 - [#11015 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.210 to 0.2.219](https://github.com/velero-io/velero/pull/11015) — velero-io/velero
 - [#11016 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.168 to 0.0.176](https://github.com/velero-io/velero/pull/11016) — velero-io/velero
@@ -290,12 +290,15 @@
 - [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
 
 **migtools** (33)
+- [#409 [oadp-1.5] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/409) — migtools/oadp-non-admin
+- [#408 [oadp-1.6] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/408) — migtools/oadp-non-admin
+- [#410 [oadp-1.7] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/410) — migtools/oadp-non-admin
+- [#405 Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/405) — migtools/oadp-non-admin
 - [#55 fix(deps): bump golang.org/x/net to v0.64.0 (CVE-2026-97044)](https://github.com/migtools/oadp-vmdp/pull/55) — migtools/oadp-vmdp
 - [#72 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/filebrowser/pull/72) — migtools/filebrowser
 - [#79 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/kopia/pull/79) — migtools/kopia
 - [#78 fix(deps): Fix CVE-2026-37236, CVE-2026-97044](https://github.com/migtools/kopia/pull/78) — migtools/kopia
 - [#278 [oadp-1.7] perf: event-driven concurrency slot notification with safety-net poll](https://github.com/migtools/kubevirt-datamover-controller/pull/278) — migtools/kubevirt-datamover-controller
-- [#405 Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/405) — migtools/oadp-non-admin
 - [#297 Merge https://github.com/migtools/oadp-cli/tree/oadp-1.4 (7d2f515) into oadp-1.4](https://github.com/migtools/oadp-cli/pull/297) — migtools/oadp-cli
 - [#123 add konflux.Dockerfile for ART builds](https://github.com/migtools/kubevirt-velero-plugin/pull/123) — migtools/kubevirt-velero-plugin
 - [#122 add konflux.Dockerfile to main for future branch cuts](https://github.com/migtools/kubevirt-velero-plugin/pull/122) — migtools/kubevirt-velero-plugin
@@ -320,9 +323,6 @@
 - [#49 Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6](https://github.com/migtools/oadp-vmdp/pull/49) — migtools/oadp-vmdp
 - [#69 Merge https://github.com/project-velero/kopia:v0.22.3-velero-patch (d946b1e) into oadp-1.6](https://github.com/migtools/kopia/pull/69) — migtools/kopia
 - [#57 Merge https://github.com/filebrowser/filebrowser:v2.63.23 (e8a388f) into oadp-1.6](https://github.com/migtools/filebrowser/pull/57) — migtools/filebrowser
-- [#56 chore(deps): bump vue-i18n from 11.4.14 to 11.4.22 in /frontend](https://github.com/migtools/filebrowser/pull/56) — migtools/filebrowser
-- [#55 chore(deps): bump dompurify from 3.4.12 to 3.5.0 in /frontend](https://github.com/migtools/filebrowser/pull/55) — migtools/filebrowser
-- [#51 chore(deps): bump dompurify from 3.4.12 to 3.4.17 in /frontend](https://github.com/migtools/filebrowser/pull/51) — migtools/filebrowser
 
 **Other** (1)
 - [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay
