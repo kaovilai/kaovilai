@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-23 — 2026-12-22
-> **Generated:** 2026-12-22 17:07:16 UTC
+> **Generated:** 2026-12-22 18:10:01 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,7 @@
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
 ## PRs Reviewed (86)
 
-**velero-io** (24)
+**velero-io** (22)
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#11020 [Backport release-1.19] Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/11020) — velero-io/velero
@@ -256,10 +256,13 @@
 - [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
 - [#10939 Reject negative parallel upload flags in backup create](https://github.com/velero-io/velero/pull/10939) — velero-io/velero
 - [#10954 [Backport release-1.19] Add S3 SSE-C headers to download requests](https://github.com/velero-io/velero/pull/10954) — velero-io/velero
-- [#10960 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208](https://github.com/velero-io/velero/pull/10960) — velero-io/velero
-- [#10961 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167](https://github.com/velero-io/velero/pull/10961) — velero-io/velero
 
-**openshift** (28)
+**openshift** (32)
+- [#202 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero-plugin-for-aws/pull/202) — openshift/velero-plugin-for-aws
+- [#2585 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/oadp-operator/pull/2585) — openshift/oadp-operator
+- [#147 fix(deps): Fix 1 CVEs](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/147) — openshift/velero-plugin-for-legacy-aws
+- [#204 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero-plugin-for-gcp/pull/204) — openshift/velero-plugin-for-gcp
+- [#146 Bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146) — openshift/velero-plugin-for-legacy-aws
 - [#626 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero/pull/626) — openshift/velero
 - [#524 Bump the go-dependencies group with 4 updates](https://github.com/openshift/openshift-velero-plugin/pull/524) — openshift/openshift-velero-plugin
 - [#507 Bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6](https://github.com/openshift/openshift-velero-plugin/pull/507) — openshift/openshift-velero-plugin
@@ -287,10 +290,10 @@
 - [#615 UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations](https://github.com/openshift/velero/pull/615) — openshift/velero
 - [#183 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-gcp/pull/183) — openshift/velero-plugin-for-gcp
 - [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
-- [#603 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/velero/pull/603) — openshift/velero
 
-**migtools** (33)
+**migtools** (31)
 - [#409 [oadp-1.5] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/409) — migtools/oadp-non-admin
+- [#125 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/kubevirt-velero-plugin/pull/125) — migtools/kubevirt-velero-plugin
 - [#408 [oadp-1.6] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/408) — migtools/oadp-non-admin
 - [#410 [oadp-1.7] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/410) — migtools/oadp-non-admin
 - [#405 Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/405) — migtools/oadp-non-admin
@@ -320,9 +323,6 @@
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 - [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
 - [#68 fix(deps): Fix CVE-2026-116587, CVE-2026-78661](https://github.com/migtools/kopia/pull/68) — migtools/kopia
-- [#49 Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6](https://github.com/migtools/oadp-vmdp/pull/49) — migtools/oadp-vmdp
-- [#69 Merge https://github.com/project-velero/kopia:v0.22.3-velero-patch (d946b1e) into oadp-1.6](https://github.com/migtools/kopia/pull/69) — migtools/kopia
-- [#57 Merge https://github.com/filebrowser/filebrowser:v2.63.23 (e8a388f) into oadp-1.6](https://github.com/migtools/filebrowser/pull/57) — migtools/filebrowser
 
 **Other** (1)
 - [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay

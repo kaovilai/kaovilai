@@ -3,7 +3,7 @@
     "start": "2026-09-23",
     "end": "2026-12-22"
   },
-  "generatedAt": "2026-12-22T17:07:16Z",
+  "generatedAt": "2026-12-22T18:10:01Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1822,8 +1822,62 @@
       "org": "migtools",
       "title": "[oadp-1.5] Validate NonAdminBackupStorageLocation credentials before syncing",
       "url": "https://github.com/migtools/oadp-non-admin/pull/409",
-      "date": "2026-12-22T16:23:42Z",
+      "date": "2026-12-22T18:05:14Z",
       "workstream": "OADP"
+    },
+    {
+      "number": 125,
+      "repo": "migtools/kubevirt-velero-plugin",
+      "org": "migtools",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/migtools/kubevirt-velero-plugin/pull/125",
+      "date": "2026-12-22T18:00:46Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 202,
+      "repo": "openshift/velero-plugin-for-aws",
+      "org": "openshift",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/openshift/velero-plugin-for-aws/pull/202",
+      "date": "2026-12-22T17:58:09Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 2585,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/openshift/oadp-operator/pull/2585",
+      "date": "2026-12-22T17:57:24Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 147,
+      "repo": "openshift/velero-plugin-for-legacy-aws",
+      "org": "openshift",
+      "title": "fix(deps): Fix 1 CVEs",
+      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/147",
+      "date": "2026-12-22T17:52:15Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 204,
+      "repo": "openshift/velero-plugin-for-gcp",
+      "org": "openshift",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/204",
+      "date": "2026-12-22T17:41:52Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 146,
+      "repo": "openshift/velero-plugin-for-legacy-aws",
+      "org": "openshift",
+      "title": "Bump golang.org/x/net to v0.64.0",
+      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146",
+      "date": "2026-12-22T17:35:54Z",
+      "workstream": "Velero"
     },
     {
       "number": 10993,
@@ -2535,60 +2589,6 @@
       "url": "https://github.com/migtools/kopia/pull/68",
       "date": "2026-12-08T19:05:31Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 49,
-      "repo": "migtools/oadp-vmdp",
-      "org": "migtools",
-      "title": "Merge https://github.com/migtools/kopia:oadp-1.6 (f83e620) into oadp-1.6",
-      "url": "https://github.com/migtools/oadp-vmdp/pull/49",
-      "date": "2026-12-07T19:26:59Z",
-      "workstream": "OADP"
-    },
-    {
-      "number": 69,
-      "repo": "migtools/kopia",
-      "org": "migtools",
-      "title": "Merge https://github.com/project-velero/kopia:v0.22.3-velero-patch (d946b1e) into oadp-1.6",
-      "url": "https://github.com/migtools/kopia/pull/69",
-      "date": "2026-12-07T18:07:34Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 57,
-      "repo": "migtools/filebrowser",
-      "org": "migtools",
-      "title": "Merge https://github.com/filebrowser/filebrowser:v2.63.23 (e8a388f) into oadp-1.6",
-      "url": "https://github.com/migtools/filebrowser/pull/57",
-      "date": "2026-12-07T18:07:34Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 603,
-      "repo": "openshift/velero",
-      "org": "openshift",
-      "title": "Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder",
-      "url": "https://github.com/openshift/velero/pull/603",
-      "date": "2026-12-07T12:23:57Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 10960,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.204 to 0.2.208",
-      "url": "https://github.com/velero-io/velero/pull/10960",
-      "date": "2026-12-07T03:24:31Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10961,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.163 to 0.0.167",
-      "url": "https://github.com/velero-io/velero/pull/10961",
-      "date": "2026-12-07T03:20:13Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
