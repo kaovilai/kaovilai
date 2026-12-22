@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-22 06:09:22 UTC
+> Last updated: 2026-12-22 12:13:11 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -14,17 +14,17 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #10904](https://img.shields.io/badge/PR%20%2310904-ready-green)](https://github.com/velero-io/velero/pull/10904) **velero-io/velero** → `main` - backport: hint Copilot conflict resolution on conflicted backport PRs
 - [![PR #10918](https://img.shields.io/badge/PR%20%2310918-ready-green)](https://github.com/velero-io/velero/pull/10918) **velero-io/velero** → `main` - Show data mover activities in backup and restore describe
 - [![PR #11021](https://img.shields.io/badge/PR%20%2311021-ready-green)](https://github.com/velero-io/velero/pull/11021) **velero-io/velero** → `main` - Add DCO sign-off guidance to Copilot instructions
-- [![PR #11023](https://img.shields.io/badge/PR%20%2311023-ready-green)](https://github.com/velero-io/velero/pull/11023) **velero-io/velero** → `main` - Block data mover: retain the base snapshot on storage that requires it for delta
+- [![PR #11024](https://img.shields.io/badge/PR%20%2311024-ready-green)](https://github.com/velero-io/velero/pull/11024) **velero-io/velero** → `main` - Design update: base snapshot retention decided and done in the exposer
 - [![PR #266](https://img.shields.io/badge/PR%20%23266-ready-green)](https://github.com/velero-io/velero-plugin-for-gcp/pull/266) **velero-io/velero-plugin-for-gcp** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #319](https://img.shields.io/badge/PR%20%23319-ready-green)](https://github.com/velero-io/velero-plugin-for-aws/pull/319) **velero-io/velero-plugin-for-aws** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #320](https://img.shields.io/badge/PR%20%23320-ready-green)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/320) **velero-io/velero-plugin-for-microsoft-azure** → `release-1.14` - [release-1.14] Fix volume snapshotter usage of AAD URI (backport of #256)
 - [![PR #321](https://img.shields.io/badge/PR%20%23321-ready-green)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/321) **velero-io/velero-plugin-for-microsoft-azure** → `release-1.13` - [release-1.13] Fix volume snapshotter usage of AAD URI (backport of #256)
 - [![PR #324](https://img.shields.io/badge/PR%20%23324-ready-green)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/324) **velero-io/velero-plugin-for-microsoft-azure** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #5](https://img.shields.io/badge/PR%20%235-ready-green)](https://github.com/velero-io/.github/pull/5) **velero-io/.github** → `topic/cncf/incubation` - Velero CNCF incubation security and engineering materials
-- [![PR #11024](https://img.shields.io/badge/PR%20%2311024-ci--pending-yellow)](https://github.com/velero-io/velero/pull/11024) **velero-io/velero** → `main` - Design update: base snapshot retention decided and done in the exposer
 - [![PR #10708](https://img.shields.io/badge/PR%20%2310708-draft-gray)](https://github.com/velero-io/velero/pull/10708) **velero-io/velero** → `main` - Delete retained source VSC when cleaning up an interrupted CSI snapshot expose
 - [![PR #10856](https://img.shields.io/badge/PR%20%2310856-draft-gray)](https://github.com/velero-io/velero/pull/10856) **velero-io/velero** → `main` - Document the node-agent label required for File System Backup since v1.16
 - [![PR #10908](https://img.shields.io/badge/PR%20%2310908-draft-gray)](https://github.com/velero-io/velero/pull/10908) **velero-io/velero** → `main` - Fix namespace deletion race in CSI E2E tests
+- [![PR #11023](https://img.shields.io/badge/PR%20%2311023-draft-gray)](https://github.com/velero-io/velero/pull/11023) **velero-io/velero** → `main` - Block data mover: retain the base snapshot on storage that requires it for delta
 - [![PR #10010](https://img.shields.io/badge/PR%20%2310010-stale-yellow)](https://github.com/velero-io/velero/pull/10010) **velero-io/velero** → `main` - Design for CRD schema validation at server startup
 - [![PR #10025](https://img.shields.io/badge/PR%20%2310025-stale-yellow)](https://github.com/velero-io/velero/pull/10025) **velero-io/velero** → `main` - Add make test-e2e-kind: self-contained e2e run in a single container
 - [![PR #10028](https://img.shields.io/badge/PR%20%2310028-stale-yellow)](https://github.com/velero-io/velero/pull/10028) **velero-io/velero** → `main` - Bump actions/labeler from v5 to v6
@@ -99,6 +99,8 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2526](https://img.shields.io/badge/PR%20%232526-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2526) **openshift/oadp-operator** → `oadp-dev` - docs: add progress reporting section to kubevirt-datamover backup-restore guide
 - [![PR #2544](https://img.shields.io/badge/PR%20%232544-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2544) **openshift/oadp-operator** → `oadp-1.6` - [oadp-1.6] OADP-8924: Add HCP guest cluster pod backup test case
 - [![PR #509](https://img.shields.io/badge/PR%20%23509-waiting--merge-blue)](https://github.com/openshift/openshift-velero-plugin/pull/509) **openshift/openshift-velero-plugin** → `oadp-1.6` - [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder
+- [![PR #625](https://img.shields.io/badge/PR%20%23625-waiting--merge-blue)](https://github.com/openshift/velero/pull/625) **openshift/velero** → `oadp-1.4` - fix(deps): Fix CVE-2026-97044
+- [![PR #626](https://img.shields.io/badge/PR%20%23626-waiting--merge-blue)](https://github.com/openshift/velero/pull/626) **openshift/velero** → `oadp-1.6` - fix(deps): Fix CVE-2026-97044
 - [![PR #1800](https://img.shields.io/badge/PR%20%231800-draft-gray)](https://github.com/openshift/enhancements/pull/1800) **openshift/enhancements** → `master` - WIP: simplified-olm-token-auth
 - [![PR #2143](https://img.shields.io/badge/PR%20%232143-draft-gray)](https://github.com/openshift/oadp-operator/pull/2143) **openshift/oadp-operator** → `oadp-dev` - OADP-7660: Design for NonAdmin short-lived cloud credentials
 - [![PR #2360](https://img.shields.io/badge/PR%20%232360-draft-gray)](https://github.com/openshift/oadp-operator/pull/2360) **openshift/oadp-operator** → `oadp-dev` - docs: kubevirt-datamover design doc — 2026-08-06 implementation status
