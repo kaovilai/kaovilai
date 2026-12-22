@@ -3,7 +3,7 @@
     "start": "2026-09-23",
     "end": "2026-12-22"
   },
-  "generatedAt": "2026-12-22T19:06:54Z",
+  "generatedAt": "2026-12-22T20:15:26Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,6 +1817,51 @@
   ],
   "prsReviewed": [
     {
+      "number": 10993,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources",
+      "url": "https://github.com/velero-io/velero/pull/10993",
+      "date": "2026-12-22T20:13:19Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 146,
+      "repo": "openshift/velero-plugin-for-legacy-aws",
+      "org": "openshift",
+      "title": "Bump golang.org/x/net to v0.64.0",
+      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146",
+      "date": "2026-12-22T20:01:11Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 202,
+      "repo": "openshift/velero-plugin-for-aws",
+      "org": "openshift",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/openshift/velero-plugin-for-aws/pull/202",
+      "date": "2026-12-22T19:56:56Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 2585,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/openshift/oadp-operator/pull/2585",
+      "date": "2026-12-22T19:56:16Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 10870,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
+      "url": "https://github.com/velero-io/velero/pull/10870",
+      "date": "2026-12-22T19:19:02Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 409,
       "repo": "migtools/oadp-non-admin",
       "org": "migtools",
@@ -1835,24 +1880,6 @@
       "workstream": "Uncategorized"
     },
     {
-      "number": 202,
-      "repo": "openshift/velero-plugin-for-aws",
-      "org": "openshift",
-      "title": "fix(deps): Fix CVE-2026-97044",
-      "url": "https://github.com/openshift/velero-plugin-for-aws/pull/202",
-      "date": "2026-12-22T17:58:09Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 2585,
-      "repo": "openshift/oadp-operator",
-      "org": "openshift",
-      "title": "fix(deps): Fix CVE-2026-97044",
-      "url": "https://github.com/openshift/oadp-operator/pull/2585",
-      "date": "2026-12-22T17:57:24Z",
-      "workstream": "OADP"
-    },
-    {
       "number": 147,
       "repo": "openshift/velero-plugin-for-legacy-aws",
       "org": "openshift",
@@ -1868,24 +1895,6 @@
       "title": "fix(deps): Fix CVE-2026-97044",
       "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/204",
       "date": "2026-12-22T17:41:52Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 146,
-      "repo": "openshift/velero-plugin-for-legacy-aws",
-      "org": "openshift",
-      "title": "Bump golang.org/x/net to v0.64.0",
-      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146",
-      "date": "2026-12-22T17:35:54Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10993,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources",
-      "url": "https://github.com/velero-io/velero/pull/10993",
-      "date": "2026-12-22T16:05:26Z",
       "workstream": "Velero"
     },
     {
@@ -2193,15 +2202,6 @@
       "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/274",
       "date": "2026-12-17T21:03:46Z",
       "workstream": "KubeVirt Data Mover"
-    },
-    {
-      "number": 10870,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "e2e: verify the restore in the CSI snapshot and data mover cases",
-      "url": "https://github.com/velero-io/velero/pull/10870",
-      "date": "2026-12-17T17:00:44Z",
-      "workstream": "Velero"
     },
     {
       "number": 10796,
