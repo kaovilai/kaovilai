@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-24 — 2026-12-23
-> **Generated:** 2026-12-23 00:25:27 UTC
+> **Generated:** 2026-12-23 06:17:05 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 85 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 95 |
+| Issues Closed | 96 |
 
 ---
 
@@ -233,10 +233,10 @@
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
 ## PRs Reviewed (85)
 
-**velero-io** (21)
+**velero-io** (20)
+- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
-- [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#11020 [Backport release-1.19] Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/11020) — velero-io/velero
 - [#11015 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.210 to 0.2.219](https://github.com/velero-io/velero/pull/11015) — velero-io/velero
 - [#11016 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.168 to 0.0.176](https://github.com/velero-io/velero/pull/11016) — velero-io/velero
@@ -254,12 +254,12 @@
 - [#10974 Add Simafri to the Velero adopters](https://github.com/velero-io/velero/pull/10974) — velero-io/velero
 - [#10863 Create the VolumeGroupSnapshot restore stub with every member's snapshot handle](https://github.com/velero-io/velero/pull/10863) — velero-io/velero
 - [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
-- [#10939 Reject negative parallel upload flags in backup create](https://github.com/velero-io/velero/pull/10939) — velero-io/velero
 
-**openshift** (34)
+**openshift** (35)
 - [#148 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — openshift/velero-plugin-for-legacy-aws
-- [#2585 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/oadp-operator/pull/2585) — openshift/oadp-operator
 - [#2586 Merge https://github.com/openshift/oadp-operator/tree/oadp-1.6 (564712d) into oadp-1.6](https://github.com/openshift/oadp-operator/pull/2586) — openshift/oadp-operator
+- [#206 Merge v1.14.5 into oadp-1.6](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/206) — openshift/velero-plugin-for-microsoft-azure
+- [#2585 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/oadp-operator/pull/2585) — openshift/oadp-operator
 - [#146 Bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146) — openshift/velero-plugin-for-legacy-aws
 - [#202 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero-plugin-for-aws/pull/202) — openshift/velero-plugin-for-aws
 - [#147 fix(deps): Fix 1 CVEs](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/147) — openshift/velero-plugin-for-legacy-aws
@@ -432,7 +432,7 @@
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
 - [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
-## Issues Closed (95)
+## Issues Closed (96)
 
 **velero-io** (22)
 - [#10744 Design: Block Data Mover: Support for storage requiring Base Snapshot for Delta](https://github.com/velero-io/velero/issues/10744) — velero-io/velero
@@ -469,7 +469,8 @@
 - [#258 No HostedControlPlane found: unexpected behavior during HostedControlPlane backup](https://github.com/openshift/hypershift-oadp-plugin/issues/258) — openshift/hypershift-oadp-plugin
 - [#597 Testing Operators Built With The Operator SDK and Deployed Through OLM](https://github.com/openshift/ci-docs/issues/597) — openshift/ci-docs
 
-**Other** (64)
+**Other** (65)
+- [#30684 [Bug]: iPad keyboard scrolls the composer and terminal out of view while typing](https://github.com/pingdotgg/t3code/issues/30684) — pingdotgg/t3code
 - [#19 Browser leaks (never closed) when page.goto/operation throws — no try/finally around browser.close()](https://github.com/toema/n8n-playwright/issues/19) — toema/n8n-playwright
 - [#17716 [Bug]: Mobile has no way to open a thread's linked PR from the header menu or Git menu](https://github.com/pingdotgg/t3code/issues/17716) — pingdotgg/t3code
 - [#90071 Model reimplements ad-hoc polling scripts instead of using an available, more specific installed skill](https://github.com/anthropics/claude-code/issues/90071) — anthropics/claude-code
