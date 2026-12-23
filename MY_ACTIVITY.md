@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-24 — 2026-12-23
-> **Generated:** 2026-12-23 13:08:33 UTC
+> **Generated:** 2026-12-23 14:08:33 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -28,7 +28,8 @@
 - [#327 [release-1.14] feat: Add SAS token authentication for Azure Blob Storage object store (cherry-pick #314)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/327) — velero-io/velero-plugin-for-microsoft-azure
 - [#325 [release-1.13] Update AzureAD Microsoft Authentication Library to v1.5.0 (cherry-pick #294)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/325) — velero-io/velero-plugin-for-microsoft-azure
 
-**openshift** (6)
+**openshift** (7)
+- [#598 Document FBC catalog builds and OLM v1 testing workflows](https://github.com/openshift/ci-docs/pull/598) — openshift/ci-docs
 - [#504 NO-JIRA: Group Go security updates in Dependabot](https://github.com/openshift/openshift-velero-plugin/pull/504) — openshift/openshift-velero-plugin
 - [#2508 Sync NonAdmin CRDs with oadp-non-admin oadp-dev](https://github.com/openshift/oadp-operator/pull/2508) — openshift/oadp-operator
 - [#89243 OADP: tide query for rebasebot-app PRs (oadp-bot label)](https://github.com/openshift/release/pull/89243) — openshift/release
@@ -45,7 +46,7 @@
 - [#108 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/108) — migtools/kubevirt-velero-plugin
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
-**Other** (76)
+**Other** (75)
 - [#672 499 for client disconnects; claude-tier alias defaults](https://github.com/kaovilai/dotfiles/pull/672) — kaovilai/dotfiles
 - [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
 - [#671 Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot](https://github.com/kaovilai/dotfiles/pull/671) — kaovilai/dotfiles
@@ -121,7 +122,6 @@
 - [#388 Security-review follow-ups: redact accounts in logs, CRX allowlist, escape tickers](https://github.com/kaovilai/toolkit-for-fidelity/pull/388) — kaovilai/toolkit-for-fidelity
 - [#650 feat(usage): trace reroutes to their session](https://github.com/kaovilai/dotfiles/pull/650) — kaovilai/dotfiles
 - [#73 Document the base-image Python Dependabot alerts as known noise](https://github.com/konveyor/builder/pull/73) — konveyor/builder
-- [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
 ## PRs Opened (100)
 
 **velero-io** (12)
