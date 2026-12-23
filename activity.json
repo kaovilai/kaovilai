@@ -3,7 +3,7 @@
     "start": "2026-09-24",
     "end": "2026-12-23"
   },
-  "generatedAt": "2026-12-23T17:07:34Z",
+  "generatedAt": "2026-12-23T18:10:09Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -12,6 +12,15 @@
     "issuesClosed": 96
   },
   "prsMerged": [
+    {
+      "number": 674,
+      "repo": "kubernetes-sigs/prow",
+      "org": "kubernetes-sigs",
+      "title": "tide: skip unmergeable PRs instead of retrying indefinitely",
+      "url": "https://github.com/kubernetes-sigs/prow/pull/674",
+      "date": "2026-12-23T17:10:05Z",
+      "workstream": "Kubernetes"
+    },
     {
       "number": 598,
       "repo": "openshift/ci-docs",
@@ -901,15 +910,6 @@
       "title": "feat(usage): trace reroutes to their session",
       "url": "https://github.com/kaovilai/dotfiles/pull/650",
       "date": "2026-11-12T14:08:50Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 73,
-      "repo": "konveyor/builder",
-      "org": "konveyor",
-      "title": "Document the base-image Python Dependabot alerts as known noise",
-      "url": "https://github.com/konveyor/builder/pull/73",
-      "date": "2026-11-12T12:15:57Z",
       "workstream": "Uncategorized"
     }
   ],
@@ -1817,6 +1817,15 @@
   ],
   "prsReviewed": [
     {
+      "number": 10926,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Copy the informer cache object before restore changes it",
+      "url": "https://github.com/velero-io/velero/pull/10926",
+      "date": "2026-12-23T18:04:49Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 509,
       "repo": "openshift/openshift-velero-plugin",
       "org": "openshift",
@@ -2570,15 +2579,6 @@
       "title": "Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager",
       "url": "https://github.com/velero-io/velero-plugin-for-aws/pull/349",
       "date": "2026-12-11T04:57:56Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 183,
-      "repo": "openshift/velero-plugin-for-gcp",
-      "org": "openshift",
-      "title": "Update auto-request-review action to v0.13.0",
-      "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/183",
-      "date": "2026-12-11T01:31:37Z",
       "workstream": "Velero"
     }
   ],
