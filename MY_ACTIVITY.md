@@ -1,7 +1,7 @@
 # Activity Log
 
-> **Period:** 2026-09-23 — 2026-12-22
-> **Generated:** 2026-12-22 23:08:49 UTC
+> **Period:** 2026-09-24 — 2026-12-23
+> **Generated:** 2026-12-23 00:25:27 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 85 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 96 |
+| Issues Closed | 95 |
 
 ---
 
@@ -256,9 +256,10 @@
 - [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
 - [#10939 Reject negative parallel upload flags in backup create](https://github.com/velero-io/velero/pull/10939) — velero-io/velero
 
-**openshift** (33)
-- [#2586 Merge https://github.com/openshift/oadp-operator/tree/oadp-1.6 (564712d) into oadp-1.6](https://github.com/openshift/oadp-operator/pull/2586) — openshift/oadp-operator
+**openshift** (34)
+- [#148 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — openshift/velero-plugin-for-legacy-aws
 - [#2585 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/oadp-operator/pull/2585) — openshift/oadp-operator
+- [#2586 Merge https://github.com/openshift/oadp-operator/tree/oadp-1.6 (564712d) into oadp-1.6](https://github.com/openshift/oadp-operator/pull/2586) — openshift/oadp-operator
 - [#146 Bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/146) — openshift/velero-plugin-for-legacy-aws
 - [#202 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero-plugin-for-aws/pull/202) — openshift/velero-plugin-for-aws
 - [#147 fix(deps): Fix 1 CVEs](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/147) — openshift/velero-plugin-for-legacy-aws
@@ -322,9 +323,6 @@
 - [#266 OADP-9072 Updated the go version to 1.27](https://github.com/migtools/kubevirt-datamover-controller/pull/266) — migtools/kubevirt-datamover-controller
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 - [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
-
-**Other** (1)
-- [#7381 PROJQUAY-8767: fix(ui): load tag history on demand and search server-side](https://github.com/quay/quay/pull/7381) — quay/quay
 ## Issues/PRs Commented On (100)
 
 **velero-io** (45)
@@ -434,9 +432,9 @@
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
 - [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
-## Issues Closed (96)
+## Issues Closed (95)
 
-**velero-io** (23)
+**velero-io** (22)
 - [#10744 Design: Block Data Mover: Support for storage requiring Base Snapshot for Delta](https://github.com/velero-io/velero/issues/10744) — velero-io/velero
 - [#10026 Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)](https://github.com/velero-io/velero/issues/10026) — velero-io/velero
 - [#10445 Discuss: criteria for what gets backported into a patch release](https://github.com/velero-io/velero/issues/10445) — velero-io/velero
@@ -459,7 +457,6 @@
 - [#10653 Improve CI reliability by reusing Go module caches across test jobs](https://github.com/velero-io/velero/issues/10653) — velero-io/velero
 - [#10076 Dependabot auto approve action](https://github.com/velero-io/velero/issues/10076) — velero-io/velero
 - [#10564 E2E test coverage for namespace selection by label in resource policy](https://github.com/velero-io/velero/issues/10564) — velero-io/velero
-- [#9645 backup-finalizer: do not set backup phase to Completed in-memory before PutBackupMetadata succeeds](https://github.com/velero-io/velero/issues/9645) — velero-io/velero
 
 **openshift** (9)
 - [#445 Add backup/restore support for Shipwright Build resources (S2I successor)](https://github.com/openshift/openshift-velero-plugin/issues/445) — openshift/openshift-velero-plugin

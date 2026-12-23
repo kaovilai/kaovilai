@@ -1,15 +1,15 @@
 {
   "period": {
-    "start": "2026-09-23",
-    "end": "2026-12-22"
+    "start": "2026-09-24",
+    "end": "2026-12-23"
   },
-  "generatedAt": "2026-12-22T23:08:49Z",
+  "generatedAt": "2026-12-23T00:25:27Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 85,
     "issuesCommented": 100,
-    "issuesClosed": 96
+    "issuesClosed": 95
   },
   "prsMerged": [
     {
@@ -1817,13 +1817,13 @@
   ],
   "prsReviewed": [
     {
-      "number": 2586,
-      "repo": "openshift/oadp-operator",
+      "number": 148,
+      "repo": "openshift/velero-plugin-for-legacy-aws",
       "org": "openshift",
-      "title": "Merge https://github.com/openshift/oadp-operator/tree/oadp-1.6 (564712d) into oadp-1.6",
-      "url": "https://github.com/openshift/oadp-operator/pull/2586",
-      "date": "2026-12-22T22:32:02Z",
-      "workstream": "OADP"
+      "title": "Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6",
+      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148",
+      "date": "2026-12-22T23:56:11Z",
+      "workstream": "Velero"
     },
     {
       "number": 2585,
@@ -1831,7 +1831,16 @@
       "org": "openshift",
       "title": "fix(deps): Fix CVE-2026-97044",
       "url": "https://github.com/openshift/oadp-operator/pull/2585",
-      "date": "2026-12-22T22:10:24Z",
+      "date": "2026-12-22T23:45:09Z",
+      "workstream": "OADP"
+    },
+    {
+      "number": 2586,
+      "repo": "openshift/oadp-operator",
+      "org": "openshift",
+      "title": "Merge https://github.com/openshift/oadp-operator/tree/oadp-1.6 (564712d) into oadp-1.6",
+      "url": "https://github.com/openshift/oadp-operator/pull/2586",
+      "date": "2026-12-22T22:32:02Z",
       "workstream": "OADP"
     },
     {
@@ -2534,15 +2543,6 @@
       "title": "UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations",
       "url": "https://github.com/openshift/velero/pull/615",
       "date": "2026-12-11T16:41:03Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 7381,
-      "repo": "quay/quay",
-      "org": "quay",
-      "title": "PROJQUAY-8767: fix(ui): load tag history on demand and search server-side",
-      "url": "https://github.com/quay/quay/pull/7381",
-      "date": "2026-12-11T08:15:06Z",
       "workstream": "Uncategorized"
     },
     {
@@ -4338,15 +4338,6 @@
       "title": "E2E test coverage for namespace selection by label in resource policy",
       "url": "https://github.com/velero-io/velero/issues/10564",
       "date": "2026-09-24T20:26:12Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 9645,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "backup-finalizer: do not set backup phase to Completed in-memory before PutBackupMetadata succeeds",
-      "url": "https://github.com/velero-io/velero/issues/9645",
-      "date": "2026-09-23T00:06:48Z",
       "workstream": "Velero"
     }
   ]
