@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:10:38Z",
+  "updatedAt": "2026-12-23T17:08:06Z",
   "prs": [
     {
       "number": 5,
@@ -13646,31 +13646,12 @@
         "cncf-cla: yes",
         "ok-to-test",
         "size/XL",
-        "area/tide"
+        "area/tide",
+        "area/documentation"
       ],
-      "updatedAt": "2026-12-23T16:09:49Z",
+      "updatedAt": "2026-12-23T16:50:32Z",
       "workstream": "Kubernetes",
       "ciChecks": [
-        {
-          "name": "pull-prow-image-build-test",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "pull-prow-integration",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "pull-prow-unit-test",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "pull-prow-unit-test-race-detector-nonblocking",
-          "conclusion": "PENDING"
-        },
-        {
-          "name": "pull-prow-verify-lint",
-          "conclusion": "PENDING"
-        },
         {
           "name": "Header rules",
           "conclusion": "NEUTRAL"
@@ -13682,6 +13663,34 @@
         {
           "name": "Redirect rules",
           "conclusion": "NEUTRAL"
+        },
+        {
+          "name": "EasyCLA",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "deploy/netlify",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "pull-prow-image-build-test",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "pull-prow-integration",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "pull-prow-unit-test",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "pull-prow-unit-test-race-detector-nonblocking",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "pull-prow-verify-lint",
+          "conclusion": "SUCCESS"
         }
       ]
     },
@@ -14019,7 +14028,7 @@
       "assignees": [],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-10-28T09:28:26Z",
+      "updatedAt": "2026-12-23T16:54:56Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -15424,7 +15433,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-23T16:10:38Z",
+    "updatedAt": "2026-12-23T17:08:06Z",
     "needsReview": [
       {
         "number": 68,
@@ -15735,7 +15744,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 159,
+        "waitingDays": 160,
         "updatedAt": "2026-07-16T16:58:37Z"
       },
       {
@@ -15796,35 +15805,35 @@
         "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
-        "number": 7941,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Use predicate in finalizer controllers to only process update events.",
-        "url": "https://github.com/velero-io/velero/pull/7941",
+        "number": 80150,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
+        "url": "https://github.com/openshift/release/pull/80150",
         "targetBranch": "main",
-        "author": "kaovilai",
+        "author": "Prucek",
         "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
+        "assignees": [],
         "labels": [
-          "kind/changelog-not-required"
+          "do-not-merge/hold",
+          "approved",
+          "rehearsals-ack"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
         "requiredApprovals": null,
         "reviewRequests": [
-          "shubham-pampattiwar",
-          "ywk253100"
+          "pruan-rht",
+          "smg247"
         ],
         "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 117,
-        "updatedAt": "2026-08-27T17:10:31Z"
+        "reason": "hold",
+        "waitingDays": 133,
+        "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
         "number": 8793,
@@ -15854,8 +15863,39 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 117,
+        "waitingDays": 118,
         "updatedAt": "2026-08-27T17:10:02Z"
+      },
+      {
+        "number": 7941,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Use predicate in finalizer controllers to only process update events.",
+        "url": "https://github.com/velero-io/velero/pull/7941",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "kind/changelog-not-required"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "shubham-pampattiwar",
+          "ywk253100"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 117,
+        "updatedAt": "2026-08-27T17:10:31Z"
       },
       {
         "number": 8862,
@@ -16509,6 +16549,37 @@
         "updatedAt": "2026-11-16T09:33:27Z"
       },
       {
+        "number": 2555,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
+        "url": "https://github.com/openshift/oadp-operator/pull/2555",
+        "targetBranch": "oadp-1.5",
+        "author": "openshift-cherrypick-robot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "openshift-cherrypick-robot"
+        ],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "eemcmullan",
+          "kaovilai"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 35,
+        "updatedAt": "2026-11-18T16:57:33Z"
+      },
+      {
         "number": 198,
         "repo": "migtools/udistribution",
         "org": "migtools",
@@ -16561,37 +16632,6 @@
         "reason": "awaitingReview",
         "waitingDays": 34,
         "updatedAt": "2026-11-19T11:43:38Z"
-      },
-      {
-        "number": 2555,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
-        "url": "https://github.com/openshift/oadp-operator/pull/2555",
-        "targetBranch": "oadp-1.5",
-        "author": "openshift-cherrypick-robot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "openshift-cherrypick-robot"
-        ],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "eemcmullan",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 34,
-        "updatedAt": "2026-11-18T16:57:33Z"
       },
       {
         "number": 118214,
@@ -17505,9 +17545,10 @@
           "cncf-cla: yes",
           "ok-to-test",
           "size/XL",
-          "area/tide"
+          "area/tide",
+          "area/documentation"
         ],
-        "mergeStateStatus": "BLOCKED",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17522,7 +17563,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-23T16:09:49Z"
+        "updatedAt": "2026-12-23T16:50:32Z"
       },
       {
         "number": 2255,
@@ -17605,7 +17646,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 159,
+        "waitingDays": 160,
         "updatedAt": "2026-07-16T17:00:18Z"
       },
       {
@@ -18361,7 +18402,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 12,
+        "waitingDays": 13,
         "updatedAt": "2026-12-10T16:20:36Z"
       },
       {
@@ -18604,7 +18645,7 @@
           "size:L",
           "takeover:blocked"
         ],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
