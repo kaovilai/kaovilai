@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-23 00:13:17 UTC
+> Last updated: 2026-12-23 06:09:04 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -63,10 +63,8 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #104](https://img.shields.io/badge/PR%20%23104-ready-green)](https://github.com/openshift/oadp-must-gather/pull/104) **openshift/oadp-must-gather** → `oadp-dev` - add extended bsl info in the summary
 - [![PR #10586](https://img.shields.io/badge/PR%20%2310586-ready-green)](https://github.com/openshift/installer/pull/10586) **openshift/installer** → `main` - no-jira: GCP Destroy: Group Load Balancer Resources & Retry on Errors
 - [![PR #118214](https://img.shields.io/badge/PR%20%23118214-ready-green)](https://github.com/openshift/openshift-docs/pull/118214) **openshift/openshift-docs** → `main` - Replace credentialsFile with spec.credential in OADP VSL examples
-- [![PR #148](https://img.shields.io/badge/PR%20%23148-ready-green)](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) **openshift/velero-plugin-for-legacy-aws** → `oadp-1.6` - Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6
 - [![PR #157](https://img.shields.io/badge/PR%20%23157-ready-green)](https://github.com/openshift/oadp-must-gather/pull/157) **openshift/oadp-must-gather** → `oadp-1.5` - [oadp-1.5] Gather PVC/PV/Namespace(SCC) data for Backup/Restore namespaces
 - [![PR #193](https://img.shields.io/badge/PR%20%23193-ready-green)](https://github.com/openshift/velero-plugin-for-aws/pull/193) **openshift/velero-plugin-for-aws** → `oadp-dev` - Bump konflux.Dockerfile Go builder to 1.27
-- [![PR #206](https://img.shields.io/badge/PR%20%23206-ready-green)](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/206) **openshift/velero-plugin-for-microsoft-azure** → `oadp-1.6` - Merge v1.14.5 into oadp-1.6
 - [![PR #2198](https://img.shields.io/badge/PR%20%232198-ready-green)](https://github.com/openshift/oadp-operator/pull/2198) **openshift/oadp-operator** → `oadp-dev` - fix: handle not-found error in nodeagent DaemonSet deletion
 - [![PR #2272](https://img.shields.io/badge/PR%20%232272-ready-green)](https://github.com/openshift/oadp-operator/pull/2272) **openshift/oadp-operator** → `oadp-dev` - validate container runtime availability before container operations
 - [![PR #2379](https://img.shields.io/badge/PR%20%232379-ready-green)](https://github.com/openshift/oadp-operator/pull/2379) **openshift/oadp-operator** → `oadp-1.4` - Fix ENVTESTPATH arch decided at Makefile-parse time on cold bin/
@@ -100,7 +98,6 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #2520](https://img.shields.io/badge/PR%20%232520-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2520) **openshift/oadp-operator** → `oadp-dev` - tests: add Eventually guards before bare Consistently calls
 - [![PR #2526](https://img.shields.io/badge/PR%20%232526-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2526) **openshift/oadp-operator** → `oadp-dev` - docs: add progress reporting section to kubevirt-datamover backup-restore guide
 - [![PR #2544](https://img.shields.io/badge/PR%20%232544-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2544) **openshift/oadp-operator** → `oadp-1.6` - [oadp-1.6] OADP-8924: Add HCP guest cluster pod backup test case
-- [![PR #2586](https://img.shields.io/badge/PR%20%232586-waiting--merge-blue)](https://github.com/openshift/oadp-operator/pull/2586) **openshift/oadp-operator** → `oadp-1.6` - Merge https://github.com/openshift/oadp-operator/tree/oadp-1.6 (564712d) into oadp-1.6
 - [![PR #509](https://img.shields.io/badge/PR%20%23509-waiting--merge-blue)](https://github.com/openshift/openshift-velero-plugin/pull/509) **openshift/openshift-velero-plugin** → `oadp-1.6` - [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder
 - [![PR #1800](https://img.shields.io/badge/PR%20%231800-draft-gray)](https://github.com/openshift/enhancements/pull/1800) **openshift/enhancements** → `master` - WIP: simplified-olm-token-auth
 - [![PR #2143](https://img.shields.io/badge/PR%20%232143-draft-gray)](https://github.com/openshift/oadp-operator/pull/2143) **openshift/oadp-operator** → `oadp-dev` - OADP-7660: Design for NonAdmin short-lived cloud credentials
@@ -172,6 +169,7 @@ No open PRs.
 - [![PR #2](https://img.shields.io/badge/PR%20%232-ready-green)](https://github.com/RuixiangHuang/Macbook_Duo_Effect/pull/2) **RuixiangHuang/Macbook_Duo_Effect** → `main` - Replace the rough taper estimate with a calibrated viewport projection
 - [![PR #2](https://img.shields.io/badge/PR%20%232-ready-green)](https://github.com/kaovilai/sill/pull/2) **kaovilai/sill** → `main` - CI: add an address to a saved Mac without pairing again
 - [![PR #375](https://img.shields.io/badge/PR%20%23375-ready-green)](https://github.com/socktainer/socktainer/pull/375) **socktainer/socktainer** → `main` - feat(libpod): add Podman /libpod/* API with opt-out, manifest lists, and multi-arch build support
+- [![PR #38407](https://img.shields.io/badge/PR%20%2338407-ready-green)](https://github.com/pingdotgg/t3code/pull/38407) **pingdotgg/t3code** → `main` - fix(tailscale): the desktop app finds the macOS Tailscale CLI without a shell PATH
 - [![PR #446](https://img.shields.io/badge/PR%20%23446-ready-green)](https://github.com/Saffsanity/sill/pull/446) **Saffsanity/sill** → `main` - iOS: Add an address to a saved Mac without pairing again
 - [![PR #468](https://img.shields.io/badge/PR%20%23468-ready-green)](https://github.com/kubevirt/kubevirt-velero-plugin/pull/468) **kubevirt/kubevirt-velero-plugin** → `main` - Select the live virt-launcher pod after live migration
 - [![PR #6479](https://img.shields.io/badge/PR%20%236479-ready-green)](https://github.com/kubernetes/enhancements/pull/6479) **kubernetes/enhancements** → `master` - KEP-3314: document requireBaseSnapshotForDelta on SnapshotMetadataService
@@ -221,7 +219,6 @@ No open PRs.
 - [![PR #737](https://img.shields.io/badge/PR%20%23737-stale-yellow)](https://github.com/actions/setup-go/pull/737) **actions/setup-go** → `main` - feat: support non-standard .mod files in go-version-file
 - [![PR #478](https://img.shields.io/badge/PR%20%23478-hold-yellow)](https://github.com/kubernetes-sigs/prow/pull/478) **kubernetes-sigs/prow** → `main` - branchprotector: remove protection from excluded branches
 - [![PR #18636](https://img.shields.io/badge/PR%20%2318636-failing--ci-red)](https://github.com/rook/rook/pull/18636) **rook/rook** → `master` - csi: enable selinux host mount in openshift example
-- [![PR #38407](https://img.shields.io/badge/PR%20%2338407-needs--attention-orange)](https://github.com/pingdotgg/t3code/pull/38407) **pingdotgg/t3code** → `main` - fix(tailscale): the desktop app finds the macOS Tailscale CLI without a shell PATH
 
 ---
 
