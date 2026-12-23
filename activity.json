@@ -3,7 +3,7 @@
     "start": "2026-09-24",
     "end": "2026-12-23"
   },
-  "generatedAt": "2026-12-23T06:17:05Z",
+  "generatedAt": "2026-12-23T12:12:23Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -12,6 +12,15 @@
     "issuesClosed": 96
   },
   "prsMerged": [
+    {
+      "number": 11021,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Add DCO sign-off guidance to Copilot instructions",
+      "url": "https://github.com/velero-io/velero/pull/11021",
+      "date": "2026-12-23T08:16:22Z",
+      "workstream": "Velero"
+    },
     {
       "number": 672,
       "repo": "kaovilai/dotfiles",
@@ -901,15 +910,6 @@
       "title": "README: replace version badges with an animated version-tracks graphic",
       "url": "https://github.com/konveyor/builder/pull/72",
       "date": "2026-11-12T11:41:31Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 214,
-      "repo": "kaovilai/github-bot-command-palette",
-      "org": "kaovilai",
-      "title": "ci(locks): let auto-fix push lock files; stop dependabot bumping generated locks",
-      "url": "https://github.com/kaovilai/github-bot-command-palette/pull/214",
-      "date": "2026-11-12T11:02:08Z",
       "workstream": "Uncategorized"
     }
   ],
@@ -1817,12 +1817,30 @@
   ],
   "prsReviewed": [
     {
+      "number": 509,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "[oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/509",
+      "date": "2026-12-23T10:33:02Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 527,
+      "repo": "openshift/openshift-velero-plugin",
+      "org": "openshift",
+      "title": "fix(deps): Fix CVE-2026-85280",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/527",
+      "date": "2026-12-23T10:08:48Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10677,
       "repo": "velero-io/velero",
       "org": "velero-io",
       "title": "Modern backup format design",
       "url": "https://github.com/velero-io/velero/pull/10677",
-      "date": "2026-12-23T06:16:38Z",
+      "date": "2026-12-23T06:48:23Z",
       "workstream": "Velero"
     },
     {
@@ -2084,15 +2102,6 @@
       "title": "build(deps): bump the github-actions group with 4 updates",
       "url": "https://github.com/velero-io/velero/pull/11017",
       "date": "2026-12-21T08:27:41Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 509,
-      "repo": "openshift/openshift-velero-plugin",
-      "org": "openshift",
-      "title": "[oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder",
-      "url": "https://github.com/openshift/openshift-velero-plugin/pull/509",
-      "date": "2026-12-20T09:34:16Z",
       "workstream": "Velero"
     },
     {
@@ -2571,15 +2580,6 @@
       "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/183",
       "date": "2026-12-11T01:31:37Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 610,
-      "repo": "openshift/velero",
-      "org": "openshift",
-      "title": "UPSTREAM: <carry>: Fix non-constant format string go vet violations",
-      "url": "https://github.com/openshift/velero/pull/610",
-      "date": "2026-12-09T18:57:40Z",
-      "workstream": "Uncategorized"
     }
   ],
   "issuesCommented": [

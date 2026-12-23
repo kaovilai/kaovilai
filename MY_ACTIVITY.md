@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-24 — 2026-12-23
-> **Generated:** 2026-12-23 06:17:05 UTC
+> **Generated:** 2026-12-23 12:12:23 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -15,7 +15,8 @@
 
 ## PRs Merged (100)
 
-**velero-io** (10)
+**velero-io** (11)
+- [#11021 Add DCO sign-off guidance to Copilot instructions](https://github.com/velero-io/velero/pull/11021) — velero-io/velero
 - [#10850 Design: incremental block backups on storage that requires the base snapshot for delta](https://github.com/velero-io/velero/pull/10850) — velero-io/velero
 - [#9384 Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/9384) — velero-io/velero
 - [#10710 Clean up CSI VolumeSnapshots of failed backups outside the Velero namespace](https://github.com/velero-io/velero/pull/10710) — velero-io/velero
@@ -44,7 +45,7 @@
 - [#108 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/108) — migtools/kubevirt-velero-plugin
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
-**Other** (77)
+**Other** (76)
 - [#672 499 for client disconnects; claude-tier alias defaults](https://github.com/kaovilai/dotfiles/pull/672) — kaovilai/dotfiles
 - [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
 - [#671 Hosted pair: Inkling 2 Small replaces DeepSeek V4.1 Flash as the fallback + vision slot](https://github.com/kaovilai/dotfiles/pull/671) — kaovilai/dotfiles
@@ -121,7 +122,6 @@
 - [#650 feat(usage): trace reroutes to their session](https://github.com/kaovilai/dotfiles/pull/650) — kaovilai/dotfiles
 - [#73 Document the base-image Python Dependabot alerts as known noise](https://github.com/konveyor/builder/pull/73) — konveyor/builder
 - [#72 README: replace version badges with an animated version-tracks graphic](https://github.com/konveyor/builder/pull/72) — konveyor/builder
-- [#214 ci(locks): let auto-fix push lock files; stop dependabot bumping generated locks](https://github.com/kaovilai/github-bot-command-palette/pull/214) — kaovilai/github-bot-command-palette
 ## PRs Opened (100)
 
 **velero-io** (12)
@@ -256,6 +256,8 @@
 - [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
 
 **openshift** (35)
+- [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
+- [#527 fix(deps): Fix CVE-2026-85280](https://github.com/openshift/openshift-velero-plugin/pull/527) — openshift/openshift-velero-plugin
 - [#148 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — openshift/velero-plugin-for-legacy-aws
 - [#2586 Merge https://github.com/openshift/oadp-operator/tree/oadp-1.6 (564712d) into oadp-1.6](https://github.com/openshift/oadp-operator/pull/2586) — openshift/oadp-operator
 - [#206 Merge v1.14.5 into oadp-1.6](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/206) — openshift/velero-plugin-for-microsoft-azure
@@ -268,7 +270,6 @@
 - [#524 Bump the go-dependencies group with 4 updates](https://github.com/openshift/openshift-velero-plugin/pull/524) — openshift/openshift-velero-plugin
 - [#507 Bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6](https://github.com/openshift/openshift-velero-plugin/pull/507) — openshift/openshift-velero-plugin
 - [#191 Merge https://github.com/openshift/oadp-must-gather/tree/oadp-1.4 (4174aa1) into oadp-1.4](https://github.com/openshift/oadp-must-gather/pull/191) — openshift/oadp-must-gather
-- [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
 - [#2580 add konflux.Dockerfile to oadp-dev for future branch cuts](https://github.com/openshift/oadp-operator/pull/2580) — openshift/oadp-operator
 - [#522 Merge https://github.com/openshift/openshift-velero-plugin/tree/oadp-1.4 (ed31937) into oadp-1.4](https://github.com/openshift/openshift-velero-plugin/pull/522) — openshift/openshift-velero-plugin
 - [#145 Fix 2 CVEs (CVE-2026-97044, CVE-2026-97047): bump golang.org/x/net to v0.64.0](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/145) — openshift/velero-plugin-for-legacy-aws
@@ -290,7 +291,6 @@
 - [#347 Merge https://github.com/openshift/hypershift-oadp-plugin/tree/oadp-1.5 (00399a8) into oadp-1.5](https://github.com/openshift/hypershift-oadp-plugin/pull/347) — openshift/hypershift-oadp-plugin
 - [#615 UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations](https://github.com/openshift/velero/pull/615) — openshift/velero
 - [#183 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-gcp/pull/183) — openshift/velero-plugin-for-gcp
-- [#610 UPSTREAM: <carry>: Fix non-constant format string go vet violations](https://github.com/openshift/velero/pull/610) — openshift/velero
 
 **migtools** (30)
 - [#409 [oadp-1.5] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/409) — migtools/oadp-non-admin
