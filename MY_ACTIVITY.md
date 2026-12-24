@@ -1,7 +1,7 @@
 # Activity Log
 
-> **Period:** 2026-09-24 — 2026-12-23
-> **Generated:** 2026-12-23 23:08:57 UTC
+> **Period:** 2026-09-25 — 2026-12-24
+> **Generated:** 2026-12-24 00:25:30 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 85 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 96 |
+| Issues Closed | 95 |
 
 ---
 
@@ -432,9 +432,9 @@
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
 - [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
-## Issues Closed (96)
+## Issues Closed (95)
 
-**velero-io** (22)
+**velero-io** (21)
 - [#10744 Design: Block Data Mover: Support for storage requiring Base Snapshot for Delta](https://github.com/velero-io/velero/issues/10744) — velero-io/velero
 - [#10026 Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)](https://github.com/velero-io/velero/issues/10026) — velero-io/velero
 - [#10445 Discuss: criteria for what gets backported into a patch release](https://github.com/velero-io/velero/issues/10445) — velero-io/velero
@@ -456,7 +456,6 @@
 - [#10719 Block data mover restore skips zero ranges: BLKZEROOUT ioctl number is wrong](https://github.com/velero-io/velero/issues/10719) — velero-io/velero
 - [#10653 Improve CI reliability by reusing Go module caches across test jobs](https://github.com/velero-io/velero/issues/10653) — velero-io/velero
 - [#10076 Dependabot auto approve action](https://github.com/velero-io/velero/issues/10076) — velero-io/velero
-- [#10564 E2E test coverage for namespace selection by label in resource policy](https://github.com/velero-io/velero/issues/10564) — velero-io/velero
 
 **openshift** (9)
 - [#445 Add backup/restore support for Shipwright Build resources (S2I successor)](https://github.com/openshift/openshift-velero-plugin/issues/445) — openshift/openshift-velero-plugin
