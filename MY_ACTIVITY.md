@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-25 — 2026-12-24
-> **Generated:** 2026-12-24 15:08:42 UTC
+> **Generated:** 2026-12-24 16:09:07 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -468,6 +468,7 @@
 - [#597 Testing Operators Built With The Operator SDK and Deployed Through OLM](https://github.com/openshift/ci-docs/issues/597) — openshift/ci-docs
 
 **Other** (66)
+- [#17506 Model picker/composer: hard to tell which provider instance is active](https://github.com/pingdotgg/t3code/issues/17506) — pingdotgg/t3code
 - [#445 Feature Request: Add an address to a saved Mac without pairing again](https://github.com/Saffsanity/sill/issues/445) — Saffsanity/sill
 - [#30684 [Bug]: iPad keyboard scrolls the composer and terminal out of view while typing](https://github.com/pingdotgg/t3code/issues/30684) — pingdotgg/t3code
 - [#19 Browser leaks (never closed) when page.goto/operation throws — no try/finally around browser.close()](https://github.com/toema/n8n-playwright/issues/19) — toema/n8n-playwright
@@ -525,7 +526,6 @@
 - [#19736 [Bug]: A message queued behind a running turn pushes the "Working for…" header below it](https://github.com/pingdotgg/t3code/issues/19736) — pingdotgg/t3code
 - [#450 Proposal: fallback list / auto-discovery for small, search and auto-mode models when a model is retired](https://github.com/caozhiyuan/copilot-api/issues/450) — caozhiyuan/copilot-api
 - [#17529 [Bug]: Git actions menu offers "Create PR" when the thread already has a linked PR on another ref](https://github.com/pingdotgg/t3code/issues/17529) — pingdotgg/t3code
-- [#17506 Model picker/composer: hard to tell which provider instance is active](https://github.com/pingdotgg/t3code/issues/17506) — pingdotgg/t3code
 - [#19422 [Bug]: Mobile review diff stops scrolling before the end of long unwrapped lines (Android, iOS)](https://github.com/pingdotgg/t3code/issues/19422) — pingdotgg/t3code
 - [#4 [bug] This page did not say which commits the pull request compares, so there is nothing to preview. Reload the Files changed tab and try again; if it keeps happenin…](https://github.com/kaovilai/github-html-diff-preview/issues/4) — kaovilai/github-html-diff-preview
 - [#848 status-reconciler can permanently miss config changes when delta delivery times out](https://github.com/kubernetes-sigs/prow/issues/848) — kubernetes-sigs/prow
