@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-25 — 2026-12-24
-> **Generated:** 2026-12-24 00:25:30 UTC
+> **Generated:** 2026-12-24 06:17:22 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,8 +234,9 @@
 ## PRs Reviewed (85)
 
 **velero-io** (21)
-- [#10926 Copy the informer cache object before restore changes it](https://github.com/velero-io/velero/pull/10926) — velero-io/velero
+- [#11028 Fix informer cache test broken by the new watch check](https://github.com/velero-io/velero/pull/11028) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
+- [#10926 Copy the informer cache object before restore changes it](https://github.com/velero-io/velero/pull/10926) — velero-io/velero
 - [#10993 [Backport release-1.18] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10993) — velero-io/velero
 - [#10870 e2e: verify the restore in the CSI snapshot and data mover cases](https://github.com/velero-io/velero/pull/10870) — velero-io/velero
 - [#11020 [Backport release-1.19] Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/11020) — velero-io/velero
@@ -254,7 +255,6 @@
 - [#10976 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.167 to 0.0.168](https://github.com/velero-io/velero/pull/10976) — velero-io/velero
 - [#10974 Add Simafri to the Velero adopters](https://github.com/velero-io/velero/pull/10974) — velero-io/velero
 - [#10863 Create the VolumeGroupSnapshot restore stub with every member's snapshot handle](https://github.com/velero-io/velero/pull/10863) — velero-io/velero
-- [#349 Migrate S3 uploads from feature/s3/manager to feature/s3/transfermanager](https://github.com/velero-io/velero-plugin-for-aws/pull/349) — velero-io/velero-plugin-for-aws
 
 **openshift** (34)
 - [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
@@ -382,6 +382,7 @@
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
 **Other** (50)
+- [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#18963 VEP #25: Infer backup target StorageClass from source VM volumes](https://github.com/kubevirt/kubevirt/issues/18963) — kubevirt/kubevirt
 - [#1013 Support mDNS for name and service resolution](https://github.com/tailscale/tailscale/issues/1013) — tailscale/tailscale
@@ -401,7 +402,6 @@
 - [#18959 VEP #25: CBT: completed VirtualMachineBackup can be overwritten with SourceLost due to a stale reconcile race](https://github.com/kubevirt/kubevirt/issues/18959) — kubevirt/kubevirt
 - [#444 Link community projects based on Sill in README.md](https://github.com/Saffsanity/sill/issues/444) — Saffsanity/sill
 - [#18950 VEP #25: CBT: VirtualMachineBackup status freezes indefinitely while target PVC attach is pending](https://github.com/kubevirt/kubevirt/issues/18950) — kubevirt/kubevirt
-- [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#26598 Support `strategy.matrix` on the `agent` job for parallel AI execution](https://github.com/github/gh-aw/issues/26598) — github/gh-aw
 - [#2252 Setup says Rust isn't installed when rustup is there without a toolchain, and points at an installer that then refuses to run](https://github.com/storytold/craft-anything/issues/2252) — storytold/craft-anything
 - [#261 Wrong grpc error codes returned](https://github.com/kubernetes-csi/external-snapshot-metadata/issues/261) — kubernetes-csi/external-snapshot-metadata
