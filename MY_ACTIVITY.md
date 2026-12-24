@@ -1,15 +1,15 @@
 # Activity Log
 
 > **Period:** 2026-09-25 — 2026-12-24
-> **Generated:** 2026-12-24 06:17:22 UTC
+> **Generated:** 2026-12-24 12:12:14 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 85 |
+| PRs Reviewed | 84 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 95 |
+| Issues Closed | 96 |
 
 ---
 
@@ -47,6 +47,7 @@
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
 **Other** (75)
+- [#446 iOS: Add an address to a saved Mac without pairing again](https://github.com/Saffsanity/sill/pull/446) — Saffsanity/sill
 - [#674 tide: skip unmergeable PRs instead of retrying indefinitely](https://github.com/kubernetes-sigs/prow/pull/674) — kubernetes-sigs/prow
 - [#672 499 for client disconnects; claude-tier alias defaults](https://github.com/kaovilai/dotfiles/pull/672) — kaovilai/dotfiles
 - [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
@@ -121,7 +122,6 @@
 - [#649 ci: raise hosted-only-review max-turns 50 -> 300](https://github.com/kaovilai/dotfiles/pull/649) — kaovilai/dotfiles
 - [#213 fix(picker): rehearse dropdown double-window race + collapsible sections w/ dynamic plugin relevance](https://github.com/kaovilai/github-bot-command-palette/pull/213) — kaovilai/github-bot-command-palette
 - [#388 Security-review follow-ups: redact accounts in logs, CRX allowlist, escape tickers](https://github.com/kaovilai/toolkit-for-fidelity/pull/388) — kaovilai/toolkit-for-fidelity
-- [#650 feat(usage): trace reroutes to their session](https://github.com/kaovilai/dotfiles/pull/650) — kaovilai/dotfiles
 ## PRs Opened (100)
 
 **velero-io** (12)
@@ -231,7 +231,7 @@
 - [#647 feat(zsh): add multiarchwibm alias, drop dockerplatforms/colima-multiplat aliases](https://github.com/kaovilai/dotfiles/pull/647) — kaovilai/dotfiles
 - [#18 [auto-sync] Merge upstream/dev (176 commits, v2.9.22) into dev](https://github.com/kaovilai/copilot-api/pull/18) — kaovilai/copilot-api
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
-## PRs Reviewed (85)
+## PRs Reviewed (84)
 
 **velero-io** (21)
 - [#11028 Fix informer cache test broken by the new watch check](https://github.com/velero-io/velero/pull/11028) — velero-io/velero
@@ -256,7 +256,7 @@
 - [#10974 Add Simafri to the Velero adopters](https://github.com/velero-io/velero/pull/10974) — velero-io/velero
 - [#10863 Create the VolumeGroupSnapshot restore stub with every member's snapshot handle](https://github.com/velero-io/velero/pull/10863) — velero-io/velero
 
-**openshift** (34)
+**openshift** (33)
 - [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
 - [#527 fix(deps): Fix CVE-2026-85280](https://github.com/openshift/openshift-velero-plugin/pull/527) — openshift/openshift-velero-plugin
 - [#148 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — openshift/velero-plugin-for-legacy-aws
@@ -290,7 +290,6 @@
 - [#56 OADP-7954: Add Phase 1 OADP Agent Skills](https://github.com/openshift/agentic-skills/pull/56) — openshift/agentic-skills
 - [#182 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182) — openshift/velero-plugin-for-microsoft-azure
 - [#347 Merge https://github.com/openshift/hypershift-oadp-plugin/tree/oadp-1.5 (00399a8) into oadp-1.5](https://github.com/openshift/hypershift-oadp-plugin/pull/347) — openshift/hypershift-oadp-plugin
-- [#615 UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations](https://github.com/openshift/velero/pull/615) — openshift/velero
 
 **migtools** (30)
 - [#409 [oadp-1.5] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/409) — migtools/oadp-non-admin
@@ -432,7 +431,7 @@
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
 - [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
 - [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
-## Issues Closed (95)
+## Issues Closed (96)
 
 **velero-io** (21)
 - [#10744 Design: Block Data Mover: Support for storage requiring Base Snapshot for Delta](https://github.com/velero-io/velero/issues/10744) — velero-io/velero
@@ -468,7 +467,8 @@
 - [#258 No HostedControlPlane found: unexpected behavior during HostedControlPlane backup](https://github.com/openshift/hypershift-oadp-plugin/issues/258) — openshift/hypershift-oadp-plugin
 - [#597 Testing Operators Built With The Operator SDK and Deployed Through OLM](https://github.com/openshift/ci-docs/issues/597) — openshift/ci-docs
 
-**Other** (65)
+**Other** (66)
+- [#445 Feature Request: Add an address to a saved Mac without pairing again](https://github.com/Saffsanity/sill/issues/445) — Saffsanity/sill
 - [#30684 [Bug]: iPad keyboard scrolls the composer and terminal out of view while typing](https://github.com/pingdotgg/t3code/issues/30684) — pingdotgg/t3code
 - [#19 Browser leaks (never closed) when page.goto/operation throws — no try/finally around browser.close()](https://github.com/toema/n8n-playwright/issues/19) — toema/n8n-playwright
 - [#17716 [Bug]: Mobile has no way to open a thread's linked PR from the header menu or Git menu](https://github.com/pingdotgg/t3code/issues/17716) — pingdotgg/t3code
