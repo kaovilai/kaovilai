@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-26 — 2026-12-25
-> **Generated:** 2026-12-25 17:07:01 UTC
+> **Generated:** 2026-12-25 18:09:59 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,13 @@
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
 ## PRs Reviewed (84)
 
-**velero-io** (21)
+**velero-io** (24)
+- [#10937 docs: fix restore resource modifier examples](https://github.com/velero-io/velero/pull/10937) — velero-io/velero
+- [#11029 Fix panic in backup describe -o json for a backup without expiration](https://github.com/velero-io/velero/pull/11029) — velero-io/velero
+- [#10857 Store resourceTimeout in the backup finalizer reconciler](https://github.com/velero-io/velero/pull/10857) — velero-io/velero
+- [#10947 Fix downloads for long backup and restore names](https://github.com/velero-io/velero/pull/10947) — velero-io/velero
+- [#10922 Fix docs links to the design folder and SecretKeySelector](https://github.com/velero-io/velero/pull/10922) — velero-io/velero
+- [#10921 Fix dead links in the 1.1 and 1.5 posts](https://github.com/velero-io/velero/pull/10921) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#11028 Fix informer cache test broken by the new watch check](https://github.com/velero-io/velero/pull/11028) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
@@ -252,11 +258,8 @@
 - [#10977 build(deps): bump the github-actions group with 3 updates](https://github.com/velero-io/velero/pull/10977) — velero-io/velero
 - [#10975 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.208 to 0.2.210](https://github.com/velero-io/velero/pull/10975) — velero-io/velero
 - [#296 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-gcp/pull/296) — velero-io/velero-plugin-for-gcp
-- [#10976 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.167 to 0.0.168](https://github.com/velero-io/velero/pull/10976) — velero-io/velero
-- [#10974 Add Simafri to the Velero adopters](https://github.com/velero-io/velero/pull/10974) — velero-io/velero
-- [#10863 Create the VolumeGroupSnapshot restore stub with every member's snapshot handle](https://github.com/velero-io/velero/pull/10863) — velero-io/velero
 
-**openshift** (33)
+**openshift** (30)
 - [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
 - [#527 fix(deps): Fix CVE-2026-85280](https://github.com/openshift/openshift-velero-plugin/pull/527) — openshift/openshift-velero-plugin
 - [#148 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — openshift/velero-plugin-for-legacy-aws
@@ -287,9 +290,6 @@
 - [#513 Bump github.com/klauspost/compress from 1.20.1 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
 - [#511 Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/openshift/openshift-velero-plugin/pull/511) — openshift/openshift-velero-plugin
 - [#139 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) — openshift/velero-plugin-for-legacy-aws
-- [#56 OADP-7954: Add Phase 1 OADP Agent Skills](https://github.com/openshift/agentic-skills/pull/56) — openshift/agentic-skills
-- [#182 Update auto-request-review action to v0.13.0](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/182) — openshift/velero-plugin-for-microsoft-azure
-- [#347 Merge https://github.com/openshift/hypershift-oadp-plugin/tree/oadp-1.5 (00399a8) into oadp-1.5](https://github.com/openshift/hypershift-oadp-plugin/pull/347) — openshift/hypershift-oadp-plugin
 
 **migtools** (30)
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
