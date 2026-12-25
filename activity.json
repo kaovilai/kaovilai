@@ -3,7 +3,7 @@
     "start": "2026-09-26",
     "end": "2026-12-25"
   },
-  "generatedAt": "2026-12-25T06:17:16Z",
+  "generatedAt": "2026-12-25T12:11:51Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -2575,6 +2575,15 @@
   ],
   "issuesCommented": [
     {
+      "number": 18724,
+      "repo": "kubevirt/kubevirt",
+      "org": "kubevirt",
+      "title": "VirtualMachineBackup finalizer is never removed when its VirtualMachineBackupTracker no longer exists, blocking namespace deletion forever",
+      "url": "https://github.com/kubevirt/kubevirt/issues/18724",
+      "date": "2026-12-25T06:55:55Z",
+      "workstream": "KubeVirt Data Mover"
+    },
+    {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
       "org": "redhat-best-practices-for-k8s",
@@ -3463,15 +3472,6 @@
       "title": "Design configurable restore of Running/Completed/Failed Jobs",
       "url": "https://github.com/velero-io/velero/issues/8801",
       "date": "2026-11-02T07:23:01Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 9760,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Allow Velero kubernetes objects to be backed up with If-None-Match bucket policies enabled.",
-      "url": "https://github.com/velero-io/velero/issues/9760",
-      "date": "2026-11-02T01:35:41Z",
       "workstream": "Velero"
     }
   ],
