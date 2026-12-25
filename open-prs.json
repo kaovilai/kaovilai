@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:08:04Z",
+  "updatedAt": "2026-12-25T23:04:10Z",
   "prs": [
     {
       "number": 5,
@@ -8368,10 +8368,6 @@
         {
           "name": "ci/prow/5.1-e2e-test-aws",
           "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/5.1-e2e-test-cli-aws",
-          "conclusion": "SUCCESS"
         }
       ]
     },
@@ -15252,7 +15248,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-25T22:08:04Z",
+    "updatedAt": "2026-12-25T23:04:10Z",
     "needsReview": [
       {
         "number": 68,
@@ -15497,7 +15493,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "CLEAN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17060,6 +17056,36 @@
         "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
+        "number": 2577,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "OADP-9189: Support hostAliases in DPA podConfig",
+        "url": "https://github.com/openshift/oadp-operator/pull/2577",
+        "targetBranch": "oadp-dev",
+        "author": "shubham-pampattiwar",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "jira/valid-reference"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 9,
+        "updatedAt": "2026-12-16T22:19:52Z"
+      },
+      {
         "number": 468,
         "repo": "kubevirt/kubevirt-velero-plugin",
         "org": "kubevirt",
@@ -17087,36 +17113,6 @@
         "reason": "awaitingReview",
         "waitingDays": 8,
         "updatedAt": "2026-12-17T14:10:10Z"
-      },
-      {
-        "number": 2577,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "OADP-9189: Support hostAliases in DPA podConfig",
-        "url": "https://github.com/openshift/oadp-operator/pull/2577",
-        "targetBranch": "oadp-dev",
-        "author": "shubham-pampattiwar",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved",
-          "jira/valid-reference"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 8,
-        "updatedAt": "2026-12-16T22:19:52Z"
       },
       {
         "number": 2580,
