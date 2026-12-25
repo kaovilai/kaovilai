@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:09:52Z",
+  "updatedAt": "2026-12-25T17:08:09Z",
   "prs": [
     {
       "number": 5,
@@ -8433,14 +8433,6 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "CodeRabbit",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/4.18-ci-index",
-          "conclusion": "SUCCESS"
-        },
-        {
           "name": "ci/prow/4.18-e2e-test-aws",
           "conclusion": "SUCCESS"
         },
@@ -8449,19 +8441,7 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "ci/prow/4.18-images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/ci-bundle-oadp-operator-bundle",
-          "conclusion": "SUCCESS"
-        },
-        {
           "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/unit-test",
           "conclusion": "SUCCESS"
         }
       ]
@@ -15296,7 +15276,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-25T16:09:52Z",
+    "updatedAt": "2026-12-25T17:08:09Z",
     "needsReview": [
       {
         "number": 68,
@@ -15577,7 +15557,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 161,
+        "waitingDays": 162,
         "updatedAt": "2026-07-16T16:58:37Z"
       },
       {
@@ -16321,6 +16301,37 @@
         "updatedAt": "2026-11-16T09:33:27Z"
       },
       {
+        "number": 2555,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
+        "url": "https://github.com/openshift/oadp-operator/pull/2555",
+        "targetBranch": "oadp-1.5",
+        "author": "openshift-cherrypick-robot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "openshift-cherrypick-robot"
+        ],
+        "labels": [
+          "approved"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 1,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "eemcmullan",
+          "kaovilai"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 37,
+        "updatedAt": "2026-11-18T16:57:33Z"
+      },
+      {
         "number": 198,
         "repo": "migtools/udistribution",
         "org": "migtools",
@@ -16373,37 +16384,6 @@
         "reason": "awaitingReview",
         "waitingDays": 36,
         "updatedAt": "2026-11-19T11:43:38Z"
-      },
-      {
-        "number": 2555,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "[oadp-1.5] tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test",
-        "url": "https://github.com/openshift/oadp-operator/pull/2555",
-        "targetBranch": "oadp-1.5",
-        "author": "openshift-cherrypick-robot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "openshift-cherrypick-robot"
-        ],
-        "labels": [
-          "approved"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 1,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "eemcmullan",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 36,
-        "updatedAt": "2026-11-18T16:57:33Z"
       },
       {
         "number": 118214,
@@ -17414,7 +17394,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 161,
+        "waitingDays": 162,
         "updatedAt": "2026-07-16T17:00:18Z"
       },
       {
