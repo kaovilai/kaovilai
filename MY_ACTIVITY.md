@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-26 — 2026-12-25
-> **Generated:** 2026-12-25 00:25:51 UTC
+> **Generated:** 2026-12-25 06:17:16 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -292,6 +292,7 @@
 - [#347 Merge https://github.com/openshift/hypershift-oadp-plugin/tree/oadp-1.5 (00399a8) into oadp-1.5](https://github.com/openshift/hypershift-oadp-plugin/pull/347) — openshift/hypershift-oadp-plugin
 
 **migtools** (30)
+- [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
 - [#409 [oadp-1.5] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/409) — migtools/oadp-non-admin
 - [#125 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/kubevirt-velero-plugin/pull/125) — migtools/kubevirt-velero-plugin
 - [#408 [oadp-1.6] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/408) — migtools/oadp-non-admin
@@ -307,7 +308,6 @@
 - [#122 add konflux.Dockerfile to main for future branch cuts](https://github.com/migtools/kubevirt-velero-plugin/pull/122) — migtools/kubevirt-velero-plugin
 - [#52 fix(deps): Fix 5 CVEs](https://github.com/migtools/oadp-vmdp/pull/52) — migtools/oadp-vmdp
 - [#60 add konflux.Dockerfile for ART builds](https://github.com/migtools/filebrowser/pull/60) — migtools/filebrowser
-- [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
 - [#261 build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/migtools/kubevirt-datamover-controller/pull/261) — migtools/kubevirt-datamover-controller
 - [#120 Merge https://github.com/kubevirt/kubevirt-velero-plugin/tree/v0.9.1 (6d1f840) into oadp-1.6](https://github.com/migtools/kubevirt-velero-plugin/pull/120) — migtools/kubevirt-velero-plugin
 - [#54 fix(deps): bump otel to v1.47.0 for GO-2026-6974](https://github.com/migtools/oadp-vmdp/pull/54) — migtools/oadp-vmdp
