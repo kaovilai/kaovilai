@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:11:02Z",
+  "updatedAt": "2026-12-25T21:08:03Z",
   "prs": [
     {
       "number": 5,
@@ -8433,10 +8433,6 @@
           "conclusion": "SUCCESS"
         },
         {
-          "name": "ci/prow/4.18-e2e-test-aws",
-          "conclusion": "SUCCESS"
-        },
-        {
           "name": "ci/prow/4.18-e2e-test-cli-aws",
           "conclusion": "SUCCESS"
         }
@@ -12213,14 +12209,6 @@
         {
           "name": "ci/prow/e2e-test-aws",
           "conclusion": "FAILURE"
-        },
-        {
-          "name": "ci/prow/images",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "ci/prow/unit-test",
-          "conclusion": "SUCCESS"
         }
       ]
     },
@@ -15272,7 +15260,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-25T18:11:02Z",
+    "updatedAt": "2026-12-25T21:08:03Z",
     "needsReview": [
       {
         "number": 68,
@@ -15704,7 +15692,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 119,
+        "waitingDays": 120,
         "updatedAt": "2026-08-27T18:24:55Z"
       },
       {
@@ -15734,7 +15722,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 119,
+        "waitingDays": 120,
         "updatedAt": "2026-08-27T18:24:07Z"
       },
       {
@@ -15763,7 +15751,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 115,
+        "waitingDays": 116,
         "updatedAt": "2026-08-31T20:24:39Z"
       },
       {
@@ -15792,7 +15780,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 105,
+        "waitingDays": 106,
         "updatedAt": "2026-09-10T20:07:54Z"
       },
       {
@@ -15861,37 +15849,6 @@
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 86,
-        "updatedAt": "2026-09-30T15:17:14Z"
-      },
-      {
         "number": 10010,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -15921,8 +15878,39 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 86,
+        "waitingDays": 87,
         "updatedAt": "2026-09-29T18:16:07Z"
+      },
+      {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 86,
+        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 10699,
@@ -16723,6 +16711,35 @@
         "updatedAt": "2026-11-25T14:39:45Z"
       },
       {
+        "number": 193,
+        "repo": "openshift/velero-plugin-for-aws",
+        "org": "openshift",
+        "title": "Bump konflux.Dockerfile Go builder to 1.27",
+        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "redhat-chai-bot"
+        ],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 25,
+        "updatedAt": "2026-11-30T20:16:25Z"
+      },
+      {
         "number": 2379,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -16751,35 +16768,6 @@
         "reason": "awaitingReview",
         "waitingDays": 24,
         "updatedAt": "2026-12-01T01:31:51Z"
-      },
-      {
-        "number": 193,
-        "repo": "openshift/velero-plugin-for-aws",
-        "org": "openshift",
-        "title": "Bump konflux.Dockerfile Go builder to 1.27",
-        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "redhat-chai-bot"
-        ],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 24,
-        "updatedAt": "2026-11-30T20:16:25Z"
       },
       {
         "number": 10918,
@@ -17076,7 +17064,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 13,
+        "waitingDays": 14,
         "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
@@ -17164,7 +17152,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 6,
+        "waitingDays": 7,
         "updatedAt": "2026-12-18T18:14:18Z"
       },
       {
@@ -17193,8 +17181,37 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 3,
+        "waitingDays": 4,
         "updatedAt": "2026-12-21T19:26:00Z"
+      },
+      {
+        "number": 525,
+        "repo": "openshift/openshift-velero-plugin",
+        "org": "openshift",
+        "title": "Honor BSL s3ForcePathStyle when copying imagestream images",
+        "url": "https://github.com/openshift/openshift-velero-plugin/pull/525",
+        "targetBranch": "oadp-dev",
+        "author": "maprea",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "needs-ok-to-test"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "Joeavaikath",
+          "kaovilai"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 4,
+        "updatedAt": "2026-12-21T20:10:05Z"
       },
       {
         "number": 2272,
@@ -17225,35 +17242,6 @@
         "reason": "awaitingReview",
         "waitingDays": 3,
         "updatedAt": "2026-12-22T09:32:19Z"
-      },
-      {
-        "number": 525,
-        "repo": "openshift/openshift-velero-plugin",
-        "org": "openshift",
-        "title": "Honor BSL s3ForcePathStyle when copying imagestream images",
-        "url": "https://github.com/openshift/openshift-velero-plugin/pull/525",
-        "targetBranch": "oadp-dev",
-        "author": "maprea",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "needs-ok-to-test"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "Joeavaikath",
-          "kaovilai"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 3,
-        "updatedAt": "2026-12-21T20:10:05Z"
       },
       {
         "number": 2254,
@@ -17302,7 +17290,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 2,
+        "waitingDays": 3,
         "updatedAt": "2026-12-22T18:56:51Z"
       },
       {
@@ -17481,7 +17469,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 122,
+        "waitingDays": 123,
         "updatedAt": "2026-08-24T20:54:41Z"
       },
       {
@@ -17507,7 +17495,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 122,
+        "waitingDays": 123,
         "updatedAt": "2026-08-24T20:54:27Z"
       },
       {
@@ -17533,7 +17521,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 122,
+        "waitingDays": 123,
         "updatedAt": "2026-08-24T20:54:48Z"
       },
       {
@@ -17559,7 +17547,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 122,
+        "waitingDays": 123,
         "updatedAt": "2026-08-24T20:55:14Z"
       },
       {
