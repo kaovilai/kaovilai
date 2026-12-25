@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-26 — 2026-12-25
-> **Generated:** 2026-12-25 19:07:28 UTC
+> **Generated:** 2026-12-25 20:08:17 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 84 |
+| PRs Reviewed | 85 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 96 |
 
@@ -231,9 +231,10 @@
 - [#647 feat(zsh): add multiarchwibm alias, drop dockerplatforms/colima-multiplat aliases](https://github.com/kaovilai/dotfiles/pull/647) — kaovilai/dotfiles
 - [#18 [auto-sync] Merge upstream/dev (176 commits, v2.9.22) into dev](https://github.com/kaovilai/copilot-api/pull/18) — kaovilai/copilot-api
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
-## PRs Reviewed (84)
+## PRs Reviewed (85)
 
-**velero-io** (24)
+**velero-io** (25)
+- [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
 - [#10937 docs: fix restore resource modifier examples](https://github.com/velero-io/velero/pull/10937) — velero-io/velero
 - [#11029 Fix panic in backup describe -o json for a backup without expiration](https://github.com/velero-io/velero/pull/11029) — velero-io/velero
 - [#10857 Store resourceTimeout in the backup finalizer reconciler](https://github.com/velero-io/velero/pull/10857) — velero-io/velero
