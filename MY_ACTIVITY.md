@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-28 — 2026-12-27
-> **Generated:** 2026-12-27 12:14:41 UTC
+> **Generated:** 2026-12-27 18:11:56 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,9 @@
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
 ## PRs Reviewed (85)
 
-**velero-io** (25)
+**velero-io** (26)
+- [#10971 fix(controller): use reconcile context when building DU/DD expose params](https://github.com/velero-io/velero/pull/10971) — velero-io/velero
+- [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
 - [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
 - [#10937 docs: fix restore resource modifier examples](https://github.com/velero-io/velero/pull/10937) — velero-io/velero
 - [#11029 Fix panic in backup describe -o json for a backup without expiration](https://github.com/velero-io/velero/pull/11029) — velero-io/velero
@@ -258,9 +260,8 @@
 - [#10859 e2e: make the backup deletion helper verify what it claims](https://github.com/velero-io/velero/pull/10859) — velero-io/velero
 - [#10977 build(deps): bump the github-actions group with 3 updates](https://github.com/velero-io/velero/pull/10977) — velero-io/velero
 - [#10975 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.208 to 0.2.210](https://github.com/velero-io/velero/pull/10975) — velero-io/velero
-- [#296 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-gcp/pull/296) — velero-io/velero-plugin-for-gcp
 
-**openshift** (30)
+**openshift** (29)
 - [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
 - [#527 fix(deps): Fix CVE-2026-85280](https://github.com/openshift/openshift-velero-plugin/pull/527) — openshift/openshift-velero-plugin
 - [#148 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — openshift/velero-plugin-for-legacy-aws
@@ -290,7 +291,6 @@
 - [#618 Merge https://github.com/velero-io/velero/tree/v1.16.2 (a608082) into oadp-1.5](https://github.com/openshift/velero/pull/618) — openshift/velero
 - [#513 Bump github.com/klauspost/compress from 1.20.1 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
 - [#511 Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/openshift/openshift-velero-plugin/pull/511) — openshift/openshift-velero-plugin
-- [#139 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139) — openshift/velero-plugin-for-legacy-aws
 
 **migtools** (30)
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
@@ -381,10 +381,10 @@
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
 **Other** (51)
+- [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#76291 x/tools/gopls: mcp: file watcher try to watch for all roots](https://github.com/golang/go/issues/76291) — golang/go
 - [#1013 Support mDNS for name and service resolution](https://github.com/tailscale/tailscale/issues/1013) — tailscale/tailscale
 - [#18950 VEP #25: CBT: VirtualMachineBackup status freezes indefinitely while target PVC attach is pending](https://github.com/kubevirt/kubevirt/issues/18950) — kubevirt/kubevirt
-- [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#18724 VirtualMachineBackup finalizer is never removed when its VirtualMachineBackupTracker no longer exists, blocking namespace deletion forever](https://github.com/kubevirt/kubevirt/issues/18724) — kubevirt/kubevirt
 - [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#18963 VEP #25: Infer backup target StorageClass from source VM volumes](https://github.com/kubevirt/kubevirt/issues/18963) — kubevirt/kubevirt

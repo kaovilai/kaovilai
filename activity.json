@@ -3,7 +3,7 @@
     "start": "2026-09-28",
     "end": "2026-12-27"
   },
-  "generatedAt": "2026-12-27T12:14:41Z",
+  "generatedAt": "2026-12-27T18:11:56Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,6 +1817,24 @@
   ],
   "prsReviewed": [
     {
+      "number": 10971,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "fix(controller): use reconcile context when building DU/DD expose params",
+      "url": "https://github.com/velero-io/velero/pull/10971",
+      "date": "2026-12-27T16:47:34Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11030,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Show the scoped resource filters in backup describe -o json",
+      "url": "https://github.com/velero-io/velero/pull/11030",
+      "date": "2026-12-27T16:38:39Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 11032,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -2562,27 +2580,18 @@
       "url": "https://github.com/velero-io/velero/pull/10975",
       "date": "2026-12-14T05:18:53Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 139,
-      "repo": "openshift/velero-plugin-for-legacy-aws",
-      "org": "openshift",
-      "title": "Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.5 (404c15a) into oadp-1.5",
-      "url": "https://github.com/openshift/velero-plugin-for-legacy-aws/pull/139",
-      "date": "2026-12-14T05:16:19Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 296,
-      "repo": "velero-io/velero-plugin-for-gcp",
-      "org": "velero-io",
-      "title": "Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1",
-      "url": "https://github.com/velero-io/velero-plugin-for-gcp/pull/296",
-      "date": "2026-12-14T03:05:39Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
+    {
+      "number": 39,
+      "repo": "redhat-best-practices-for-k8s/telco-bot",
+      "org": "redhat-best-practices-for-k8s",
+      "title": "Tracking Out of Date Golang Versions",
+      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
+      "date": "2026-12-27T12:46:21Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 10092,
       "repo": "velero-io/velero",
@@ -2618,15 +2627,6 @@
       "url": "https://github.com/kubevirt/kubevirt/issues/18950",
       "date": "2026-12-25T13:12:33Z",
       "workstream": "KubeVirt Data Mover"
-    },
-    {
-      "number": 39,
-      "repo": "redhat-best-practices-for-k8s/telco-bot",
-      "org": "redhat-best-practices-for-k8s",
-      "title": "Tracking Out of Date Golang Versions",
-      "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
-      "date": "2026-12-25T13:08:39Z",
-      "workstream": "Uncategorized"
     },
     {
       "number": 18724,
