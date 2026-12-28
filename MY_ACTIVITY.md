@@ -1,7 +1,7 @@
 # Activity Log
 
-> **Period:** 2026-09-28 — 2026-12-27
-> **Generated:** 2026-12-27 18:11:56 UTC
+> **Period:** 2026-09-29 — 2026-12-28
+> **Generated:** 2026-12-28 00:28:03 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,6 +234,7 @@
 ## PRs Reviewed (85)
 
 **velero-io** (26)
+- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#10971 fix(controller): use reconcile context when building DU/DD expose params](https://github.com/velero-io/velero/pull/10971) — velero-io/velero
 - [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
 - [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
@@ -243,7 +244,6 @@
 - [#10947 Fix downloads for long backup and restore names](https://github.com/velero-io/velero/pull/10947) — velero-io/velero
 - [#10922 Fix docs links to the design folder and SecretKeySelector](https://github.com/velero-io/velero/pull/10922) — velero-io/velero
 - [#10921 Fix dead links in the 1.1 and 1.5 posts](https://github.com/velero-io/velero/pull/10921) — velero-io/velero
-- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#11028 Fix informer cache test broken by the new watch check](https://github.com/velero-io/velero/pull/11028) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10926 Copy the informer cache object before restore changes it](https://github.com/velero-io/velero/pull/10926) — velero-io/velero
