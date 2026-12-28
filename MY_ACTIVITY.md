@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-29 — 2026-12-28
-> **Generated:** 2026-12-28 15:08:32 UTC
+> **Generated:** 2026-12-28 16:09:21 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -383,8 +383,8 @@
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
 **Other** (49)
-- [#1309 Custom indent for lists](https://github.com/mikefarah/yq/issues/1309) — mikefarah/yq
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
+- [#1309 Custom indent for lists](https://github.com/mikefarah/yq/issues/1309) — mikefarah/yq
 - [#76291 x/tools/gopls: mcp: file watcher try to watch for all roots](https://github.com/golang/go/issues/76291) — golang/go
 - [#1013 Support mDNS for name and service resolution](https://github.com/tailscale/tailscale/issues/1013) — tailscale/tailscale
 - [#18950 VEP #25: CBT: VirtualMachineBackup status freezes indefinitely while target PVC attach is pending](https://github.com/kubevirt/kubevirt/issues/18950) — kubevirt/kubevirt
