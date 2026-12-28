@@ -3,13 +3,13 @@
     "start": "2026-09-29",
     "end": "2026-12-28"
   },
-  "generatedAt": "2026-12-28T06:24:37Z",
+  "generatedAt": "2026-12-28T12:12:20Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 85,
     "issuesCommented": 100,
-    "issuesClosed": 96
+    "issuesClosed": 97
   },
   "prsMerged": [
     {
@@ -1817,6 +1817,51 @@
   ],
   "prsReviewed": [
     {
+      "number": 11030,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Show the scoped resource filters in backup describe -o json",
+      "url": "https://github.com/velero-io/velero/pull/11030",
+      "date": "2026-12-28T10:20:51Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11029,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Fix panic in backup describe -o json for a backup without expiration",
+      "url": "https://github.com/velero-io/velero/pull/11029",
+      "date": "2026-12-28T10:18:20Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10677,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Modern backup format design",
+      "url": "https://github.com/velero-io/velero/pull/10677",
+      "date": "2026-12-28T09:04:52Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11043,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "fix(kube): close pod log stream in CollectPodLogs",
+      "url": "https://github.com/velero-io/velero/pull/11043",
+      "date": "2026-12-28T08:49:41Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10971,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "fix(controller): use reconcile context when building DU/DD expose params",
+      "url": "https://github.com/velero-io/velero/pull/10971",
+      "date": "2026-12-28T07:32:37Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10921,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -1844,15 +1889,6 @@
       "workstream": "Velero"
     },
     {
-      "number": 11043,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "fix(kube): close pod log stream in CollectPodLogs",
-      "url": "https://github.com/velero-io/velero/pull/11043",
-      "date": "2026-12-28T00:44:49Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 11037,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -1871,24 +1907,6 @@
       "workstream": "Velero"
     },
     {
-      "number": 10971,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "fix(controller): use reconcile context when building DU/DD expose params",
-      "url": "https://github.com/velero-io/velero/pull/10971",
-      "date": "2026-12-27T16:47:34Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 11030,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Show the scoped resource filters in backup describe -o json",
-      "url": "https://github.com/velero-io/velero/pull/11030",
-      "date": "2026-12-27T16:38:39Z",
-      "workstream": "Velero"
-    },
-    {
       "number": 11032,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -1904,15 +1922,6 @@
       "title": "docs: fix restore resource modifier examples",
       "url": "https://github.com/velero-io/velero/pull/10937",
       "date": "2026-12-25T17:57:28Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 11029,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Fix panic in backup describe -o json for a backup without expiration",
-      "url": "https://github.com/velero-io/velero/pull/11029",
-      "date": "2026-12-25T17:52:12Z",
       "workstream": "Velero"
     },
     {
@@ -1958,15 +1967,6 @@
       "title": "Fix informer cache test broken by the new watch check",
       "url": "https://github.com/velero-io/velero/pull/11028",
       "date": "2026-12-24T06:06:30Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10677,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Modern backup format design",
-      "url": "https://github.com/velero-io/velero/pull/10677",
-      "date": "2026-12-24T05:48:50Z",
       "workstream": "Velero"
     },
     {
@@ -2583,6 +2583,15 @@
     }
   ],
   "issuesCommented": [
+    {
+      "number": 1309,
+      "repo": "mikefarah/yq",
+      "org": "mikefarah",
+      "title": "Custom indent for lists",
+      "url": "https://github.com/mikefarah/yq/issues/1309",
+      "date": "2026-12-28T10:42:51Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 10092,
       "repo": "velero-io/velero",
@@ -3473,18 +3482,18 @@
       "url": "https://github.com/pingdotgg/t3code/issues/17422",
       "date": "2026-11-06T00:49:35Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 27,
-      "repo": "konveyor/builder",
-      "org": "konveyor",
-      "title": "Install Keepalive to keep cronjobs active",
-      "url": "https://github.com/konveyor/builder/issues/27",
-      "date": "2026-11-05T18:13:11Z",
-      "workstream": "Uncategorized"
     }
   ],
   "issuesClosed": [
+    {
+      "number": 1309,
+      "repo": "mikefarah/yq",
+      "org": "mikefarah",
+      "title": "Custom indent for lists",
+      "url": "https://github.com/mikefarah/yq/issues/1309",
+      "date": "2026-12-28T10:42:51Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 17506,
       "repo": "pingdotgg/t3code",
