@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:00:47Z",
+  "updatedAt": "2026-12-28T00:14:54Z",
   "prs": [
     {
       "number": 5,
@@ -8954,15 +8954,15 @@
       "labels": [
         "ok-to-test"
       ],
-      "updatedAt": "2026-12-27T15:44:27Z",
+      "updatedAt": "2026-12-27T18:44:58Z",
       "workstream": "Velero",
       "ciChecks": [
         {
-          "name": "ci/prow/e2e-test-aws",
-          "conclusion": "PENDING"
+          "name": "CodeRabbit",
+          "conclusion": "SUCCESS"
         },
         {
-          "name": "CodeRabbit",
+          "name": "ci/prow/e2e-test-aws",
           "conclusion": "SUCCESS"
         },
         {
@@ -13513,35 +13513,6 @@
       ]
     },
     {
-      "number": 6479,
-      "repo": "kubernetes/enhancements",
-      "org": "kubernetes",
-      "title": "KEP-3314: document requireBaseSnapshotForDelta on SnapshotMetadataService",
-      "url": "https://github.com/kubernetes/enhancements/pull/6479",
-      "targetBranch": "master",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [
-        "sig/storage",
-        "cncf-cla: yes",
-        "size/M",
-        "needs-ok-to-test",
-        "kind/kep"
-      ],
-      "updatedAt": "2026-10-29T00:08:40Z",
-      "workstream": "Kubernetes",
-      "ciChecks": [
-        {
-          "name": "EasyCLA",
-          "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
       "number": 18725,
       "repo": "kubevirt/kubevirt",
       "org": "kubevirt",
@@ -14759,6 +14730,35 @@
       "ciChecks": []
     },
     {
+      "number": 6479,
+      "repo": "kubernetes/enhancements",
+      "org": "kubernetes",
+      "title": "KEP-3314: document requireBaseSnapshotForDelta on SnapshotMetadataService",
+      "url": "https://github.com/kubernetes/enhancements/pull/6479",
+      "targetBranch": "master",
+      "status": "stale",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [
+        "sig/storage",
+        "cncf-cla: yes",
+        "size/M",
+        "needs-ok-to-test",
+        "kind/kep"
+      ],
+      "updatedAt": "2026-10-29T00:08:40Z",
+      "workstream": "Kubernetes",
+      "ciChecks": [
+        {
+          "name": "EasyCLA",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
       "number": 2,
       "repo": "mowhammadrezaa/SmartFormFiller",
       "org": "mowhammadrezaa",
@@ -15264,7 +15264,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-27T18:00:47Z",
+    "updatedAt": "2026-12-28T00:14:54Z",
     "needsReview": [
       {
         "number": 68,
@@ -15443,36 +15443,6 @@
         "updatedAt": "2026-04-08T15:23:08Z"
       },
       {
-        "number": 79327,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "OADP: migrate CI to FBC catalog image (no operator-sdk) + TechPreview",
-        "url": "https://github.com/openshift/release/pull/79327",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "mpryc",
-          "mrnold"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 200,
-        "updatedAt": "2026-06-09T20:45:40Z"
-      },
-      {
         "number": 216,
         "repo": "migtools/oadp-cli",
         "org": "migtools",
@@ -15636,37 +15606,6 @@
         "updatedAt": "2026-08-12T04:09:10Z"
       },
       {
-        "number": 80150,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
-        "url": "https://github.com/openshift/release/pull/80150",
-        "targetBranch": "main",
-        "author": "Prucek",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved",
-          "rehearsals-ack"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "pruan-rht",
-          "smg247"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 137,
-        "updatedAt": "2026-08-11T20:28:19Z"
-      },
-      {
         "number": 7941,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -15757,7 +15696,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 121,
+        "waitingDays": 122,
         "updatedAt": "2026-08-27T18:24:55Z"
       },
       {
@@ -15787,7 +15726,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 121,
+        "waitingDays": 122,
         "updatedAt": "2026-08-27T18:24:07Z"
       },
       {
@@ -15816,7 +15755,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 117,
+        "waitingDays": 118,
         "updatedAt": "2026-08-31T20:24:39Z"
       },
       {
@@ -15845,7 +15784,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 107,
+        "waitingDays": 108,
         "updatedAt": "2026-09-10T20:07:54Z"
       },
       {
@@ -15914,37 +15853,6 @@
         "updatedAt": "2026-09-22T17:31:15Z"
       },
       {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 88,
-        "updatedAt": "2026-09-30T15:17:14Z"
-      },
-      {
         "number": 10010,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -15974,8 +15882,39 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 88,
+        "waitingDays": 89,
         "updatedAt": "2026-09-29T18:16:07Z"
+      },
+      {
+        "number": 123138,
+        "repo": "NousResearch/hermes-agent",
+        "org": "NousResearch",
+        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "type/bug",
+          "comp/cli",
+          "comp/tools",
+          "P2",
+          "sweeper:risk-message-delivery",
+          "area/profiles"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 88,
+        "updatedAt": "2026-09-30T15:17:14Z"
       },
       {
         "number": 10699,
@@ -16037,7 +15976,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 59,
+        "waitingDays": 60,
         "updatedAt": "2026-10-29T00:08:40Z"
       },
       {
@@ -16067,7 +16006,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 51,
+        "waitingDays": 52,
         "updatedAt": "2026-11-05T21:23:40Z"
       },
       {
@@ -16776,6 +16715,35 @@
         "updatedAt": "2026-11-25T14:39:45Z"
       },
       {
+        "number": 193,
+        "repo": "openshift/velero-plugin-for-aws",
+        "org": "openshift",
+        "title": "Bump konflux.Dockerfile Go builder to 1.27",
+        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "redhat-chai-bot"
+        ],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 27,
+        "updatedAt": "2026-11-30T20:16:25Z"
+      },
+      {
         "number": 2379,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -16804,35 +16772,6 @@
         "reason": "awaitingReview",
         "waitingDays": 26,
         "updatedAt": "2026-12-01T01:31:51Z"
-      },
-      {
-        "number": 193,
-        "repo": "openshift/velero-plugin-for-aws",
-        "org": "openshift",
-        "title": "Bump konflux.Dockerfile Go builder to 1.27",
-        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "redhat-chai-bot"
-        ],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 26,
-        "updatedAt": "2026-11-30T20:16:25Z"
       },
       {
         "number": 10918,
@@ -16888,7 +16827,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-12-04T23:18:28Z"
       },
       {
@@ -17089,7 +17028,7 @@
           "lgtm",
           "area/branchprotector"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17129,8 +17068,38 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-12-11T20:03:15Z"
+      },
+      {
+        "number": 2577,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "OADP-9189: Support hostAliases in DPA podConfig",
+        "url": "https://github.com/openshift/oadp-operator/pull/2577",
+        "targetBranch": "oadp-dev",
+        "author": "shubham-pampattiwar",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "jira/valid-reference"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 11,
+        "updatedAt": "2026-12-16T22:19:52Z"
       },
       {
         "number": 468,
@@ -17162,36 +17131,6 @@
         "updatedAt": "2026-12-17T14:10:10Z"
       },
       {
-        "number": 2577,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "OADP-9189: Support hostAliases in DPA podConfig",
-        "url": "https://github.com/openshift/oadp-operator/pull/2577",
-        "targetBranch": "oadp-dev",
-        "author": "shubham-pampattiwar",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved",
-          "jira/valid-reference"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 10,
-        "updatedAt": "2026-12-16T22:19:52Z"
-      },
-      {
         "number": 2580,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17217,7 +17156,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 8,
+        "waitingDays": 9,
         "updatedAt": "2026-12-18T18:14:18Z"
       },
       {
@@ -17246,7 +17185,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-12-21T19:26:00Z"
       },
       {
@@ -17362,7 +17301,7 @@
         "group": "needsReview",
         "reason": "awaitingReview",
         "waitingDays": 0,
-        "updatedAt": "2026-12-27T15:44:27Z"
+        "updatedAt": "2026-12-27T18:44:58Z"
       }
     ],
     "approvedWaitingToLand": [
@@ -17510,7 +17449,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 124,
+        "waitingDays": 125,
         "updatedAt": "2026-08-24T20:54:41Z"
       },
       {
@@ -17536,7 +17475,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 124,
+        "waitingDays": 125,
         "updatedAt": "2026-08-24T20:54:27Z"
       },
       {
@@ -17562,7 +17501,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 124,
+        "waitingDays": 125,
         "updatedAt": "2026-08-24T20:54:48Z"
       },
       {
@@ -17588,7 +17527,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 124,
+        "waitingDays": 125,
         "updatedAt": "2026-08-24T20:55:14Z"
       },
       {
@@ -18105,7 +18044,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 24,
+        "waitingDays": 25,
         "updatedAt": "2026-12-02T18:12:03Z"
       },
       {
@@ -18300,7 +18239,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 10,
+        "waitingDays": 11,
         "updatedAt": "2026-12-16T21:33:17Z"
       },
       {
@@ -18329,7 +18268,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 7,
+        "waitingDays": 8,
         "updatedAt": "2026-12-19T21:33:14Z"
       },
       {
