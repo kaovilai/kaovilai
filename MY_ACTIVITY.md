@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-29 — 2026-12-28
-> **Generated:** 2026-12-28 16:09:21 UTC
+> **Generated:** 2026-12-28 17:07:20 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,6 +234,7 @@
 ## PRs Reviewed (85)
 
 **velero-io** (27)
+- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
 - [#11029 Fix panic in backup describe -o json for a backup without expiration](https://github.com/velero-io/velero/pull/11029) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
@@ -243,7 +244,6 @@
 - [#11035 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.219 to 0.2.222](https://github.com/velero-io/velero/pull/11035) — velero-io/velero
 - [#11036 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.176 to 0.0.180](https://github.com/velero-io/velero/pull/11036) — velero-io/velero
 - [#11037 build(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0 in the github-actions group](https://github.com/velero-io/velero/pull/11037) — velero-io/velero
-- [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
 - [#10937 docs: fix restore resource modifier examples](https://github.com/velero-io/velero/pull/10937) — velero-io/velero
 - [#10857 Store resourceTimeout in the backup finalizer reconciler](https://github.com/velero-io/velero/pull/10857) — velero-io/velero
