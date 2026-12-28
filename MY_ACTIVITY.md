@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-29 — 2026-12-28
-> **Generated:** 2026-12-28 00:28:03 UTC
+> **Generated:** 2026-12-28 06:24:37 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -233,7 +233,12 @@
 - [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
 ## PRs Reviewed (85)
 
-**velero-io** (26)
+**velero-io** (27)
+- [#10921 Fix dead links in the 1.1 and 1.5 posts](https://github.com/velero-io/velero/pull/10921) — velero-io/velero
+- [#11035 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.219 to 0.2.222](https://github.com/velero-io/velero/pull/11035) — velero-io/velero
+- [#11036 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.176 to 0.0.180](https://github.com/velero-io/velero/pull/11036) — velero-io/velero
+- [#11043 fix(kube): close pod log stream in CollectPodLogs](https://github.com/velero-io/velero/pull/11043) — velero-io/velero
+- [#11037 build(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0 in the github-actions group](https://github.com/velero-io/velero/pull/11037) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#10971 fix(controller): use reconcile context when building DU/DD expose params](https://github.com/velero-io/velero/pull/10971) — velero-io/velero
 - [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
@@ -243,7 +248,6 @@
 - [#10857 Store resourceTimeout in the backup finalizer reconciler](https://github.com/velero-io/velero/pull/10857) — velero-io/velero
 - [#10947 Fix downloads for long backup and restore names](https://github.com/velero-io/velero/pull/10947) — velero-io/velero
 - [#10922 Fix docs links to the design folder and SecretKeySelector](https://github.com/velero-io/velero/pull/10922) — velero-io/velero
-- [#10921 Fix dead links in the 1.1 and 1.5 posts](https://github.com/velero-io/velero/pull/10921) — velero-io/velero
 - [#11028 Fix informer cache test broken by the new watch check](https://github.com/velero-io/velero/pull/11028) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#10926 Copy the informer cache object before restore changes it](https://github.com/velero-io/velero/pull/10926) — velero-io/velero
@@ -257,9 +261,6 @@
 - [#10992 Fix NewBackupDeletionReconciler call in backup deletion test](https://github.com/velero-io/velero/pull/10992) — velero-io/velero
 - [#346 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346) — velero-io/velero-plugin-for-microsoft-azure
 - [#10667 Issue #10648: Retry transient errors when starting a backup or restore](https://github.com/velero-io/velero/pull/10667) — velero-io/velero
-- [#10859 e2e: make the backup deletion helper verify what it claims](https://github.com/velero-io/velero/pull/10859) — velero-io/velero
-- [#10977 build(deps): bump the github-actions group with 3 updates](https://github.com/velero-io/velero/pull/10977) — velero-io/velero
-- [#10975 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.208 to 0.2.210](https://github.com/velero-io/velero/pull/10975) — velero-io/velero
 
 **openshift** (29)
 - [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
@@ -292,7 +293,7 @@
 - [#513 Bump github.com/klauspost/compress from 1.20.1 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
 - [#511 Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/openshift/openshift-velero-plugin/pull/511) — openshift/openshift-velero-plugin
 
-**migtools** (30)
+**migtools** (29)
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
 - [#409 [oadp-1.5] Validate NonAdminBackupStorageLocation credentials before syncing](https://github.com/migtools/oadp-non-admin/pull/409) — migtools/oadp-non-admin
 - [#125 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/kubevirt-velero-plugin/pull/125) — migtools/kubevirt-velero-plugin
@@ -322,17 +323,18 @@
 - [#294 Migrate to the velero-io module path](https://github.com/migtools/oadp-cli/pull/294) — migtools/oadp-cli
 - [#266 OADP-9072 Updated the go version to 1.27](https://github.com/migtools/kubevirt-datamover-controller/pull/266) — migtools/kubevirt-datamover-controller
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
-- [#62 OADP-9072 Updated the go.mod version to 1.27 for filebrowser](https://github.com/migtools/filebrowser/pull/62) — migtools/filebrowser
 ## Issues/PRs Commented On (100)
 
-**velero-io** (44)
+**velero-io** (46)
 - [#10092 Deprecate the block volume backup/restore functionality through Kopia file system uploader](https://github.com/velero-io/velero/issues/10092) — velero-io/velero
+- [#10266 docs: how to run CSI e2e specs against a local Kind cluster](https://github.com/velero-io/velero/issues/10266) — velero-io/velero
+- [#10675 E2E: Kibishii cases reachable on kind with CSI but never run there](https://github.com/velero-io/velero/issues/10675) — velero-io/velero
+- [#10681 trivy finds vulnerabilities in 1.18.4 docker velero image](https://github.com/velero-io/velero/issues/10681) — velero-io/velero
 - [#10026 Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)](https://github.com/velero-io/velero/issues/10026) — velero-io/velero
 - [#9260 Add CRD version compatibility validation during server startup](https://github.com/velero-io/velero/issues/9260) — velero-io/velero
 - [#10646 Consider enrolling Velero in Anthropic OSS Scanner](https://github.com/velero-io/velero/issues/10646) — velero-io/velero
 - [#8686 Avoid overwriting during backup to support object lock enabled buckets](https://github.com/velero-io/velero/issues/8686) — velero-io/velero
 - [#10483 [CSI][Async Backup] Progress() treats retryable VolumeSnapshotContent errors as terminal, failing backups the snapshot controller was about to retry](https://github.com/velero-io/velero/issues/10483) — velero-io/velero
-- [#10266 docs: how to run CSI e2e specs against a local Kind cluster](https://github.com/velero-io/velero/issues/10266) — velero-io/velero
 - [#10299 Backup with --snapshot-move-data completes with zero DataUploads when EnableCSI is off — no upfront validation, and the warning/skip-reason don't name the flag](https://github.com/velero-io/velero/issues/10299) — velero-io/velero
 - [#8173 Upgrading to any version beyond 1.12 we are getting error of expired token for backing up data using datamover after 1 hr with IRSA](https://github.com/velero-io/velero/issues/8173) — velero-io/velero
 - [#8668 Download Links for S3 Bucket content are broken when using SSE-C encryption](https://github.com/velero-io/velero/issues/8668) — velero-io/velero
@@ -380,7 +382,7 @@
 **migtools** (1)
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
-**Other** (51)
+**Other** (49)
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#76291 x/tools/gopls: mcp: file watcher try to watch for all roots](https://github.com/golang/go/issues/76291) — golang/go
 - [#1013 Support mDNS for name and service resolution](https://github.com/tailscale/tailscale/issues/1013) — tailscale/tailscale
@@ -430,8 +432,6 @@
 - [#44 feat: one tailscaled per internet connection, so each bonded path gets Tailscale NAT traversal (servers behind CGNAT)](https://github.com/kaovilai/tailbond/issues/44) — kaovilai/tailbond
 - [#17422 [Bug]: Mobile composer stops saving typed text, so the send button stays disabled until the app restarts](https://github.com/pingdotgg/t3code/issues/17422) — pingdotgg/t3code
 - [#27 Install Keepalive to keep cronjobs active](https://github.com/konveyor/builder/issues/27) — konveyor/builder
-- [#32 Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml](https://github.com/konveyor/builder/issues/32) — konveyor/builder
-- [#19512 [Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen](https://github.com/pingdotgg/t3code/issues/19512) — pingdotgg/t3code
 ## Issues Closed (96)
 
 **velero-io** (21)

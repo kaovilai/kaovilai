@@ -3,7 +3,7 @@
     "start": "2026-09-29",
     "end": "2026-12-28"
   },
-  "generatedAt": "2026-12-28T00:28:03Z",
+  "generatedAt": "2026-12-28T06:24:37Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
@@ -1817,12 +1817,57 @@
   ],
   "prsReviewed": [
     {
+      "number": 10921,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Fix dead links in the 1.1 and 1.5 posts",
+      "url": "https://github.com/velero-io/velero/pull/10921",
+      "date": "2026-12-28T05:53:47Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11035,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.219 to 0.2.222",
+      "url": "https://github.com/velero-io/velero/pull/11035",
+      "date": "2026-12-28T02:39:30Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11036,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "[release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.176 to 0.0.180",
+      "url": "https://github.com/velero-io/velero/pull/11036",
+      "date": "2026-12-28T02:38:37Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11043,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "fix(kube): close pod log stream in CollectPodLogs",
+      "url": "https://github.com/velero-io/velero/pull/11043",
+      "date": "2026-12-28T00:44:49Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11037,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "build(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0 in the github-actions group",
+      "url": "https://github.com/velero-io/velero/pull/11037",
+      "date": "2026-12-28T00:42:10Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10796,
       "repo": "velero-io/velero",
       "org": "velero-io",
       "title": "Add a velero_backup_active metric",
       "url": "https://github.com/velero-io/velero/pull/10796",
-      "date": "2026-12-27T20:00:06Z",
+      "date": "2026-12-28T00:33:11Z",
       "workstream": "Velero"
     },
     {
@@ -1895,15 +1940,6 @@
       "title": "Fix docs links to the design folder and SecretKeySelector",
       "url": "https://github.com/velero-io/velero/pull/10922",
       "date": "2026-12-25T17:21:52Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10921,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Fix dead links in the 1.1 and 1.5 posts",
-      "url": "https://github.com/velero-io/velero/pull/10921",
-      "date": "2026-12-25T17:20:54Z",
       "workstream": "Velero"
     },
     {
@@ -2544,45 +2580,45 @@
       "url": "https://github.com/velero-io/velero/pull/10667",
       "date": "2026-12-14T14:50:05Z",
       "workstream": "Velero"
-    },
-    {
-      "number": 62,
-      "repo": "migtools/filebrowser",
-      "org": "migtools",
-      "title": "OADP-9072 Updated the go.mod version to 1.27 for filebrowser",
-      "url": "https://github.com/migtools/filebrowser/pull/62",
-      "date": "2026-12-14T14:44:13Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 10859,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "e2e: make the backup deletion helper verify what it claims",
-      "url": "https://github.com/velero-io/velero/pull/10859",
-      "date": "2026-12-14T05:29:59Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10977,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "build(deps): bump the github-actions group with 3 updates",
-      "url": "https://github.com/velero-io/velero/pull/10977",
-      "date": "2026-12-14T05:19:35Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10975,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.208 to 0.2.210",
-      "url": "https://github.com/velero-io/velero/pull/10975",
-      "date": "2026-12-14T05:18:53Z",
-      "workstream": "Velero"
     }
   ],
   "issuesCommented": [
+    {
+      "number": 10092,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Deprecate the block volume backup/restore functionality through Kopia file system uploader",
+      "url": "https://github.com/velero-io/velero/issues/10092",
+      "date": "2026-12-28T03:19:02Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10266,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "docs: how to run CSI e2e specs against a local Kind cluster",
+      "url": "https://github.com/velero-io/velero/issues/10266",
+      "date": "2026-12-28T01:35:46Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10675,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "E2E: Kibishii cases reachable on kind with CSI but never run there",
+      "url": "https://github.com/velero-io/velero/issues/10675",
+      "date": "2026-12-28T01:35:40Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 10681,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "trivy finds vulnerabilities in 1.18.4 docker velero image",
+      "url": "https://github.com/velero-io/velero/issues/10681",
+      "date": "2026-12-28T00:50:31Z",
+      "workstream": "Velero"
+    },
     {
       "number": 39,
       "repo": "redhat-best-practices-for-k8s/telco-bot",
@@ -2591,15 +2627,6 @@
       "url": "https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39",
       "date": "2026-12-27T12:46:21Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 10092,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Deprecate the block volume backup/restore functionality through Kopia file system uploader",
-      "url": "https://github.com/velero-io/velero/issues/10092",
-      "date": "2026-12-27T01:35:41Z",
-      "workstream": "Velero"
     },
     {
       "number": 76291,
@@ -2725,15 +2752,6 @@
       "title": "[CSI][Async Backup] Progress() treats retryable VolumeSnapshotContent errors as terminal, failing backups the snapshot controller was about to retry",
       "url": "https://github.com/velero-io/velero/issues/10483",
       "date": "2026-12-14T23:47:06Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10266,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "docs: how to run CSI e2e specs against a local Kind cluster",
-      "url": "https://github.com/velero-io/velero/issues/10266",
-      "date": "2026-12-13T01:39:55Z",
       "workstream": "Velero"
     },
     {
@@ -3463,24 +3481,6 @@
       "title": "Install Keepalive to keep cronjobs active",
       "url": "https://github.com/konveyor/builder/issues/27",
       "date": "2026-11-05T18:13:11Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 32,
-      "repo": "konveyor/builder",
-      "org": "konveyor",
-      "title": "Remove or update .github/workflows/ubi9_multi_arch_image_build_godev.yml",
-      "url": "https://github.com/konveyor/builder/issues/32",
-      "date": "2026-11-05T18:13:07Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 19512,
-      "repo": "pingdotgg/t3code",
-      "org": "pingdotgg",
-      "title": "[Bug]: iOS Safari keyboard hides the web composer and scrolls the header off-screen",
-      "url": "https://github.com/pingdotgg/t3code/issues/19512",
-      "date": "2026-11-04T15:22:00Z",
       "workstream": "Uncategorized"
     }
   ],
