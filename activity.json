@@ -3,15 +3,24 @@
     "start": "2026-09-30",
     "end": "2026-12-29"
   },
-  "generatedAt": "2026-12-29T06:17:32Z",
+  "generatedAt": "2026-12-29T12:12:11Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
-    "prsReviewed": 85,
+    "prsReviewed": 84,
     "issuesCommented": 100,
     "issuesClosed": 97
   },
   "prsMerged": [
+    {
+      "number": 11024,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Design update: base snapshot retention decided and done in the exposer",
+      "url": "https://github.com/velero-io/velero/pull/11024",
+      "date": "2026-12-29T07:07:12Z",
+      "workstream": "Velero"
+    },
     {
       "number": 446,
       "repo": "Saffsanity/sill",
@@ -902,18 +911,27 @@
       "url": "https://github.com/kaovilai/github-bot-command-palette/pull/213",
       "date": "2026-11-12T14:20:02Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 388,
-      "repo": "kaovilai/toolkit-for-fidelity",
-      "org": "kaovilai",
-      "title": "Security-review follow-ups: redact accounts in logs, CRX allowlist, escape tickers",
-      "url": "https://github.com/kaovilai/toolkit-for-fidelity/pull/388",
-      "date": "2026-11-12T14:15:50Z",
-      "workstream": "Uncategorized"
     }
   ],
   "prsOpened": [
+    {
+      "number": 11047,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Block uploader: record the snapshot handle and return the parent's details",
+      "url": "https://github.com/velero-io/velero/pull/11047",
+      "date": "2026-12-29T07:11:51Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11046,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Record the CSI snapshot handle on the DataUpload",
+      "url": "https://github.com/velero-io/velero/pull/11046",
+      "date": "2026-12-29T07:11:47Z",
+      "workstream": "Velero"
+    },
     {
       "number": 11024,
       "repo": "velero-io/velero",
@@ -1795,24 +1813,6 @@
       "url": "https://github.com/kaovilai/dotfiles/pull/647",
       "date": "2026-11-12T11:17:47Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 18,
-      "repo": "kaovilai/copilot-api",
-      "org": "kaovilai",
-      "title": "[auto-sync] Merge upstream/dev (176 commits, v2.9.22) into dev",
-      "url": "https://github.com/kaovilai/copilot-api/pull/18",
-      "date": "2026-11-12T10:46:17Z",
-      "workstream": "Uncategorized"
-    },
-    {
-      "number": 215,
-      "repo": "kaovilai/github-bot-command-palette",
-      "org": "kaovilai",
-      "title": "ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)",
-      "url": "https://github.com/kaovilai/github-bot-command-palette/pull/215",
-      "date": "2026-11-12T10:43:59Z",
-      "workstream": "Uncategorized"
     }
   ],
   "prsReviewed": [
@@ -1822,7 +1822,7 @@
       "org": "velero-io",
       "title": "fix(kube): close pod log stream in CollectPodLogs",
       "url": "https://github.com/velero-io/velero/pull/11043",
-      "date": "2026-12-29T05:31:23Z",
+      "date": "2026-12-29T06:41:44Z",
       "workstream": "Velero"
     },
     {
@@ -2570,15 +2570,6 @@
       "title": "Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0",
       "url": "https://github.com/openshift/openshift-velero-plugin/pull/511",
       "date": "2026-12-14T21:21:49Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 10667,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "Issue #10648: Retry transient errors when starting a backup or restore",
-      "url": "https://github.com/velero-io/velero/pull/10667",
-      "date": "2026-12-14T14:50:05Z",
       "workstream": "Velero"
     }
   ],

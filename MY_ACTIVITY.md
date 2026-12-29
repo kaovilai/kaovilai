@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-09-30 — 2026-12-29
-> **Generated:** 2026-12-29 06:17:32 UTC
+> **Generated:** 2026-12-29 12:12:11 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 85 |
+| PRs Reviewed | 84 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 97 |
 
@@ -15,7 +15,8 @@
 
 ## PRs Merged (100)
 
-**velero-io** (11)
+**velero-io** (12)
+- [#11024 Design update: base snapshot retention decided and done in the exposer](https://github.com/velero-io/velero/pull/11024) — velero-io/velero
 - [#11021 Add DCO sign-off guidance to Copilot instructions](https://github.com/velero-io/velero/pull/11021) — velero-io/velero
 - [#10850 Design: incremental block backups on storage that requires the base snapshot for delta](https://github.com/velero-io/velero/pull/10850) — velero-io/velero
 - [#9384 Skip restore informer cache for resources without watch support](https://github.com/velero-io/velero/pull/9384) — velero-io/velero
@@ -46,7 +47,7 @@
 - [#108 Sync OWNERS_ALIASES with main](https://github.com/migtools/kubevirt-velero-plugin/pull/108) — migtools/kubevirt-velero-plugin
 - [#397 Fix pre-existing CI failures on oadp-dev](https://github.com/migtools/oadp-non-admin/pull/397) — migtools/oadp-non-admin
 
-**Other** (75)
+**Other** (74)
 - [#446 iOS: Add an address to a saved Mac without pairing again](https://github.com/Saffsanity/sill/pull/446) — Saffsanity/sill
 - [#674 tide: skip unmergeable PRs instead of retrying indefinitely](https://github.com/kubernetes-sigs/prow/pull/674) — kubernetes-sigs/prow
 - [#672 499 for client disconnects; claude-tier alias defaults](https://github.com/kaovilai/dotfiles/pull/672) — kaovilai/dotfiles
@@ -121,10 +122,11 @@
 - [#648 feat(zsh): add t3-triage function for the t3 triage claude shim](https://github.com/kaovilai/dotfiles/pull/648) — kaovilai/dotfiles
 - [#649 ci: raise hosted-only-review max-turns 50 -> 300](https://github.com/kaovilai/dotfiles/pull/649) — kaovilai/dotfiles
 - [#213 fix(picker): rehearse dropdown double-window race + collapsible sections w/ dynamic plugin relevance](https://github.com/kaovilai/github-bot-command-palette/pull/213) — kaovilai/github-bot-command-palette
-- [#388 Security-review follow-ups: redact accounts in logs, CRX allowlist, escape tickers](https://github.com/kaovilai/toolkit-for-fidelity/pull/388) — kaovilai/toolkit-for-fidelity
 ## PRs Opened (100)
 
-**velero-io** (12)
+**velero-io** (14)
+- [#11047 Block uploader: record the snapshot handle and return the parent's details](https://github.com/velero-io/velero/pull/11047) — velero-io/velero
+- [#11046 Record the CSI snapshot handle on the DataUpload](https://github.com/velero-io/velero/pull/11046) — velero-io/velero
 - [#11024 Design update: base snapshot retention decided and done in the exposer](https://github.com/velero-io/velero/pull/11024) — velero-io/velero
 - [#11023 Block data mover: retain the base snapshot on storage that requires it for delta](https://github.com/velero-io/velero/pull/11023) — velero-io/velero
 - [#11021 Add DCO sign-off guidance to Copilot instructions](https://github.com/velero-io/velero/pull/11021) — velero-io/velero
@@ -152,7 +154,7 @@
 - [#67 oadp-bot: auto-approve rebasebot-app PRs (oadp-1.5)](https://github.com/migtools/kopia/pull/67) — migtools/kopia
 - [#66 oadp-bot: auto-approve workflow for scoped dependency-fix bot PRs (rebases stay human-reviewed)](https://github.com/migtools/kopia/pull/66) — migtools/kopia
 
-**Other** (78)
+**Other** (76)
 - [#231 feat(ui): add a status filter to the test job picker](https://github.com/kaovilai/github-bot-command-palette/pull/231) — kaovilai/github-bot-command-palette
 - [#672 499 for client disconnects; claude-tier alias defaults](https://github.com/kaovilai/dotfiles/pull/672) — kaovilai/dotfiles
 - [#1244 Onboarding and Settings: point a provider at your own endpoint](https://github.com/walidboulanouar/freefall/pull/1244) — walidboulanouar/freefall
@@ -229,11 +231,9 @@
 - [#648 feat(zsh): add t3-triage function for the t3 triage claude shim](https://github.com/kaovilai/dotfiles/pull/648) — kaovilai/dotfiles
 - [#73 Document the base-image Python Dependabot alerts as known noise](https://github.com/konveyor/builder/pull/73) — konveyor/builder
 - [#647 feat(zsh): add multiarchwibm alias, drop dockerplatforms/colima-multiplat aliases](https://github.com/kaovilai/dotfiles/pull/647) — kaovilai/dotfiles
-- [#18 [auto-sync] Merge upstream/dev (176 commits, v2.9.22) into dev](https://github.com/kaovilai/copilot-api/pull/18) — kaovilai/copilot-api
-- [#215 ci: probe GITHUB_TOKEN workflow-file push with workflows: write (throwaway)](https://github.com/kaovilai/github-bot-command-palette/pull/215) — kaovilai/github-bot-command-palette
-## PRs Reviewed (85)
+## PRs Reviewed (84)
 
-**velero-io** (27)
+**velero-io** (26)
 - [#11043 fix(kube): close pod log stream in CollectPodLogs](https://github.com/velero-io/velero/pull/11043) — velero-io/velero
 - [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
@@ -260,7 +260,6 @@
 - [#10994 [Backport release-1.19] Fix restore resource priorities aliasing that can skip restoring resources](https://github.com/velero-io/velero/pull/10994) — velero-io/velero
 - [#10992 Fix NewBackupDeletionReconciler call in backup deletion test](https://github.com/velero-io/velero/pull/10992) — velero-io/velero
 - [#346 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346) — velero-io/velero-plugin-for-microsoft-azure
-- [#10667 Issue #10648: Retry transient errors when starting a backup or restore](https://github.com/velero-io/velero/pull/10667) — velero-io/velero
 
 **openshift** (29)
 - [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
