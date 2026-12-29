@@ -3,13 +3,13 @@
     "start": "2026-09-30",
     "end": "2026-12-29"
   },
-  "generatedAt": "2026-12-29T00:29:57Z",
+  "generatedAt": "2026-12-29T06:17:32Z",
   "metrics": {
     "prsMerged": 100,
     "prsOpened": 100,
     "prsReviewed": 85,
     "issuesCommented": 100,
-    "issuesClosed": 96
+    "issuesClosed": 97
   },
   "prsMerged": [
     {
@@ -1817,6 +1817,24 @@
   ],
   "prsReviewed": [
     {
+      "number": 11043,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "fix(kube): close pod log stream in CollectPodLogs",
+      "url": "https://github.com/velero-io/velero/pull/11043",
+      "date": "2026-12-29T05:31:23Z",
+      "workstream": "Velero"
+    },
+    {
+      "number": 11032,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "docs: explain who maintains the plugins and how they are released",
+      "url": "https://github.com/velero-io/velero/pull/11032",
+      "date": "2026-12-29T03:30:21Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 10796,
       "repo": "velero-io/velero",
       "org": "velero-io",
@@ -1850,15 +1868,6 @@
       "title": "Modern backup format design",
       "url": "https://github.com/velero-io/velero/pull/10677",
       "date": "2026-12-28T09:04:52Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 11043,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "fix(kube): close pod log stream in CollectPodLogs",
-      "url": "https://github.com/velero-io/velero/pull/11043",
-      "date": "2026-12-28T08:49:41Z",
       "workstream": "Velero"
     },
     {
@@ -1904,15 +1913,6 @@
       "title": "build(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0 in the github-actions group",
       "url": "https://github.com/velero-io/velero/pull/11037",
       "date": "2026-12-28T00:42:10Z",
-      "workstream": "Velero"
-    },
-    {
-      "number": 11032,
-      "repo": "velero-io/velero",
-      "org": "velero-io",
-      "title": "docs: explain who maintains the plugins and how they are released",
-      "url": "https://github.com/velero-io/velero/pull/11032",
-      "date": "2026-12-25T19:35:49Z",
       "workstream": "Velero"
     },
     {
@@ -2584,6 +2584,24 @@
   ],
   "issuesCommented": [
     {
+      "number": 956,
+      "repo": "SecKatie/ha-wyzeapi",
+      "org": "SecKatie",
+      "title": "[Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)",
+      "url": "https://github.com/SecKatie/ha-wyzeapi/issues/956",
+      "date": "2026-12-29T01:43:34Z",
+      "workstream": "Uncategorized"
+    },
+    {
+      "number": 10018,
+      "repo": "velero-io/velero",
+      "org": "velero-io",
+      "title": "Discussion: rely on CODEOWNERS instead of necojackarc/auto-request-review across velero-io repos",
+      "url": "https://github.com/velero-io/velero/issues/10018",
+      "date": "2026-12-29T01:43:20Z",
+      "workstream": "Velero"
+    },
+    {
       "number": 76291,
       "repo": "golang/go",
       "org": "golang",
@@ -2672,15 +2690,6 @@
       "url": "https://github.com/kubevirt/kubevirt/issues/18724",
       "date": "2026-12-25T06:55:55Z",
       "workstream": "KubeVirt Data Mover"
-    },
-    {
-      "number": 956,
-      "repo": "SecKatie/ha-wyzeapi",
-      "org": "SecKatie",
-      "title": "[Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)",
-      "url": "https://github.com/SecKatie/ha-wyzeapi/issues/956",
-      "date": "2026-12-24T01:36:14Z",
-      "workstream": "Uncategorized"
     },
     {
       "number": 10026,
@@ -3473,18 +3482,18 @@
       "url": "https://github.com/kaovilai/tailbond/issues/44",
       "date": "2026-11-06T18:02:35Z",
       "workstream": "Uncategorized"
-    },
-    {
-      "number": 17422,
-      "repo": "pingdotgg/t3code",
-      "org": "pingdotgg",
-      "title": "[Bug]: Mobile composer stops saving typed text, so the send button stays disabled until the app restarts",
-      "url": "https://github.com/pingdotgg/t3code/issues/17422",
-      "date": "2026-11-06T00:49:35Z",
-      "workstream": "Uncategorized"
     }
   ],
   "issuesClosed": [
+    {
+      "number": 956,
+      "repo": "SecKatie/ha-wyzeapi",
+      "org": "SecKatie",
+      "title": "[Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)",
+      "url": "https://github.com/SecKatie/ha-wyzeapi/issues/956",
+      "date": "2026-12-29T01:43:34Z",
+      "workstream": "Uncategorized"
+    },
     {
       "number": 1309,
       "repo": "mikefarah/yq",

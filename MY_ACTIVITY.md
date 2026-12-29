@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-09-30 — 2026-12-29
-> **Generated:** 2026-12-29 00:29:57 UTC
+> **Generated:** 2026-12-29 06:17:32 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 85 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 96 |
+| Issues Closed | 97 |
 
 ---
 
@@ -234,17 +234,17 @@
 ## PRs Reviewed (85)
 
 **velero-io** (27)
+- [#11043 fix(kube): close pod log stream in CollectPodLogs](https://github.com/velero-io/velero/pull/11043) — velero-io/velero
+- [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
 - [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
 - [#11029 Fix panic in backup describe -o json for a backup without expiration](https://github.com/velero-io/velero/pull/11029) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
-- [#11043 fix(kube): close pod log stream in CollectPodLogs](https://github.com/velero-io/velero/pull/11043) — velero-io/velero
 - [#10971 fix(controller): use reconcile context when building DU/DD expose params](https://github.com/velero-io/velero/pull/10971) — velero-io/velero
 - [#10921 Fix dead links in the 1.1 and 1.5 posts](https://github.com/velero-io/velero/pull/10921) — velero-io/velero
 - [#11035 [release-1.18]: bump paketobuildpacks/run-jammy-tiny from 0.2.219 to 0.2.222](https://github.com/velero-io/velero/pull/11035) — velero-io/velero
 - [#11036 [release-1.19]: bump paketobuildpacks/ubuntu-noble-run-tiny from 0.0.176 to 0.0.180](https://github.com/velero-io/velero/pull/11036) — velero-io/velero
 - [#11037 build(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0 in the github-actions group](https://github.com/velero-io/velero/pull/11037) — velero-io/velero
-- [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
 - [#10937 docs: fix restore resource modifier examples](https://github.com/velero-io/velero/pull/10937) — velero-io/velero
 - [#10857 Store resourceTimeout in the backup finalizer reconciler](https://github.com/velero-io/velero/pull/10857) — velero-io/velero
 - [#10947 Fix downloads for long backup and restore names](https://github.com/velero-io/velero/pull/10947) — velero-io/velero
@@ -325,7 +325,8 @@
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 ## Issues/PRs Commented On (100)
 
-**velero-io** (46)
+**velero-io** (47)
+- [#10018 Discussion: rely on CODEOWNERS instead of necojackarc/auto-request-review across velero-io repos](https://github.com/velero-io/velero/issues/10018) — velero-io/velero
 - [#10092 Deprecate the block volume backup/restore functionality through Kopia file system uploader](https://github.com/velero-io/velero/issues/10092) — velero-io/velero
 - [#10266 docs: how to run CSI e2e specs against a local Kind cluster](https://github.com/velero-io/velero/issues/10266) — velero-io/velero
 - [#10675 E2E: Kibishii cases reachable on kind with CSI but never run there](https://github.com/velero-io/velero/issues/10675) — velero-io/velero
@@ -382,14 +383,14 @@
 **migtools** (1)
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
-**Other** (49)
+**Other** (48)
+- [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#76291 x/tools/gopls: mcp: file watcher try to watch for all roots](https://github.com/golang/go/issues/76291) — golang/go
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#1309 Custom indent for lists](https://github.com/mikefarah/yq/issues/1309) — mikefarah/yq
 - [#1013 Support mDNS for name and service resolution](https://github.com/tailscale/tailscale/issues/1013) — tailscale/tailscale
 - [#18950 VEP #25: CBT: VirtualMachineBackup status freezes indefinitely while target PVC attach is pending](https://github.com/kubevirt/kubevirt/issues/18950) — kubevirt/kubevirt
 - [#18724 VirtualMachineBackup finalizer is never removed when its VirtualMachineBackupTracker no longer exists, blocking namespace deletion forever](https://github.com/kubevirt/kubevirt/issues/18724) — kubevirt/kubevirt
-- [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#18963 VEP #25: Infer backup target StorageClass from source VM volumes](https://github.com/kubevirt/kubevirt/issues/18963) — kubevirt/kubevirt
 - [#481 Support using a later patch release than what's in go.mod](https://github.com/actions/setup-go/issues/481) — actions/setup-go
 - [#438 Add regex support for branch matching in Tide status controller](https://github.com/kubernetes-sigs/prow/issues/438) — kubernetes-sigs/prow
@@ -431,8 +432,7 @@
 - [#41 Deconstruct workflows into reusable components so there are less duplicative code in .github/workflows](https://github.com/konveyor/builder/issues/41) — konveyor/builder
 - [#603 context-mode: upgrade to v2.1.4 and move off per-session spawn](https://github.com/kaovilai/dotfiles/issues/603) — kaovilai/dotfiles
 - [#44 feat: one tailscaled per internet connection, so each bonded path gets Tailscale NAT traversal (servers behind CGNAT)](https://github.com/kaovilai/tailbond/issues/44) — kaovilai/tailbond
-- [#17422 [Bug]: Mobile composer stops saving typed text, so the send button stays disabled until the app restarts](https://github.com/pingdotgg/t3code/issues/17422) — pingdotgg/t3code
-## Issues Closed (96)
+## Issues Closed (97)
 
 **velero-io** (20)
 - [#10744 Design: Block Data Mover: Support for storage requiring Base Snapshot for Delta](https://github.com/velero-io/velero/issues/10744) — velero-io/velero
@@ -467,7 +467,8 @@
 - [#258 No HostedControlPlane found: unexpected behavior during HostedControlPlane backup](https://github.com/openshift/hypershift-oadp-plugin/issues/258) — openshift/hypershift-oadp-plugin
 - [#597 Testing Operators Built With The Operator SDK and Deployed Through OLM](https://github.com/openshift/ci-docs/issues/597) — openshift/ci-docs
 
-**Other** (67)
+**Other** (68)
+- [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#1309 Custom indent for lists](https://github.com/mikefarah/yq/issues/1309) — mikefarah/yq
 - [#17506 Model picker/composer: hard to tell which provider instance is active](https://github.com/pingdotgg/t3code/issues/17506) — pingdotgg/t3code
 - [#445 Feature Request: Add an address to a saved Mac without pairing again](https://github.com/Saffsanity/sill/issues/445) — Saffsanity/sill
