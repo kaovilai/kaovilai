@@ -1,6 +1,6 @@
 # My Open Pull Requests
 
-> Last updated: 2026-12-29 06:09:16 UTC
+> Last updated: 2026-12-29 12:13:30 UTC
 
 This file is automatically updated every hour by GitHub Actions.
 
@@ -12,7 +12,8 @@ This file is automatically updated every hour by GitHub Actions.
 - [![PR #10798](https://img.shields.io/badge/PR%20%2310798-ready-green)](https://github.com/velero-io/velero/pull/10798) **velero-io/velero** → `main` - test: add Go fuzz targets for the backup archive extractor
 - [![PR #10904](https://img.shields.io/badge/PR%20%2310904-ready-green)](https://github.com/velero-io/velero/pull/10904) **velero-io/velero** → `main` - backport: hint Copilot conflict resolution on conflicted backport PRs
 - [![PR #10918](https://img.shields.io/badge/PR%20%2310918-ready-green)](https://github.com/velero-io/velero/pull/10918) **velero-io/velero** → `main` - Show data mover activities in backup and restore describe
-- [![PR #11024](https://img.shields.io/badge/PR%20%2311024-ready-green)](https://github.com/velero-io/velero/pull/11024) **velero-io/velero** → `main` - Design update: base snapshot retention decided and done in the exposer
+- [![PR #11046](https://img.shields.io/badge/PR%20%2311046-ready-green)](https://github.com/velero-io/velero/pull/11046) **velero-io/velero** → `main` - Record the CSI snapshot handle on the DataUpload
+- [![PR #11047](https://img.shields.io/badge/PR%20%2311047-ready-green)](https://github.com/velero-io/velero/pull/11047) **velero-io/velero** → `main` - Block uploader: record the snapshot handle and return the parent's details
 - [![PR #266](https://img.shields.io/badge/PR%20%23266-ready-green)](https://github.com/velero-io/velero-plugin-for-gcp/pull/266) **velero-io/velero-plugin-for-gcp** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #319](https://img.shields.io/badge/PR%20%23319-ready-green)](https://github.com/velero-io/velero-plugin-for-aws/pull/319) **velero-io/velero-plugin-for-aws** → `main` - Use velero-io/velero's shared reusable workflows instead of local copies
 - [![PR #320](https://img.shields.io/badge/PR%20%23320-ready-green)](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/320) **velero-io/velero-plugin-for-microsoft-azure** → `release-1.14` - [release-1.14] Fix volume snapshotter usage of AAD URI (backport of #256)
