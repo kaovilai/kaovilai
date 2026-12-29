@@ -1,7 +1,7 @@
 # Activity Log
 
-> **Period:** 2026-09-29 — 2026-12-28
-> **Generated:** 2026-12-28 23:08:21 UTC
+> **Period:** 2026-09-30 — 2026-12-29
+> **Generated:** 2026-12-29 00:29:57 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 85 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 97 |
+| Issues Closed | 96 |
 
 ---
 
@@ -432,9 +432,9 @@
 - [#603 context-mode: upgrade to v2.1.4 and move off per-session spawn](https://github.com/kaovilai/dotfiles/issues/603) — kaovilai/dotfiles
 - [#44 feat: one tailscaled per internet connection, so each bonded path gets Tailscale NAT traversal (servers behind CGNAT)](https://github.com/kaovilai/tailbond/issues/44) — kaovilai/tailbond
 - [#17422 [Bug]: Mobile composer stops saving typed text, so the send button stays disabled until the app restarts](https://github.com/pingdotgg/t3code/issues/17422) — pingdotgg/t3code
-## Issues Closed (97)
+## Issues Closed (96)
 
-**velero-io** (21)
+**velero-io** (20)
 - [#10744 Design: Block Data Mover: Support for storage requiring Base Snapshot for Delta](https://github.com/velero-io/velero/issues/10744) — velero-io/velero
 - [#10026 Restore logs endless watch errors for API groups without watch support (e.g. authorization.openshift.io)](https://github.com/velero-io/velero/issues/10026) — velero-io/velero
 - [#10445 Discuss: criteria for what gets backported into a patch release](https://github.com/velero-io/velero/issues/10445) — velero-io/velero
@@ -455,7 +455,6 @@
 - [#10721 Regression: backup deletion fails for good after an interrupted deletion (kopia snapshot not found after repo refresh)](https://github.com/velero-io/velero/issues/10721) — velero-io/velero
 - [#10719 Block data mover restore skips zero ranges: BLKZEROOUT ioctl number is wrong](https://github.com/velero-io/velero/issues/10719) — velero-io/velero
 - [#10653 Improve CI reliability by reusing Go module caches across test jobs](https://github.com/velero-io/velero/issues/10653) — velero-io/velero
-- [#10076 Dependabot auto approve action](https://github.com/velero-io/velero/issues/10076) — velero-io/velero
 
 **openshift** (9)
 - [#445 Add backup/restore support for Shipwright Build resources (S2I successor)](https://github.com/openshift/openshift-velero-plugin/issues/445) — openshift/openshift-velero-plugin
