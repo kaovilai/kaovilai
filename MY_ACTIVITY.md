@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-10-01 — 2026-12-30
-> **Generated:** 2026-12-30 13:08:09 UTC
+> **Generated:** 2026-12-30 14:09:11 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -373,7 +373,9 @@
 - [#8279 backupRepository can become stale if velero deployment is not running to observe bsl update/create](https://github.com/velero-io/velero/issues/8279) — velero-io/velero
 - [#3218 S3 client-side encryption support](https://github.com/velero-io/velero/issues/3218) — velero-io/velero
 
-**openshift** (4)
+**openshift** (6)
+- [#2472 E2E flake: post-restore route HTTP 503 triggers missing proxy pod failure](https://github.com/openshift/oadp-operator/issues/2472) — openshift/oadp-operator
+- [#2420 Remove kubevirt/kubevirt e2e workarounds once their upstream PRs merge](https://github.com/openshift/oadp-operator/issues/2420) — openshift/oadp-operator
 - [#2581 Docs: NABSL cloud credential requirements undocumented; ROSA STS credential format is admin-only](https://github.com/openshift/oadp-operator/issues/2581) — openshift/oadp-operator
 - [#2413 Poll: how to fix e2e-test-kubevirt-aws hitting the 2h Prow step timeout](https://github.com/openshift/oadp-operator/issues/2413) — openshift/oadp-operator
 - [#10590 GCP CAPI: bootstrap in master instance group causes worker ignition failure via ILB pinning](https://github.com/openshift/installer/issues/10590) — openshift/installer
@@ -382,7 +384,7 @@
 **migtools** (1)
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
-**Other** (48)
+**Other** (46)
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#76291 x/tools/gopls: mcp: file watcher try to watch for all roots](https://github.com/golang/go/issues/76291) — golang/go
@@ -429,8 +431,6 @@
 - [#22368 Facilitate ConfigMap rollouts / management](https://github.com/kubernetes/kubernetes/issues/22368) — kubernetes/kubernetes
 - [#49 bug: after a GL.iNet firmware upgrade tailbond is half-installed and the reinstall hook does nothing](https://github.com/kaovilai/tailbond/issues/49) — kaovilai/tailbond
 - [#41 Deconstruct workflows into reusable components so there are less duplicative code in .github/workflows](https://github.com/konveyor/builder/issues/41) — konveyor/builder
-- [#603 context-mode: upgrade to v2.1.4 and move off per-session spawn](https://github.com/kaovilai/dotfiles/issues/603) — kaovilai/dotfiles
-- [#44 feat: one tailscaled per internet connection, so each bonded path gets Tailscale NAT traversal (servers behind CGNAT)](https://github.com/kaovilai/tailbond/issues/44) — kaovilai/tailbond
 ## Issues Closed (97)
 
 **velero-io** (20)
