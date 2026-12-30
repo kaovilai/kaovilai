@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:09:45Z",
+  "updatedAt": "2026-12-30T21:08:35Z",
   "prs": [
     {
       "number": 5,
@@ -15926,7 +15926,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-30T20:09:45Z",
+    "updatedAt": "2026-12-30T21:08:35Z",
     "needsReview": [
       {
         "number": 68,
@@ -16105,6 +16105,36 @@
         "updatedAt": "2026-04-08T15:23:08Z"
       },
       {
+        "number": 79327,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "OADP: migrate CI to FBC catalog image (no operator-sdk) + TechPreview",
+        "url": "https://github.com/openshift/release/pull/79327",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "do-not-merge/hold",
+          "approved"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "mpryc",
+          "mrnold"
+        ],
+        "group": "needsReview",
+        "reason": "hold",
+        "waitingDays": 204,
+        "updatedAt": "2026-06-09T20:45:40Z"
+      },
+      {
         "number": 216,
         "repo": "migtools/oadp-cli",
         "org": "migtools",
@@ -16171,7 +16201,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "CLEAN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16242,6 +16272,37 @@
         "reason": "hold",
         "waitingDays": 149,
         "updatedAt": "2026-08-03T14:39:22Z"
+      },
+      {
+        "number": 80150,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "tide: enable github_merge_blocks_policy for repos with recent merge failures",
+        "url": "https://github.com/openshift/release/pull/80150",
+        "targetBranch": "main",
+        "author": "Prucek",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "do-not-merge/hold",
+          "approved",
+          "rehearsals-ack"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "pruan-rht",
+          "smg247"
+        ],
+        "group": "needsReview",
+        "reason": "hold",
+        "waitingDays": 141,
+        "updatedAt": "2026-08-11T20:28:19Z"
       },
       {
         "number": 35,
@@ -16417,7 +16478,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 120,
+        "waitingDays": 121,
         "updatedAt": "2026-08-31T20:24:39Z"
       },
       {
@@ -17377,6 +17438,35 @@
         "updatedAt": "2026-11-25T14:39:45Z"
       },
       {
+        "number": 193,
+        "repo": "openshift/velero-plugin-for-aws",
+        "org": "openshift",
+        "title": "Bump konflux.Dockerfile Go builder to 1.27",
+        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
+        "targetBranch": "oadp-dev",
+        "author": "redhat-chai-bot",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "redhat-chai-bot"
+        ],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 30,
+        "updatedAt": "2026-11-30T20:16:25Z"
+      },
+      {
         "number": 2379,
         "repo": "openshift/oadp-operator",
         "org": "openshift",
@@ -17405,35 +17495,6 @@
         "reason": "awaitingReview",
         "waitingDays": 29,
         "updatedAt": "2026-12-01T01:31:51Z"
-      },
-      {
-        "number": 193,
-        "repo": "openshift/velero-plugin-for-aws",
-        "org": "openshift",
-        "title": "Bump konflux.Dockerfile Go builder to 1.27",
-        "url": "https://github.com/openshift/velero-plugin-for-aws/pull/193",
-        "targetBranch": "oadp-dev",
-        "author": "redhat-chai-bot",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "redhat-chai-bot"
-        ],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 29,
-        "updatedAt": "2026-11-30T20:16:25Z"
       },
       {
         "number": 10918,
@@ -17476,7 +17537,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -18170,7 +18231,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 127,
+        "waitingDays": 128,
         "updatedAt": "2026-08-24T20:54:41Z"
       },
       {
@@ -18196,7 +18257,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 127,
+        "waitingDays": 128,
         "updatedAt": "2026-08-24T20:54:27Z"
       },
       {
@@ -18222,7 +18283,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 127,
+        "waitingDays": 128,
         "updatedAt": "2026-08-24T20:54:48Z"
       },
       {
@@ -18248,7 +18309,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 127,
+        "waitingDays": 128,
         "updatedAt": "2026-08-24T20:55:14Z"
       },
       {
