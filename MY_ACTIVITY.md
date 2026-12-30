@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-10-01 — 2026-12-30
-> **Generated:** 2026-12-30 22:07:40 UTC
+> **Generated:** 2026-12-30 23:08:52 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,11 +234,11 @@
 ## PRs Reviewed (84)
 
 **velero-io** (26)
+- [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
 - [#11043 fix(kube): close pod log stream in CollectPodLogs](https://github.com/velero-io/velero/pull/11043) — velero-io/velero
 - [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
-- [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
 - [#11029 Fix panic in backup describe -o json for a backup without expiration](https://github.com/velero-io/velero/pull/11029) — velero-io/velero
 - [#10971 fix(controller): use reconcile context when building DU/DD expose params](https://github.com/velero-io/velero/pull/10971) — velero-io/velero
 - [#10921 Fix dead links in the 1.1 and 1.5 posts](https://github.com/velero-io/velero/pull/10921) — velero-io/velero
