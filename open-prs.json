@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:09:00Z",
+  "updatedAt": "2026-12-30T12:13:20Z",
   "prs": [
     {
       "number": 5,
@@ -12974,29 +12974,6 @@
       ]
     },
     {
-      "number": 480,
-      "repo": "openshift/velero",
-      "org": "openshift",
-      "title": "Do not merge: Poll for snaphandle every second",
-      "url": "https://github.com/openshift/velero/pull/480",
-      "targetBranch": "oadp-1.4",
-      "status": "needs-attention",
-      "milestone": null,
-      "author": "sseago",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": true,
-      "labels": [
-        "needs-rebase",
-        "approved",
-        "do-not-merge/work-in-progress",
-        "lifecycle/rotten"
-      ],
-      "updatedAt": "2026-11-28T00:31:24Z",
-      "workstream": "Uncategorized",
-      "ciChecks": []
-    },
-    {
       "number": 603,
       "repo": "openshift/velero",
       "org": "openshift",
@@ -14556,7 +14533,7 @@
       "assignees": [],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-12-30T05:40:11Z",
+      "updatedAt": "2026-12-30T08:58:26Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -14647,7 +14624,7 @@
       "assignees": [],
       "isDraft": false,
       "labels": [],
-      "updatedAt": "2026-12-30T05:43:50Z",
+      "updatedAt": "2026-12-30T11:02:07Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -14740,7 +14717,7 @@
       "labels": [
         "needs-evidence"
       ],
-      "updatedAt": "2026-12-29T16:32:10Z",
+      "updatedAt": "2026-12-30T06:12:53Z",
       "workstream": "Uncategorized",
       "ciChecks": [
         {
@@ -15949,7 +15926,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-30T06:09:00Z",
+    "updatedAt": "2026-12-30T12:13:20Z",
     "needsReview": [
       {
         "number": 68,
@@ -16068,7 +16045,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 572,
+        "waitingDays": 573,
         "updatedAt": "2025-06-05T09:59:18Z"
       },
       {
@@ -16126,6 +16103,36 @@
         "reason": "awaitingReview",
         "waitingDays": 265,
         "updatedAt": "2026-04-08T15:23:08Z"
+      },
+      {
+        "number": 79327,
+        "repo": "openshift/release",
+        "org": "openshift",
+        "title": "OADP: migrate CI to FBC catalog image (no operator-sdk) + TechPreview",
+        "url": "https://github.com/openshift/release/pull/79327",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "do-not-merge/hold",
+          "approved"
+        ],
+        "mergeStateStatus": "UNKNOWN",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": null,
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "mpryc",
+          "mrnold"
+        ],
+        "group": "needsReview",
+        "reason": "hold",
+        "waitingDays": 203,
+        "updatedAt": "2026-06-09T20:45:40Z"
       },
       {
         "number": 216,
@@ -16628,7 +16635,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 63,
+        "waitingDays": 64,
         "updatedAt": "2026-10-27T07:49:22Z"
       },
       {
@@ -16724,34 +16731,6 @@
         "updatedAt": "2026-11-08T05:26:06Z"
       },
       {
-        "number": 10281,
-        "repo": "velero-io/velero",
-        "org": "velero-io",
-        "title": "Make backport/pr-filepath-check/auto_assign_prs reusable across velero-io repos",
-        "url": "https://github.com/velero-io/velero/pull/10281",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "kind/changelog-not-required"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 49,
-        "updatedAt": "2026-11-11T03:36:17Z"
-      },
-      {
         "number": 10798,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16779,8 +16758,36 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 49,
+        "waitingDays": 50,
         "updatedAt": "2026-11-10T06:29:35Z"
+      },
+      {
+        "number": 10281,
+        "repo": "velero-io/velero",
+        "org": "velero-io",
+        "title": "Make backport/pr-filepath-check/auto_assign_prs reusable across velero-io repos",
+        "url": "https://github.com/velero-io/velero/pull/10281",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "kind/changelog-not-required"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 49,
+        "updatedAt": "2026-11-11T03:36:17Z"
       },
       {
         "number": 319,
@@ -16859,7 +16866,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 48,
+        "waitingDays": 49,
         "updatedAt": "2026-11-11T08:07:08Z"
       },
       {
@@ -16886,7 +16893,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 47,
+        "waitingDays": 48,
         "updatedAt": "2026-11-12T10:29:14Z"
       },
       {
@@ -16917,7 +16924,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 45,
+        "waitingDays": 46,
         "updatedAt": "2026-11-14T09:31:51Z"
       },
       {
@@ -16946,7 +16953,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 43,
+        "waitingDays": 44,
         "updatedAt": "2026-11-16T06:58:11Z"
       },
       {
@@ -16970,8 +16977,32 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 43,
+        "waitingDays": 44,
         "updatedAt": "2026-11-16T09:33:27Z"
+      },
+      {
+        "number": 1187,
+        "repo": "n8n-io/nod",
+        "org": "n8n-io",
+        "title": "feat: run the local setup with Podman instead of Docker",
+        "url": "https://github.com/n8n-io/nod/pull/1187",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 41,
+        "updatedAt": "2026-11-19T11:43:38Z"
       },
       {
         "number": 2555,
@@ -17033,30 +17064,6 @@
         "reason": "awaitingReview",
         "waitingDays": 40,
         "updatedAt": "2026-11-19T13:53:12Z"
-      },
-      {
-        "number": 1187,
-        "repo": "n8n-io/nod",
-        "org": "n8n-io",
-        "title": "feat: run the local setup with Podman instead of Docker",
-        "url": "https://github.com/n8n-io/nod/pull/1187",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 40,
-        "updatedAt": "2026-11-19T11:43:38Z"
       },
       {
         "number": 118214,
@@ -17499,7 +17506,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17541,7 +17548,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 24,
+        "waitingDays": 25,
         "updatedAt": "2026-12-05T10:37:48Z"
       },
       {
@@ -17571,7 +17578,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 24,
+        "waitingDays": 25,
         "updatedAt": "2026-12-05T09:31:11Z"
       },
       {
@@ -17602,7 +17609,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-12-07T09:31:44Z"
       },
       {
@@ -17630,7 +17637,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 22,
+        "waitingDays": 23,
         "updatedAt": "2026-12-07T08:02:40Z"
       },
       {
@@ -17713,7 +17720,7 @@
           "lgtm",
           "area/branchprotector"
         ],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "BLOCKED",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17900,7 +17907,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 7,
+        "waitingDays": 8,
         "updatedAt": "2026-12-22T09:32:19Z"
       },
       {
@@ -17930,7 +17937,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 5,
+        "waitingDays": 6,
         "updatedAt": "2026-12-24T08:33:25Z"
       },
       {
@@ -17963,32 +17970,6 @@
         "updatedAt": "2026-12-27T18:44:58Z"
       },
       {
-        "number": 2255,
-        "repo": "storytold/craft-anything",
-        "org": "storytold",
-        "title": "Show a model change as pending in Settings while its save waits",
-        "url": "https://github.com/storytold/craft-anything/pull/2255",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "CHANGES_REQUESTED",
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "tanish2k09"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 0,
-        "updatedAt": "2026-12-30T05:43:50Z"
-      },
-      {
         "number": 11046,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -18015,7 +17996,7 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-12-29T08:48:52Z"
       },
       {
@@ -18044,8 +18025,34 @@
         "reviewRequests": [],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-12-29T08:29:14Z"
+      },
+      {
+        "number": 2255,
+        "repo": "storytold/craft-anything",
+        "org": "storytold",
+        "title": "Show a model change as pending in Settings while its save waits",
+        "url": "https://github.com/storytold/craft-anything/pull/2255",
+        "targetBranch": "main",
+        "author": "kaovilai",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "CHANGES_REQUESTED",
+        "approvalCount": 0,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "tanish2k09"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 0,
+        "updatedAt": "2026-12-30T11:02:07Z"
       }
     ],
     "approvedWaitingToLand": [
@@ -18299,7 +18306,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 99,
+        "waitingDays": 100,
         "updatedAt": "2026-09-21T09:31:14Z"
       },
       {
@@ -18325,7 +18332,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 99,
+        "waitingDays": 100,
         "updatedAt": "2026-09-21T09:30:33Z"
       },
       {
@@ -18353,7 +18360,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 99,
+        "waitingDays": 100,
         "updatedAt": "2026-09-21T09:30:53Z"
       },
       {
@@ -18381,7 +18388,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 99,
+        "waitingDays": 100,
         "updatedAt": "2026-09-21T08:00:35Z"
       },
       {
@@ -18664,7 +18671,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 29,
+        "waitingDays": 30,
         "updatedAt": "2026-11-30T12:02:36Z"
       },
       {
@@ -18696,7 +18703,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 29,
+        "waitingDays": 30,
         "updatedAt": "2026-11-30T09:32:12Z"
       },
       {
@@ -18729,7 +18736,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 29,
+        "waitingDays": 30,
         "updatedAt": "2026-11-30T09:31:22Z"
       },
       {
@@ -18857,6 +18864,39 @@
         "updatedAt": "2026-12-11T01:31:37Z"
       },
       {
+        "number": 56,
+        "repo": "openshift/agentic-skills",
+        "org": "openshift",
+        "title": "OADP-7954: Add Phase 1 OADP Agent Skills",
+        "url": "https://github.com/openshift/agentic-skills/pull/56",
+        "targetBranch": "main",
+        "author": "shubham-pampattiwar",
+        "isCopilotAuthored": false,
+        "assignees": [
+          "kaovilai"
+        ],
+        "labels": [
+          "jira/valid-reference",
+          "lgtm",
+          "lifecycle/stale"
+        ],
+        "mergeStateStatus": "UNSTABLE",
+        "isApproved": true,
+        "hasProwApproval": false,
+        "hasGithubApproval": true,
+        "reviewDecision": null,
+        "approvalCount": 1,
+        "requiredApprovals": null,
+        "reviewRequests": [
+          "Cali0707",
+          "mrunalp"
+        ],
+        "group": "approvedWaitingToLand",
+        "reason": "pendingMerge",
+        "waitingDays": 17,
+        "updatedAt": "2026-12-13T09:31:11Z"
+      },
+      {
         "number": 182,
         "repo": "openshift/velero-plugin-for-microsoft-azure",
         "org": "openshift",
@@ -18887,39 +18927,6 @@
         "reason": "pendingMerge",
         "waitingDays": 17,
         "updatedAt": "2026-12-13T01:35:18Z"
-      },
-      {
-        "number": 56,
-        "repo": "openshift/agentic-skills",
-        "org": "openshift",
-        "title": "OADP-7954: Add Phase 1 OADP Agent Skills",
-        "url": "https://github.com/openshift/agentic-skills/pull/56",
-        "targetBranch": "main",
-        "author": "shubham-pampattiwar",
-        "isCopilotAuthored": false,
-        "assignees": [
-          "kaovilai"
-        ],
-        "labels": [
-          "jira/valid-reference",
-          "lgtm",
-          "lifecycle/stale"
-        ],
-        "mergeStateStatus": "UNSTABLE",
-        "isApproved": true,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": null,
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "Cali0707",
-          "mrunalp"
-        ],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 16,
-        "updatedAt": "2026-12-13T09:31:11Z"
       },
       {
         "number": 2520,
@@ -19110,7 +19117,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 2,
+        "waitingDays": 3,
         "updatedAt": "2026-12-27T08:27:11Z"
       },
       {
@@ -19135,7 +19142,7 @@
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
         "waitingDays": 0,
-        "updatedAt": "2026-12-30T05:40:11Z"
+        "updatedAt": "2026-12-30T08:58:26Z"
       }
     ]
   }
