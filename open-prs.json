@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:08:09Z",
+  "updatedAt": "2026-12-30T23:04:39Z",
   "prs": [
     {
       "number": 5,
@@ -15926,7 +15926,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-30T22:08:09Z",
+    "updatedAt": "2026-12-30T23:04:39Z",
     "needsReview": [
       {
         "number": 68,
@@ -16103,36 +16103,6 @@
         "reason": "awaitingReview",
         "waitingDays": 266,
         "updatedAt": "2026-04-08T15:23:08Z"
-      },
-      {
-        "number": 79327,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "OADP: migrate CI to FBC catalog image (no operator-sdk) + TechPreview",
-        "url": "https://github.com/openshift/release/pull/79327",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "mpryc",
-          "mrnold"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 204,
-        "updatedAt": "2026-06-09T20:45:40Z"
       },
       {
         "number": 216,
@@ -17506,7 +17476,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNKNOWN",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -17764,6 +17734,36 @@
         "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
+        "number": 2577,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "OADP-9189: Support hostAliases in DPA podConfig",
+        "url": "https://github.com/openshift/oadp-operator/pull/2577",
+        "targetBranch": "oadp-dev",
+        "author": "shubham-pampattiwar",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "jira/valid-reference"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 14,
+        "updatedAt": "2026-12-16T22:19:52Z"
+      },
+      {
         "number": 468,
         "repo": "kubevirt/kubevirt-velero-plugin",
         "org": "kubevirt",
@@ -17791,36 +17791,6 @@
         "reason": "awaitingReview",
         "waitingDays": 13,
         "updatedAt": "2026-12-17T14:10:10Z"
-      },
-      {
-        "number": 2577,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "OADP-9189: Support hostAliases in DPA podConfig",
-        "url": "https://github.com/openshift/oadp-operator/pull/2577",
-        "targetBranch": "oadp-dev",
-        "author": "shubham-pampattiwar",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved",
-          "jira/valid-reference"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 13,
-        "updatedAt": "2026-12-16T22:19:52Z"
       },
       {
         "number": 2580,
@@ -19069,7 +19039,7 @@
           "size:L",
           "takeover:blocked"
         ],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
