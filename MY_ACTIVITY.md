@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-10-02 — 2026-12-31
-> **Generated:** 2026-12-31 16:09:10 UTC
+> **Generated:** 2026-12-31 17:07:17 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -9,7 +9,7 @@
 | PRs Opened | 100 |
 | PRs Reviewed | 84 |
 | Issues/PRs Commented | 100 |
-| Issues Closed | 97 |
+| Issues Closed | 98 |
 
 ---
 
@@ -431,7 +431,7 @@
 - [#22368 Facilitate ConfigMap rollouts / management](https://github.com/kubernetes/kubernetes/issues/22368) — kubernetes/kubernetes
 - [#49 bug: after a GL.iNet firmware upgrade tailbond is half-installed and the reinstall hook does nothing](https://github.com/kaovilai/tailbond/issues/49) — kaovilai/tailbond
 - [#41 Deconstruct workflows into reusable components so there are less duplicative code in .github/workflows](https://github.com/konveyor/builder/issues/41) — konveyor/builder
-## Issues Closed (97)
+## Issues Closed (98)
 
 **velero-io** (20)
 - [#10744 Design: Block Data Mover: Support for storage requiring Base Snapshot for Delta](https://github.com/velero-io/velero/issues/10744) — velero-io/velero
@@ -466,7 +466,8 @@
 - [#258 No HostedControlPlane found: unexpected behavior during HostedControlPlane backup](https://github.com/openshift/hypershift-oadp-plugin/issues/258) — openshift/hypershift-oadp-plugin
 - [#597 Testing Operators Built With The Operator SDK and Deployed Through OLM](https://github.com/openshift/ci-docs/issues/597) — openshift/ci-docs
 
-**Other** (68)
+**Other** (69)
+- [#386 build: real BuildKit failure reason is lost, surfaced only as generic RPCError(cancelled)](https://github.com/socktainer/socktainer/issues/386) — socktainer/socktainer
 - [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#1309 Custom indent for lists](https://github.com/mikefarah/yq/issues/1309) — mikefarah/yq
 - [#17506 Model picker/composer: hard to tell which provider instance is active](https://github.com/pingdotgg/t3code/issues/17506) — pingdotgg/t3code
