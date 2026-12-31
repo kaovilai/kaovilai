@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:08:53Z",
+  "updatedAt": "2026-12-31T23:04:28Z",
   "prs": [
     {
       "number": 5,
@@ -14520,6 +14520,97 @@
       ]
     },
     {
+      "number": 2254,
+      "repo": "storytold/craft-anything",
+      "org": "storytold",
+      "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
+      "url": "https://github.com/storytold/craft-anything/pull/2254",
+      "targetBranch": "main",
+      "status": "ready",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [],
+      "updatedAt": "2026-12-31T22:07:43Z",
+      "workstream": "Uncategorized",
+      "ciChecks": [
+        {
+          "name": "gate / main CI turn",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Plan coverage shards",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "sonarcloud / Build instrumented test archive",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / select legs",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / build (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Tests ${{ matrix.shard }}/${{ inputs.shards }}",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / lint (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / SonarCloud Scan",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / cache warm ${{ matrix.shard }}/${{ inputs.test-shards }} (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / gate (ubuntu-24.04)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / gate (windows-2022)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache replace (gate)",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / gate (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache replace",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
+        }
+      ]
+    },
+    {
       "number": 2255,
       "repo": "storytold/craft-anything",
       "org": "storytold",
@@ -14636,89 +14727,6 @@
         {
           "name": "GitGuardian Security Checks",
           "conclusion": "SUCCESS"
-        }
-      ]
-    },
-    {
-      "number": 2254,
-      "repo": "storytold/craft-anything",
-      "org": "storytold",
-      "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
-      "url": "https://github.com/storytold/craft-anything/pull/2254",
-      "targetBranch": "main",
-      "status": "ci-pending",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-12-31T22:07:43Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "gate / main CI turn",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / Plan coverage shards",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "sonarcloud / Build instrumented test archive",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / select legs",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / build (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / Tests ${{ matrix.shard }}/${{ inputs.shards }}",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / lint (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / SonarCloud Scan",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / cache warm ${{ matrix.shard }}/${{ inputs.test-shards }} (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / gate (ubuntu-24.04)",
-          "conclusion": ""
-        },
-        {
-          "name": "gate / gate (windows-2022)",
-          "conclusion": ""
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache replace",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
         }
       ]
     },
@@ -15918,7 +15926,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-31T22:08:53Z",
+    "updatedAt": "2026-12-31T23:04:28Z",
     "needsReview": [
       {
         "number": 68,
@@ -17726,6 +17734,36 @@
         "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
+        "number": 2577,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "OADP-9189: Support hostAliases in DPA podConfig",
+        "url": "https://github.com/openshift/oadp-operator/pull/2577",
+        "targetBranch": "oadp-dev",
+        "author": "shubham-pampattiwar",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "jira/valid-reference"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 15,
+        "updatedAt": "2026-12-16T22:19:52Z"
+      },
+      {
         "number": 468,
         "repo": "kubevirt/kubevirt-velero-plugin",
         "org": "kubevirt",
@@ -17753,36 +17791,6 @@
         "reason": "awaitingReview",
         "waitingDays": 14,
         "updatedAt": "2026-12-17T14:10:10Z"
-      },
-      {
-        "number": 2577,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "OADP-9189: Support hostAliases in DPA podConfig",
-        "url": "https://github.com/openshift/oadp-operator/pull/2577",
-        "targetBranch": "oadp-dev",
-        "author": "shubham-pampattiwar",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved",
-          "jira/valid-reference"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 14,
-        "updatedAt": "2026-12-16T22:19:52Z"
       },
       {
         "number": 2580,
@@ -19093,7 +19101,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "UNSTABLE",
+        "mergeStateStatus": "CLEAN",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
