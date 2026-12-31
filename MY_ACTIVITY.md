@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-10-02 — 2026-12-31
-> **Generated:** 2026-12-31 00:25:19 UTC
+> **Generated:** 2026-12-31 06:17:23 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -234,8 +234,8 @@
 ## PRs Reviewed (84)
 
 **velero-io** (26)
-- [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
 - [#10677 Modern backup format design](https://github.com/velero-io/velero/pull/10677) — velero-io/velero
+- [#11030 Show the scoped resource filters in backup describe -o json](https://github.com/velero-io/velero/pull/11030) — velero-io/velero
 - [#11043 fix(kube): close pod log stream in CollectPodLogs](https://github.com/velero-io/velero/pull/11043) — velero-io/velero
 - [#11032 docs: explain who maintains the plugins and how they are released](https://github.com/velero-io/velero/pull/11032) — velero-io/velero
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
