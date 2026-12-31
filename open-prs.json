@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:08:02Z",
+  "updatedAt": "2026-12-31T22:08:53Z",
   "prs": [
     {
       "number": 5,
@@ -14520,97 +14520,6 @@
       ]
     },
     {
-      "number": 2254,
-      "repo": "storytold/craft-anything",
-      "org": "storytold",
-      "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
-      "url": "https://github.com/storytold/craft-anything/pull/2254",
-      "targetBranch": "main",
-      "status": "ready",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [],
-      "updatedAt": "2026-12-30T08:58:26Z",
-      "workstream": "Uncategorized",
-      "ciChecks": [
-        {
-          "name": "gate / main CI turn",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / Plan coverage shards",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "sonarcloud / Build instrumented test archive",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / select legs",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / build (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / Tests ${{ matrix.shard }}/${{ inputs.shards }}",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / lint (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "sonarcloud / SonarCloud Scan",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / cache warm ${{ matrix.shard }}/${{ inputs.test-shards }} (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / gate (ubuntu-24.04)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / gate (windows-2022)",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache warm (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache replace (gate)",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / gate (${{ matrix.os }})",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "gate / cache replace",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "CodeRabbit",
-          "conclusion": "SKIPPED"
-        }
-      ]
-    },
-    {
       "number": 2255,
       "repo": "storytold/craft-anything",
       "org": "storytold",
@@ -14727,6 +14636,89 @@
         {
           "name": "GitGuardian Security Checks",
           "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 2254,
+      "repo": "storytold/craft-anything",
+      "org": "storytold",
+      "title": "Say `rustup default stable` when rustup is on the computer without a toolchain (R2.9)",
+      "url": "https://github.com/storytold/craft-anything/pull/2254",
+      "targetBranch": "main",
+      "status": "ci-pending",
+      "milestone": null,
+      "author": "kaovilai",
+      "isCopilotAuthored": false,
+      "assignees": [],
+      "isDraft": false,
+      "labels": [],
+      "updatedAt": "2026-12-31T22:07:43Z",
+      "workstream": "Uncategorized",
+      "ciChecks": [
+        {
+          "name": "gate / main CI turn",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Plan coverage shards",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "sonarcloud / Build instrumented test archive",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / select legs",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / build (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / Tests ${{ matrix.shard }}/${{ inputs.shards }}",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / lint (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "sonarcloud / SonarCloud Scan",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "gate / cache warm ${{ matrix.shard }}/${{ inputs.test-shards }} (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / gate (ubuntu-24.04)",
+          "conclusion": ""
+        },
+        {
+          "name": "gate / gate (windows-2022)",
+          "conclusion": ""
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache warm (${{ matrix.os }})",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "gate / cache replace",
+          "conclusion": "SKIPPED"
+        },
+        {
+          "name": "CodeRabbit",
+          "conclusion": "SKIPPED"
         }
       ]
     },
@@ -15926,7 +15918,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2026-12-31T21:08:02Z",
+    "updatedAt": "2026-12-31T22:08:53Z",
     "needsReview": [
       {
         "number": 68,
@@ -16171,7 +16163,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16668,7 +16660,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 55,
+        "waitingDays": 56,
         "updatedAt": "2026-11-05T21:23:40Z"
       },
       {
@@ -18960,7 +18952,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 14,
+        "waitingDays": 15,
         "updatedAt": "2026-12-16T21:33:17Z"
       },
       {
@@ -18989,7 +18981,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 11,
+        "waitingDays": 12,
         "updatedAt": "2026-12-19T21:33:14Z"
       },
       {
@@ -19101,7 +19093,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNSTABLE",
         "isApproved": true,
         "hasProwApproval": false,
         "hasGithubApproval": true,
@@ -19111,8 +19103,8 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 1,
-        "updatedAt": "2026-12-30T08:58:26Z"
+        "waitingDays": 0,
+        "updatedAt": "2026-12-31T22:07:43Z"
       }
     ]
   }
