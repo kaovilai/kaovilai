@@ -1,13 +1,13 @@
 # Activity Log
 
 > **Period:** 2026-10-03 — 2027-01-01
-> **Generated:** 2027-01-01 00:29:02 UTC
+> **Generated:** 2027-01-01 06:18:00 UTC
 
 | Metric | Count |
 |--------|-------|
 | PRs Merged | 100 |
 | PRs Opened | 100 |
-| PRs Reviewed | 84 |
+| PRs Reviewed | 83 |
 | Issues/PRs Commented | 100 |
 | Issues Closed | 98 |
 
@@ -231,7 +231,7 @@
 - [#648 feat(zsh): add t3-triage function for the t3 triage claude shim](https://github.com/kaovilai/dotfiles/pull/648) — kaovilai/dotfiles
 - [#73 Document the base-image Python Dependabot alerts as known noise](https://github.com/konveyor/builder/pull/73) — konveyor/builder
 - [#647 feat(zsh): add multiarchwibm alias, drop dockerplatforms/colima-multiplat aliases](https://github.com/kaovilai/dotfiles/pull/647) — kaovilai/dotfiles
-## PRs Reviewed (84)
+## PRs Reviewed (83)
 
 **velero-io** (26)
 - [#10796 Add a velero_backup_active metric](https://github.com/velero-io/velero/pull/10796) — velero-io/velero
@@ -261,7 +261,7 @@
 - [#10992 Fix NewBackupDeletionReconciler call in backup deletion test](https://github.com/velero-io/velero/pull/10992) — velero-io/velero
 - [#346 Bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/pull/346) — velero-io/velero-plugin-for-microsoft-azure
 
-**openshift** (29)
+**openshift** (28)
 - [#509 [oadp-1.6] Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/openshift-velero-plugin/pull/509) — openshift/openshift-velero-plugin
 - [#527 fix(deps): Fix CVE-2026-85280](https://github.com/openshift/openshift-velero-plugin/pull/527) — openshift/openshift-velero-plugin
 - [#148 Merge https://github.com/openshift/velero-plugin-for-legacy-aws/tree/oadp-1.6 (840d978) into oadp-1.6](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — openshift/velero-plugin-for-legacy-aws
@@ -290,7 +290,6 @@
 - [#330 Migrate konflux.Dockerfile from brew to registry.redhat.io Go 1.26 builder](https://github.com/openshift/hypershift-oadp-plugin/pull/330) — openshift/hypershift-oadp-plugin
 - [#618 Merge https://github.com/velero-io/velero/tree/v1.16.2 (a608082) into oadp-1.5](https://github.com/openshift/velero/pull/618) — openshift/velero
 - [#513 Bump github.com/klauspost/compress from 1.20.1 to 1.20.2](https://github.com/openshift/openshift-velero-plugin/pull/513) — openshift/openshift-velero-plugin
-- [#511 Bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0](https://github.com/openshift/openshift-velero-plugin/pull/511) — openshift/openshift-velero-plugin
 
 **migtools** (29)
 - [#200 Bump the go-security group across 1 directory with 2 updates](https://github.com/migtools/udistribution/pull/200) — migtools/udistribution
@@ -324,7 +323,8 @@
 - [#125 OADP-9072 Updated go version to 1.27 for VM file restore](https://github.com/migtools/oadp-vm-file-restore/pull/125) — migtools/oadp-vm-file-restore
 ## Issues/PRs Commented On (100)
 
-**velero-io** (47)
+**velero-io** (48)
+- [#7507 E2E: Add CSI snapshot tests to kind cluster](https://github.com/velero-io/velero/issues/7507) — velero-io/velero
 - [#10018 Discussion: rely on CODEOWNERS instead of necojackarc/auto-request-review across velero-io repos](https://github.com/velero-io/velero/issues/10018) — velero-io/velero
 - [#10092 Deprecate the block volume backup/restore functionality through Kopia file system uploader](https://github.com/velero-io/velero/issues/10092) — velero-io/velero
 - [#10266 docs: how to run CSI e2e specs against a local Kind cluster](https://github.com/velero-io/velero/issues/10266) — velero-io/velero
@@ -384,7 +384,7 @@
 **migtools** (1)
 - [#264 Proposal: optional pull mode that streams backups to the object store instead of staging them on a scratch PVC](https://github.com/migtools/kubevirt-datamover-controller/issues/264) — migtools/kubevirt-datamover-controller
 
-**Other** (46)
+**Other** (45)
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
 - [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#76291 x/tools/gopls: mcp: file watcher try to watch for all roots](https://github.com/golang/go/issues/76291) — golang/go
@@ -430,7 +430,6 @@
 - [#18 Add MacroDroid-style Android automation integration](https://github.com/Past-da-king/agent/issues/18) — Past-da-king/agent
 - [#22368 Facilitate ConfigMap rollouts / management](https://github.com/kubernetes/kubernetes/issues/22368) — kubernetes/kubernetes
 - [#49 bug: after a GL.iNet firmware upgrade tailbond is half-installed and the reinstall hook does nothing](https://github.com/kaovilai/tailbond/issues/49) — kaovilai/tailbond
-- [#41 Deconstruct workflows into reusable components so there are less duplicative code in .github/workflows](https://github.com/konveyor/builder/issues/41) — konveyor/builder
 ## Issues Closed (98)
 
 **velero-io** (20)
