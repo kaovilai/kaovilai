@@ -1,7 +1,7 @@
 # Activity Log
 
 > **Period:** 2026-10-04 — 2027-01-02
-> **Generated:** 2027-01-02 03:13:24 UTC
+> **Generated:** 2027-01-02 13:27:12 UTC
 
 | Metric | Count |
 |--------|-------|
@@ -387,6 +387,7 @@
 
 **Other** (45)
 - [#39 Tracking Out of Date Golang Versions](https://github.com/redhat-best-practices-for-k8s/telco-bot/issues/39) — redhat-best-practices-for-k8s/telco-bot
+- [#18959 VEP #25: CBT: completed VirtualMachineBackup can be overwritten with SourceLost due to a stale reconcile race](https://github.com/kubevirt/kubevirt/issues/18959) — kubevirt/kubevirt
 - [#956 [Feature Request] Lock Bolt BLE: read-only protocol paths (realtime status, door state, history, settings read-back)](https://github.com/SecKatie/ha-wyzeapi/issues/956) — SecKatie/ha-wyzeapi
 - [#76291 x/tools/gopls: mcp: file watcher try to watch for all roots](https://github.com/golang/go/issues/76291) — golang/go
 - [#1309 Custom indent for lists](https://github.com/mikefarah/yq/issues/1309) — mikefarah/yq
@@ -407,7 +408,6 @@
 - [#1032 If system disk is SSD and backups are large, Duplicati's default options will cause write-wear](https://github.com/duplicati/duplicati/issues/1032) — duplicati/duplicati
 - [#760 command lookup from `.zsh_sessions` do not correctly get selected.](https://github.com/marlonrichert/zsh-autocomplete/issues/760) — marlonrichert/zsh-autocomplete
 - [#1997 [CNCF LFX Proposal] Velero CSI E2E Testing](https://github.com/cncf/mentoring/issues/1997) — cncf/mentoring
-- [#18959 VEP #25: CBT: completed VirtualMachineBackup can be overwritten with SourceLost due to a stale reconcile race](https://github.com/kubevirt/kubevirt/issues/18959) — kubevirt/kubevirt
 - [#444 Link community projects based on Sill in README.md](https://github.com/Saffsanity/sill/issues/444) — Saffsanity/sill
 - [#26598 Support `strategy.matrix` on the `agent` job for parallel AI execution](https://github.com/github/gh-aw/issues/26598) — github/gh-aw
 - [#2252 Setup says Rust isn't installed when rustup is there without a toolchain, and points at an installer that then refuses to run](https://github.com/storytold/craft-anything/issues/2252) — storytold/craft-anything
