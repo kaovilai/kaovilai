@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:43:48Z",
+  "updatedAt": "2027-01-02T00:02:25Z",
   "prs": [
     {
       "number": 5,
@@ -14750,31 +14750,6 @@
       "ciChecks": []
     },
     {
-      "number": 123138,
-      "repo": "NousResearch/hermes-agent",
-      "org": "NousResearch",
-      "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-      "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-      "targetBranch": "main",
-      "status": "stale",
-      "milestone": null,
-      "author": "kaovilai",
-      "isCopilotAuthored": false,
-      "assignees": [],
-      "isDraft": false,
-      "labels": [
-        "type/bug",
-        "comp/cli",
-        "comp/tools",
-        "P2",
-        "sweeper:risk-message-delivery",
-        "area/profiles"
-      ],
-      "updatedAt": "2026-09-30T15:17:14Z",
-      "workstream": "Uncategorized",
-      "ciChecks": []
-    },
-    {
       "number": 737,
       "repo": "actions/setup-go",
       "org": "actions",
@@ -15909,7 +15884,7 @@
     }
   ],
   "reviewQueue": {
-    "updatedAt": "2027-01-01T20:43:48Z",
+    "updatedAt": "2027-01-02T00:02:25Z",
     "needsReview": [
       {
         "number": 68,
@@ -16088,36 +16063,6 @@
         "updatedAt": "2026-04-08T15:23:08Z"
       },
       {
-        "number": 79327,
-        "repo": "openshift/release",
-        "org": "openshift",
-        "title": "OADP: migrate CI to FBC catalog image (no operator-sdk) + TechPreview",
-        "url": "https://github.com/openshift/release/pull/79327",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "do-not-merge/hold",
-          "approved"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [
-          "mpryc",
-          "mrnold"
-        ],
-        "group": "needsReview",
-        "reason": "hold",
-        "waitingDays": 205,
-        "updatedAt": "2026-06-09T20:45:40Z"
-      },
-      {
         "number": 216,
         "repo": "migtools/oadp-cli",
         "org": "migtools",
@@ -16184,7 +16129,7 @@
         "isCopilotAuthored": false,
         "assignees": [],
         "labels": [],
-        "mergeStateStatus": "CLEAN",
+        "mergeStateStatus": "UNKNOWN",
         "isApproved": false,
         "hasProwApproval": false,
         "hasGithubApproval": false,
@@ -16561,37 +16506,6 @@
         "updatedAt": "2026-09-29T18:16:07Z"
       },
       {
-        "number": 123138,
-        "repo": "NousResearch/hermes-agent",
-        "org": "NousResearch",
-        "title": "fix(tools): hard-fail message_agent on a profile's old, renamed-away name",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/123138",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "type/bug",
-          "comp/cli",
-          "comp/tools",
-          "P2",
-          "sweeper:risk-message-delivery",
-          "area/profiles"
-        ],
-        "mergeStateStatus": "UNKNOWN",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": null,
-        "approvalCount": 0,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 93,
-        "updatedAt": "2026-09-30T15:17:14Z"
-      },
-      {
         "number": 10699,
         "repo": "velero-io/velero",
         "org": "velero-io",
@@ -16681,7 +16595,7 @@
         ],
         "group": "needsReview",
         "reason": "hold",
-        "waitingDays": 56,
+        "waitingDays": 57,
         "updatedAt": "2026-11-05T21:23:40Z"
       },
       {
@@ -17475,7 +17389,7 @@
         ],
         "group": "needsReview",
         "reason": "awaitingReview",
-        "waitingDays": 27,
+        "waitingDays": 28,
         "updatedAt": "2026-12-04T23:18:28Z"
       },
       {
@@ -17720,6 +17634,36 @@
         "updatedAt": "2026-12-11T20:03:15Z"
       },
       {
+        "number": 2577,
+        "repo": "openshift/oadp-operator",
+        "org": "openshift",
+        "title": "OADP-9189: Support hostAliases in DPA podConfig",
+        "url": "https://github.com/openshift/oadp-operator/pull/2577",
+        "targetBranch": "oadp-dev",
+        "author": "shubham-pampattiwar",
+        "isCopilotAuthored": false,
+        "assignees": [],
+        "labels": [
+          "approved",
+          "jira/valid-reference"
+        ],
+        "mergeStateStatus": "BLOCKED",
+        "isApproved": false,
+        "hasProwApproval": false,
+        "hasGithubApproval": false,
+        "reviewDecision": "REVIEW_REQUIRED",
+        "approvalCount": 0,
+        "requiredApprovals": 2,
+        "reviewRequests": [
+          "kaovilai",
+          "PrasadJoshi12"
+        ],
+        "group": "needsReview",
+        "reason": "awaitingReview",
+        "waitingDays": 16,
+        "updatedAt": "2026-12-16T22:19:52Z"
+      },
+      {
         "number": 468,
         "repo": "kubevirt/kubevirt-velero-plugin",
         "org": "kubevirt",
@@ -17747,36 +17691,6 @@
         "reason": "awaitingReview",
         "waitingDays": 15,
         "updatedAt": "2026-12-17T14:10:10Z"
-      },
-      {
-        "number": 2577,
-        "repo": "openshift/oadp-operator",
-        "org": "openshift",
-        "title": "OADP-9189: Support hostAliases in DPA podConfig",
-        "url": "https://github.com/openshift/oadp-operator/pull/2577",
-        "targetBranch": "oadp-dev",
-        "author": "shubham-pampattiwar",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "approved",
-          "jira/valid-reference"
-        ],
-        "mergeStateStatus": "BLOCKED",
-        "isApproved": false,
-        "hasProwApproval": false,
-        "hasGithubApproval": false,
-        "reviewDecision": "REVIEW_REQUIRED",
-        "approvalCount": 0,
-        "requiredApprovals": 2,
-        "reviewRequests": [
-          "kaovilai",
-          "PrasadJoshi12"
-        ],
-        "group": "needsReview",
-        "reason": "awaitingReview",
-        "waitingDays": 15,
-        "updatedAt": "2026-12-16T22:19:52Z"
       },
       {
         "number": 2580,
@@ -18183,7 +18097,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 129,
+        "waitingDays": 130,
         "updatedAt": "2026-08-24T20:54:41Z"
       },
       {
@@ -18209,7 +18123,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 129,
+        "waitingDays": 130,
         "updatedAt": "2026-08-24T20:54:27Z"
       },
       {
@@ -18235,7 +18149,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 129,
+        "waitingDays": 130,
         "updatedAt": "2026-08-24T20:54:48Z"
       },
       {
@@ -18261,7 +18175,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 129,
+        "waitingDays": 130,
         "updatedAt": "2026-08-24T20:55:14Z"
       },
       {
@@ -18973,7 +18887,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 15,
+        "waitingDays": 16,
         "updatedAt": "2026-12-16T21:33:17Z"
       },
       {
@@ -19002,7 +18916,7 @@
         ],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 12,
+        "waitingDays": 13,
         "updatedAt": "2026-12-19T21:33:14Z"
       },
       {
@@ -19036,34 +18950,6 @@
         "reason": "pendingMerge",
         "waitingDays": 9,
         "updatedAt": "2026-12-23T01:43:21Z"
-      },
-      {
-        "number": 38407,
-        "repo": "pingdotgg/t3code",
-        "org": "pingdotgg",
-        "title": "fix(tailscale): the desktop app finds the macOS Tailscale CLI without a shell PATH",
-        "url": "https://github.com/pingdotgg/t3code/pull/38407",
-        "targetBranch": "main",
-        "author": "kaovilai",
-        "isCopilotAuthored": false,
-        "assignees": [],
-        "labels": [
-          "vouch:unvouched",
-          "size:L",
-          "takeover:blocked"
-        ],
-        "mergeStateStatus": "CLEAN",
-        "isApproved": true,
-        "hasProwApproval": false,
-        "hasGithubApproval": true,
-        "reviewDecision": null,
-        "approvalCount": 1,
-        "requiredApprovals": null,
-        "reviewRequests": [],
-        "group": "approvedWaitingToLand",
-        "reason": "pendingMerge",
-        "waitingDays": 9,
-        "updatedAt": "2026-12-23T05:37:42Z"
       },
       {
         "number": 18725,
@@ -19124,7 +19010,7 @@
         "reviewRequests": [],
         "group": "approvedWaitingToLand",
         "reason": "pendingMerge",
-        "waitingDays": 0,
+        "waitingDays": 1,
         "updatedAt": "2026-12-31T22:07:43Z"
       }
     ]
